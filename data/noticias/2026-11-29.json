@@ -1,0 +1,251 @@
+{
+  "fecha": "2026-11-29",
+  "generado": "2026-11-29T14:42:30.980Z",
+  "total": 10,
+  "enriquecidasConIA": 8,
+  "noticias": [
+    {
+      "id": "043ddfa4-9ff8-4765-822e-1abe01e81d6e",
+      "titulo": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+      "resumen": "El Instituto Nacional de Estadística acumula una ingente cantidad de datos públicos que ofrece a través de su web. Como muchas páginas de la administración española, la del INE no es precisamente moderna: pese a dar acceso a la información completa, encontrarla es una tortura.",
+      "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+      "imagen": "https://i.blogs.es/4acfd8/portada-ine-mcp/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T13:00:27.000Z",
+      "fechaAgregada": "2026-11-29T14:25:58.194Z",
+      "puntosClave": [
+        "El Instituto Nacional de Estadística acumula una ingente cantidad de datos públicos que ofrece a través de su web.",
+        "Como muchas páginas de la administración española, la del INE no es precisamente moderna: pese a dar acceso a la información completa…"
+      ],
+      "porQueImporta": "«El INE ya permite conectar agentes de IA con su MCP oficial.» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "883f6742-ae73-4d33-bf7b-63190765427d",
+      "titulo": "3 razones para ver ‘Blade Runner 2099’ con Hunter Schafer de ‘Euphoria’",
+      "resumen": "Blade Runner 2099 es tanto un spin-off del universo imaginado por Ridley Scott como una distopía independiente. Y lo es, gracias a una brillante decisión de su argumento. La de invertir por completo la jerarquía entre humanos y replicantes.",
+      "url": "https://hipertextual.com/cine-television/3-razones-para-ver-blade-runner-2099-con-hunter-schafer-de-euphoria/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Blade-Runner-2099-23.jpg?fit=516%2C387&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T12:00:00.000Z",
+      "fechaAgregada": "2026-11-29T14:25:58.352Z",
+      "puntosClave": [
+        "La nueva entrega 'Blade Runner 2099' se consolida como una distopía autónoma dentro del universo de ciencia ficción de Ridley Scott.",
+        "La trama plantea un giro ético y social al invertir por completo las relaciones de poder entre los seres humanos y los replicantes.",
+        "El proyecto cuenta con el protagonismo de Hunter Schafer, marcando un enfoque renovado para la franquicia."
+      ],
+      "porQueImporta": "Revertir la jerarquía entre humanos e inteligencias artificiales en la narrativa especulativa refleja la evolución del debate social real: ya no analizamos a la IA como una simple herramienta subordinada, sino como un ente con capacidad de autonomía e impacto sistémico.",
+      "tags": [
+        "Ciencia Ficción",
+        "Cultura IA",
+        "Ética IA",
+        "Entretenimiento"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "c3b4c2ee-af30-4571-8331-d00a1021ce2b",
+      "titulo": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
+      "resumen": "Si eres un ávido usuario de ChatGPT, esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido.",
+      "url": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T10:00:00.000Z",
+      "fechaAgregada": "2026-11-29T14:25:58.352Z",
+      "puntosClave": [
+        "OpenAI reajusta el sistema de créditos en las variantes Astra y Sol de GPT-6.2, afectando la frecuencia de uso en ChatGPT.",
+        "El nuevo cálculo de uso provoca un agotamiento de las cuotas operativas hasta un 40 % más rápido que en versiones previas.",
+        "La medida impone mayores restricciones a los usuarios con cargas de trabajo intensivas sin previo aviso de ajuste tarifario."
+      ],
+      "porQueImporta": "Este encarecimiento implícito de la inferencia obliga a desarrolladores y empresas a optimizar al máximo sus flujos de trabajo en ChatGPT, al tiempo que acelera la búsqueda de alternativas en la API directa o en modelos de código abierto para evitar interrupciones operativas.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "LLMs",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "eefcf6f5-b3f3-4190-b502-514266145bd4",
+      "titulo": "Aragón montará un gimnasio para robots en 2027: allí aprenderán el oficio de los operarios de fábrica",
+      "resumen": "Los prototipos e invenciones pueden dejarnos con la boca abierta, pero la auténtica hora de la verdad llega con el salto del laboratorio a la fábrica.",
+      "url": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
+      "imagen": "https://i.blogs.es/b268e3/gemini_generated_image_5fm2j85fm2j85fm2/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T08:25:00.000Z",
+      "fechaAgregada": "2026-11-29T14:25:58.196Z",
+      "puntosClave": [
+        "Aragón proyecta para 2027 una instalación especializada destinada a entrenar y validar robots en tareas industriales complejas.",
+        "El centro busca acortar la brecha crítica entre los prototipos de laboratorio y su despliegue efectivo en líneas de producción reales.",
+        "Las instalaciones servirán como banco de pruebas para acelerar la adaptación de la robótica humanoide y autónoma al sector manufacturero."
+      ],
+      "porQueImporta": "Acelera la transición hacia la 'Embodied AI' al ofrecer un entorno seguro donde desarrolladores y empresas pueden pulir modelos de aprendizaje por refuerzo en el mundo físico, reduciendo costes y riesgos antes de su integración en cadenas de montaje reales.",
+      "tags": [
+        "Robótica",
+        "Embodied AI",
+        "Automatización",
+        "IA Industrial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "8b2fcda1-af79-4f90-a5b5-f6070831bd2f",
+      "titulo": "Rebelión científica tras el anuncio de un colaborador de OpenAI que asegura haber resuelto el gran problema de la física",
+      "resumen": "Ven Chandrasekaran, de Stanford, propone una descripción de la gravedad cuántica, difundida y aplaudida por Sam Altman en redes. La élite del campo la cuestiona y la tacha de operación de márketing",
+      "url": "https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YXJZEQE34NOFNCUR5MNHWRCHZQ.jpg?auth=e940f0e0ef664419ee56d2ddbfa1c80a825c13b78e2fc14b72fea9df740b3e45",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-27T21:13:06.000Z",
+      "fechaAgregada": "2026-11-29T14:25:59.012Z",
+      "puntosClave": [
+        "Ven Chandrasekaran (Stanford y colaborador de OpenAI) presentó una supuesta solución a la gravedad cuántica.",
+        "Sam Altman promocionó el trabajo en redes sociales, lo que desencadenó un inmediato rechazo de la comunidad científica.",
+        "Físicos de élite desestimaron el hallazgo, calificándolo como una campaña de propaganda sin rigor ni revisión por pares."
+      ],
+      "porQueImporta": "El incidente expone el choque cultural entre la narrativa de aceleracionismo de Silicon Valley y la rigurosidad del método científico. Para la industria de la IA, evidencia cómo la amplificación de titulares dudosos por parte de sus directivos puede minar la credibilidad del sector ante la comunidad académica.",
+      "tags": [
+        "OpenAI",
+        "Sam Altman",
+        "Ciencia",
+        "Silicon Valley"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "b125b212-2481-4db1-9e6d-369fa3bb7243",
+      "titulo": "Atari suspende sus premios de videojuegos tras verse desbordada por títulos generados con IA",
+      "resumen": "Desarrollar un juego para la consola Atari era uno de esos momentos que muchos desarrolladores tenían en mente pensando en los premios de la propia compañía.",
+      "url": "https://hardzone.es/noticias/juegos/atari-suspende-homebrew-awards-inteligencia-artificial/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/11/Atari-Homebrew-Awards.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-27T18:33:04.000Z",
+      "fechaAgregada": "2026-11-29T14:26:01.364Z",
+      "puntosClave": [
+        "Atari se vio obligada a congelar sus galardones de desarrollo al ser incapaz de gestionar el alud de proyectos creados con inteligencia artificial.",
+        "La falta de barreras de entrada provocó una saturación de entregas automatizadas que desbordó la capacidad de evaluación del jurado.",
+        "El caso pone de manifiesto la creciente dificultad para auditar la autoría humana en competiciones de software y diseño."
+      ],
+      "porQueImporta": "Marca un precedente clave en la industria del videojuego: la democratización de la IA generativa está colapsando los canales de reconocimiento tradicionales, obligando a las empresas a implementar filtros anti-código sintético y a replantear cómo valoran el desarrollo artesanal frente al automatizado.",
+      "tags": [
+        "IA Generativa",
+        "Videojuegos",
+        "Atari",
+        "Desarrollo de Software"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "c31d253b-c685-4ba0-b394-c4b7ec5178dc",
+      "titulo": "OpenAI hará que ChatGPT y Codex compartan sus límites de uso",
+      "resumen": "La evolución de ChatGPT está difuminando las fronteras entre conversar con una inteligencia artificial y encargarle tareas completas. OpenAI quiere que sus herramientas funcionen cada vez más como un único entorno de trabajo, y esa integración traerá un cambio importante para quienes pagan…",
+      "url": "https://www.muycomputer.com/2026/11/27/openai-hara-que-chatgpt-y-codex-compartan-sus-limites-de-uso/",
+      "imagen": "https://picsum.photos/seed/121/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-27T18:02:56.000Z",
+      "fechaAgregada": "2026-11-29T14:26:02.279Z",
+      "puntosClave": [
+        "La evolución de ChatGPT está difuminando las fronteras entre conversar con una inteligencia artificial y encargarle tareas completas.",
+        "OpenAI quiere que sus herramientas funcionen cada vez más como un único entorno de trabajo, y esa integración traerá un cambio importante…"
+      ],
+      "porQueImporta": "«OpenAI hará que ChatGPT y Codex compartan sus límites de uso» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "38ae78f5-afd1-4f21-9018-abeaa87fae7f",
+      "titulo": "Gemini Notebook quiere que estudies mejor, y ahora también te recuerda cuándo toca",
+      "resumen": "Hay una diferencia importante entre entender algo mientras lo estamos leyendo y ser capaces de recordarlo unos días después. Podemos preparar unos apuntes excelentes, organizar toda la información y generar resúmenes muy completos, pero aprender también exige practicar, comprobar qué recordamos…",
+      "url": "https://www.muycomputer.com/2026/11/26/gemini-notebook-quiere-que-estudies-mejor-y-ahora-tambien-te-recuerda-cuando-toca/",
+      "imagen": "https://www.muycomputer.com/wp-content/uploads/2026/11/Gemini-Notebook-2.jpg",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-26T18:05:58.000Z",
+      "fechaAgregada": "2026-11-29T14:26:02.279Z",
+      "puntosClave": [
+        "Google integra recordatorios y dinámicas de repaso en Gemini Notebook para cerrar la brecha entre la lectura pasiva y la retención real.",
+        "La herramienta evoluciona de ser un simple gestor de apuntes a un sistema activo de aprendizaje basado en la práctica constante.",
+        "Esta actualización busca automatizar la planificación del estudio adaptando la IA a los ritmos de memorización del usuario."
+      ],
+      "porQueImporta": "Esta función marca la transición de las herramientas de IA desde la mera generación de contenido hacia la optimización de la cognitiva humana, abriendo la puerta a EdTechs más personalizadas que no solo sintetizan datos, sino que gestionan activamente el ciclo de aprendizaje.",
+      "tags": [
+        "Gemini",
+        "EdTech",
+        "Productividad",
+        "Google"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "eb2d8952-0fec-4af9-be90-bda7904b96d9",
+      "titulo": "Llamadas para comprar una bici, mangos o un tratamiento para la vagina: qué pasa si la IA distribuye tu número de teléfono",
+      "resumen": "Un hombre cuenta cómo recibe llamadas con quejas y dudas de clientes de clínicas estéticas, tiendas de persianas o farmacias online después de que Gemini y ChatGPT ofrecieran su móvil por error",
+      "url": "https://elpais.com/tecnologia/2026-11-20/llamadas-para-comprar-una-bici-mangos-o-un-tratamiento-para-la-vagina-que-pasa-si-la-ia-distribuye-tu-numero-de-telefono.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ANI4MBLTO5AG7AKHBGSFSSIRSU.jpg?auth=30338ac70ce95e3ee755c14f091c7a240aed8ec3f635fdf4835966958aa0b1e0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-20T04:30:01.000Z",
+      "fechaAgregada": "2026-11-29T14:25:59.012Z",
+      "puntosClave": [
+        "Las alucinaciones de modelos como ChatGPT y Gemini están generando problemas de privacidad reales al inventar números de soporte técnico usando teléfonos de particulares.",
+        "Un ciudadano afectado comenzó a recibir un alud de llamadas de clientes desorientados que buscaban servicios de clínicas, farmacias y comercios.",
+        "El caso expone la incapacidad actual de las grandes tecnológicas para corregir o purgar con rapidez la información personal no verificada que indexan sus LLMs."
+      ],
+      "porQueImporta": "Este incidente evidencia los graves riesgos de privacidad y responsabilidad civil que enfrentan los desarrolladores de LLMs. Demuestra la urgencia de implementar filtros de PII (información de identificación personal) más rigurosos antes de que las alucinaciones de la IA provoquen acoso involuntario o demandas legales masivas.",
+      "tags": [
+        "Privacidad",
+        "LLMs",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "0d2ec5a0-36d5-4aed-a214-270ec16d3bd4",
+      "titulo": "Así está el mercado laboral de tecnología: una de cada seis ofertas pide IA, solo uno de cada 60 programadores la pone en su currículum",
+      "resumen": "Los puestos de trabajo en España para desarrolladores muestran el crecimiento rápido de la inteligencia artificial y las dificultades para encontrar puestos júnior",
+      "url": "https://elpais.com/tecnologia/2026-11-19/asi-esta-el-mercado-laboral-de-tecnologia-una-de-cada-seis-ofertas-pide-ia-solo-uno-de-cada-60-programadores-la-pone-en-su-curriculum.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/XM365A7D2ZC3FIAX4YOTKWKBFI.jpg?auth=7ea229e234f7cf0f523a0bf6297c0f6328f2d7b2a85eab6241dba231b37703e4",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-19T06:00:00.000Z",
+      "fechaAgregada": "2026-11-29T14:25:59.012Z",
+      "puntosClave": [
+        "Existe un desfase crítico entre la demanda empresarial (16% de ofertas solicitan IA) y la preparación visible de los candidatos (solo 1,6% lo incluye en su CV).",
+        "La rápida integración de herramientas generativas en España está estrechando especialmente el margen de contratación para perfiles júnior.",
+        "El sector tecnológico evidencia un cuello de botella estructural: la velocidad de adopción de la IA supera el ritmo de actualización de los desarrolladores."
+      ],
+      "porQueImporta": "Esta brecha revela que saber codificar ya no es suficiente; los programadores deben acreditar competencias en IA para mantener su empleabilidad, mientras las empresas se enfrentan a una alarmante escasez de talento cualificado para liderar su transformación digital.",
+      "tags": [
+        "MercadoLaboral",
+        "EmpleoTech",
+        "DesarrolloDeSoftware",
+        "FormaciónIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
