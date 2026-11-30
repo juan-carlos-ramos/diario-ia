@@ -1,0 +1,312 @@
+{
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30T17:27:46.470Z",
+  "total": 14,
+  "enriquecidasConIA": 0,
+  "noticias": [
+    {
+      "id": "330c423c-05dd-42f5-b2d7-7a5b5816d1e1",
+      "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+      "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+      "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T15:38:32.000Z",
+      "fechaAgregada": "2026-11-30T17:12:04.487Z",
+      "puntosClave": [
+        "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos…"
+      ],
+      "porQueImporta": "«Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Anthropic"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "9feb39d7-5d9d-48d4-a174-58137c6e6654",
+      "titulo": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros",
+      "resumen": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros, su precio mínimo histórico.",
+      "url": "https://www.xataka.com/seleccion/cyber-monday-buena-ocasion-para-comprar-este-google-pixel-400-euros",
+      "imagen": "https://i.blogs.es/c4a40c/google-pixel-10a/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T14:46:21.000Z",
+      "fechaAgregada": "2026-11-30T17:12:03.691Z",
+      "puntosClave": [
+        "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos.",
+        "En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros…"
+      ],
+      "porQueImporta": "«El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "31b902f9-8e96-451e-b713-39953285d1e8",
+      "titulo": "Utilizar ChatGPT en el trabajo puede costarte el empleo: la Justicia respalda el despido disciplinario",
+      "resumen": "Una empresa prohibió por escrito a su plantilla usar herramientas de Inteligencia Artificial, pero uno de sus empleados continuó desarrollando ciertas tareas con ellas. Cuando la compañía revisó su equipo, encontró algo más que esa infracción, y el despido acabó en los tribunales.",
+      "url": "https://www.adslzone.net/noticias/ia/justicia-despido-usar-chatgpt-trabajo-sin-permiso/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/11/chatgpt-pcpal-1212-az.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T14:45:43.000Z",
+      "fechaAgregada": "2026-11-30T17:12:06.326Z",
+      "puntosClave": [
+        "Una empresa prohibió por escrito a su plantilla usar herramientas de Inteligencia Artificial, pero uno de sus empleados continuó…",
+        "Cuando la compañía revisó su equipo, encontró algo más que esa infracción, y el despido acabó en los tribunales."
+      ],
+      "porQueImporta": "«Utilizar ChatGPT en el trabajo puede costarte el empleo: la Justicia respalda…» según ADSLZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "ce4a9751-2f98-4210-ab0a-46c96964400d",
+      "titulo": "PP y Vox tienen 184 diputados y el control del Senado pero hay algo que todavía no pueden hacer",
+      "resumen": "¿Qué significa realmente que un gobierno posea “mayoría absoluta”? Vamos a tratar de explicar esto a fondo, qué significa gobernar con mayoría y qué poderes tiene un gobierno con tal estatus. 24 diputados. Esa es la distancia entre gobernar sin pactar con nadie y poder reescribir la Constitución.",
+      "url": "https://www.xataka.com/legislacion-y-derechos/pp-vox-acaban-hacerse-mayoria-absoluta-congreso-esto-todo-que-pueden-hacer-ella",
+      "imagen": "https://i.blogs.es/1d1251/info/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T13:30:00.000Z",
+      "fechaAgregada": "2026-11-30T17:12:03.692Z",
+      "puntosClave": [
+        "¿Qué significa realmente que un gobierno posea “mayoría absoluta”?",
+        "Vamos a tratar de explicar esto a fondo, qué significa gobernar con mayoría y qué poderes tiene un gobierno con tal estatus.",
+        "24 diputados."
+      ],
+      "porQueImporta": "«PP y Vox tienen 184 diputados y el control del Senado pero hay algo que todavía…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "40e2ab67-c2e1-415f-b801-ba7e807876ff",
+      "titulo": "Samsung ya tiene listo su primer robot humanoide: no viene a bailar, viene a trabajar en sus fábricas",
+      "resumen": "Samsung es uno de los mayores fabricantes de chips de memoria y smartphones del mundo, pero se estaba quedando atrás en la gran carrera para la próxima década: la de fabricar robots humanoides. Según recogía Reuters, los surcoreanos ya tienen listo el prototipo de su primer robot humanoide.",
+      "url": "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
+      "imagen": "https://i.blogs.es/216090/katja-ano-_7cegxtatyq-unsplash/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T12:31:28.000Z",
+      "fechaAgregada": "2026-11-30T17:12:03.693Z",
+      "puntosClave": [
+        "Samsung es uno de los mayores fabricantes de chips de memoria y smartphones del mundo, pero se estaba quedando atrás en la gran carrera…",
+        "Según recogía Reuters, los surcoreanos ya tienen listo el prototipo de su primer robot humanoide."
+      ],
+      "porQueImporta": "«Samsung ya tiene listo su primer robot humanoide: no viene a bailar, viene…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Robótica"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "ec11e084-cef0-4644-8905-13cb00d33912",
+      "titulo": "Dos dientes de una mina de Tailandia revelan un roedor de unos 30 kilos de aproximadamente 34 millones de años, y adelantan la aparición de los roedores gigantes",
+      "resumen": "Una muela de poco más de un centímetro de lado y un trozo de incisivo. Aparecieron muy cerca el uno del otro, en una capa de arcilla intercalada en la veta principal de carbón de la mina de lignito de Krabi, y con eso un equipo de Tailandia, Francia y Canadá ha descrito una especie nueva: un roedor…",
+      "url": "https://www.xatakaciencia.com/evolucion/dos-dientes-mina-tailandia-revelan-roedor-unos-30-kilos-aproximadamente-34-millones-anos-adelantan-aparicion-roedores-gigantes",
+      "imagen": "https://i.blogs.es/3f690f/dos-dientes-de-una-mina-de-tailandia-revelan-un-roedor-de-unos-30-kilos-de-aproximadamente-34-millones-de-anos/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2026-11-30T11:00:22.000Z",
+      "fechaAgregada": "2026-11-30T17:12:04.725Z",
+      "puntosClave": [
+        "Una muela de poco más de un centímetro de lado y un trozo de incisivo.",
+        "Aparecieron muy cerca el uno del otro, en una capa de arcilla intercalada en la veta principal de carbón de la mina de lignito de Krabi…"
+      ],
+      "porQueImporta": "«Dos dientes de una mina de Tailandia revelan un roedor de unos 30 kilos…» según Xataka Ciencia: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "442448bd-72e2-4ec3-90b6-3f7759b0f1a7",
+      "titulo": "Mariano Sigman, neurocientífico: \"En la empatía hay un contagio\"",
+      "resumen": "Un familiar o un amigo atraviesa una crisis. La reacción humana inmediata suele empujar a compartir esa angustia y mimetizar la tristeza de quien sufre.",
+      "url": "https://www.xatakaciencia.com/psicologia/mariano-sigman-neurocientifico-empatia-hay-contagio",
+      "imagen": "https://i.blogs.es/e5d43c/vlcsnap-2026-11-23-21h42m16s056/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2026-11-30T10:16:19.000Z",
+      "fechaAgregada": "2026-11-30T17:12:04.725Z",
+      "puntosClave": [
+        "Un familiar o un amigo atraviesa una crisis.",
+        "La reacción humana inmediata suele empujar a compartir esa angustia y mimetizar la tristeza de quien sufre."
+      ],
+      "porQueImporta": "«Mariano Sigman, neurocientífico: \"En la empatía hay un contagio\"» según Xataka Ciencia: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "43364c49-d6ae-44d7-bea6-feef0660247f",
+      "titulo": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
+      "resumen": "La IA podrá ayudar a detectar antes el riesgo de demencia y facilitar el seguimiento, la intervención y el apoyo a las personas afectadas",
+      "url": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/N6SC4KCOJNBH7CGXVJOQIAQSLE.jpg?auth=8ddbb733ea502f29c6fb8f974c8e6f0024664d50a757d856860517368e69f488",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T04:30:01.000Z",
+      "fechaAgregada": "2026-11-30T17:12:04.487Z",
+      "puntosClave": [
+        "La IA podrá ayudar a detectar antes el riesgo de demencia y facilitar el seguimiento",
+        "la intervención y el apoyo a las personas afectadas"
+      ],
+      "porQueImporta": "«Una inteligencia artificial para anticipar la demencia antes de que aparezcan…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "13ef0dee-c867-443f-9519-bab8de5016cf",
+      "titulo": "ChatGPT quiere hacer llamadas, enviar mensajes y ver tu pantalla",
+      "resumen": "Hablar con ChatGPT desde el móvil resulta cada vez más natural, pero pedirle que haga algo con el propio teléfono sigue siendo otra historia. Aunque en Android ya puede configurarse como asistente predeterminado, su integración con las funciones del dispositivo es limitada frente a la de Gemini.",
+      "url": "https://www.muycomputer.com/2026/11/29/chatgpt-quiere-hacer-llamadas-enviar-mensajes-y-ver-tu-pantalla/",
+      "imagen": "https://picsum.photos/seed/483/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T19:01:36.000Z",
+      "fechaAgregada": "2026-11-30T17:12:09.021Z",
+      "puntosClave": [
+        "Hablar con ChatGPT desde el móvil resulta cada vez más natural, pero pedirle que haga algo con el propio teléfono sigue siendo otra…",
+        "Aunque en Android ya puede configurarse como asistente predeterminado, su integración con las funciones del dispositivo es limitada frente…"
+      ],
+      "porQueImporta": "«ChatGPT quiere hacer llamadas, enviar mensajes y ver tu pantalla» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT",
+        "Gemini",
+        "Llama"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "081fd673-992f-4e50-9bee-985f8bd74e41",
+      "titulo": "OpenAI contraataca: acusa a Apple de robarle secretos",
+      "resumen": "Hubo un tiempo, no tan lejano, en el que Apple y OpenAI parecían llamadas a colaborar: ChatGPT pasó a integrarse en el ecosistema del iPhone y ambas compañías buscaban oportunidades en la inteligencia artificial.",
+      "url": "https://www.muycomputer.com/2026/11/29/openai-contraataca-acusa-a-apple-de-robarle-secretos/",
+      "imagen": "https://picsum.photos/seed/4/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T17:31:09.000Z",
+      "fechaAgregada": "2026-11-30T17:12:09.021Z",
+      "puntosClave": [
+        "Hubo un tiempo",
+        "no tan lejano",
+        "en el que Apple y OpenAI parecían llamadas a colaborar"
+      ],
+      "porQueImporta": "«OpenAI contraataca: acusa a Apple de robarle secretos» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Llama",
+        "Apple IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "076552bd-d698-40c9-83ec-8026d0e43831",
+      "titulo": "3 razones para ver ‘Blade Runner 2099’ con Hunter Schafer de ‘Euphoria’",
+      "resumen": "Blade Runner 2099 es tanto un spin-off del universo imaginado por Ridley Scott como una distopía independiente. Y lo es, gracias a una brillante decisión de su argumento. La de invertir por completo la jerarquía entre humanos y replicantes.",
+      "url": "https://hipertextual.com/cine-television/3-razones-para-ver-blade-runner-2099-con-hunter-schafer-de-euphoria/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/Blade-Runner-2099-23.jpg?fit=516%2C387&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T12:00:00.000Z",
+      "fechaAgregada": "2026-11-30T17:12:03.850Z",
+      "puntosClave": [
+        "Blade Runner 2099 es tanto un spin-off del universo imaginado por Ridley Scott como una distopía independiente.",
+        "Y lo es, gracias a una brillante decisión de su argumento.",
+        "La de invertir por completo la jerarquía entre humanos y replicantes."
+      ],
+      "porQueImporta": "«3 razones para ver ‘Blade Runner 2099’ con Hunter Schafer de ‘Euphoria’» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "c83167a1-e6c7-4eaf-b1ff-6c845f96379f",
+      "titulo": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
+      "resumen": "Si eres un ávido usuario de ChatGPT, esto te va a interesar (y enojar). Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido.",
+      "url": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gpt-62-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-29T10:00:00.000Z",
+      "fechaAgregada": "2026-11-30T17:12:03.850Z",
+      "puntosClave": [
+        "Si eres un ávido usuario de ChatGPT, esto te va a interesar (y enojar).",
+        "Desde OpenAI han implementado un cambio que hace que GPT-6.2 Astra y Sol agoten tus límites mucho más rápido."
+      ],
+      "porQueImporta": "«Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "5c7dbb6f-523a-48d9-97a4-5f29f52e292f",
+      "titulo": "Rebelión científica tras el anuncio de un colaborador de OpenAI que asegura haber resuelto el gran problema de la física",
+      "resumen": "Ven Chandrasekaran, de Stanford, propone una descripción de la gravedad cuántica, difundida y aplaudida por Sam Altman en redes. La élite del campo la cuestiona y la tacha de operación de márketing",
+      "url": "https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YXJZEQE34NOFNCUR5MNHWRCHZQ.jpg?auth=e940f0e0ef664419ee56d2ddbfa1c80a825c13b78e2fc14b72fea9df740b3e45",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-27T21:13:06.000Z",
+      "fechaAgregada": "2026-11-30T17:12:04.487Z",
+      "puntosClave": [
+        "Ven Chandrasekaran, de Stanford, propone una descripción de la gravedad cuántica, difundida y aplaudida por Sam Altman en redes.",
+        "La élite del campo la cuestiona y la tacha de operación de márketing"
+      ],
+      "porQueImporta": "«Rebelión científica tras el anuncio de un colaborador de OpenAI que asegura…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "fc331330-8f4d-4c48-847a-c225b7e872a1",
+      "titulo": "Llamadas para comprar una bici, mangos o un tratamiento para la vagina: qué pasa si la IA distribuye tu número de teléfono",
+      "resumen": "Un hombre cuenta cómo recibe llamadas con quejas y dudas de clientes de clínicas estéticas, tiendas de persianas o farmacias online después de que Gemini y ChatGPT ofrecieran su móvil por error",
+      "url": "https://elpais.com/tecnologia/2026-11-20/llamadas-para-comprar-una-bici-mangos-o-un-tratamiento-para-la-vagina-que-pasa-si-la-ia-distribuye-tu-numero-de-telefono.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ANI4MBLTO5AG7AKHBGSFSSIRSU.jpg?auth=30338ac70ce95e3ee755c14f091c7a240aed8ec3f635fdf4835966958aa0b1e0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-20T04:30:01.000Z",
+      "fechaAgregada": "2026-11-30T17:12:04.487Z",
+      "puntosClave": [
+        "Un hombre cuenta cómo recibe llamadas con quejas y dudas de clientes de clínicas estéticas",
+        "tiendas de persianas o farmacias online después de que Gemini y ChatGPT ofrecieran su móvil por error"
+      ],
+      "porQueImporta": "«Llamadas para comprar una bici, mangos o un tratamiento para la vagina: qué pasa…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT",
+        "Gemini",
+        "Llama"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    }
+  ]
+}
