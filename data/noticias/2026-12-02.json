@@ -1,0 +1,257 @@
+{
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T00:09:23.475Z",
+  "total": 10,
+  "enriquecidasConIA": 10,
+  "noticias": [
+    {
+      "id": "80895521-d62a-49d7-816b-52d74ebeeba8",
+      "titulo": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
+      "resumen": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo que implica que las conversaciones privadas de más de 21 millones de usuarios…",
+      "url": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
+      "imagen": "https://i.blogs.es/b0026a/character-microdramas-asset-16x9--no-titles--1/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-01T16:28:16.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.031Z",
+      "puntosClave": [
+        "Character.ai inició formalmente su proceso de bancarrota tras no consolidar un modelo de negocio viable.",
+        "Para saldar deudas, la plataforma incluye en sus activos a subasta el historial de chats privados de 21 millones de cuentas.",
+        "La maniobra plantea un dilema ético crítico sobre la monetización de datos sensibles en fases de liquidación corporativa."
+      ],
+      "porQueImporta": "Sienta un peligroso precedente sobre la soberanía de los datos en apps B2C: cuando una startup de IA colapsa, la privacidad del usuario deja de ser una garantía contractual para convertirse en un activo liquidable al mejor postor.",
+      "tags": [
+        "Privacidad",
+        "Chatbots",
+        "Regulación IA",
+        "Startups"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "f97766c8-d403-478d-b6cd-ec4196824d4d",
+      "titulo": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
+      "resumen": "Nvidia ha diseñado una versión de su servidor de IA de próxima generación concebida para operar en órbita, y afirma que la primera unidad se lanzará el año que viene a bordo de un satélite de SpaceX. El sistema, llamado Kyber Galaxy, se ha anunciado este martes en la GTC de Washington D.C.",
+      "url": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
+      "imagen": "https://i.blogs.es/6cb792/l1031167-retouch/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-01T16:07:00.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.031Z",
+      "puntosClave": [
+        "Nvidia traslada su infraestructura de hardware al espacio con el anuncio del servidor 'Kyber Galaxy'.",
+        "El dispositivo despegará en 2025 integrado en una misión satelital operada por SpaceX.",
+        "La iniciativa busca habilitar el procesamiento y entrenamiento de modelos de IA en órbita sin depender de la latencia terrestre."
+      ],
+      "porQueImporta": "Llevar cómputo acelerado al espacio desbloquea el edge computing orbital: satélites capaces de filtrar petabytes de telemetría y datos geoespaciales en tiempo real sin saturar el ancho de banda tierra-espacio.",
+      "tags": [
+        "Nvidia",
+        "Hardware",
+        "SpaceX",
+        "Edge Computing"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "6029c36d-11b6-4c98-82c0-c6b282c08f98",
+      "titulo": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build",
+      "resumen": "Con una fusión sobrevolando a Tesla y SpaceX, la segunda anda reorganizando todo su catálogo de productos con la intención de unificar servicios. La IA está bien presente desde que xAI y SpaceX se fusionaron en febrero.",
+      "url": "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build",
+      "imagen": "https://i.blogs.es/74ddb0/grok-build-cursor-portada/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-01T13:30:23.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.032Z",
+      "puntosClave": [
+        "Elon Musk desembolsó 60.000 millones de dólares para adquirir Cursor, el popular entorno de desarrollo asistido por IA.",
+        "La herramienta pierde su identidad original y pasa a llamarse Grok Build, integrándose en el ecosistema conjunto de xAI y SpaceX.",
+        "El movimiento acelera la estrategia de Musk por unificar sus servicios tecnológicos e impulsar el software de programación propio frente a rivales como Microsoft."
+      ],
+      "porQueImporta": "El cambio consolida a Grok dentro del flujo de trabajo diario de los desarrolladores, desafiando el liderazgo de GitHub Copilot e introduciendo la arquitectura de xAI en infraestructuras críticas del sector del software.",
+      "tags": [
+        "Grok Build",
+        "Cursor",
+        "xAI",
+        "Desarrollo de Software"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "88b535eb-2e06-4a3a-963f-f9b253621948",
+      "titulo": "Cuánto estás usando la IA: cómo revisar el límite en ChatGPT, Claude y Gemini",
+      "resumen": "Conocer cuánto estás usando la inteligencia artificial evita quedarte a medias en una tarea importante. ChatGPT, Claude y Gemini gestionan sus límites de forma distinta: mientras OpenAI y Google permiten consultar el consumo desde la cuenta, Anthropic reserva esa información a los suscriptores…",
+      "url": "https://www.redeszone.net/noticias/redes/limite-uso-chatgpt-claude-gemini/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/chatgpt-pantalla-movil.jpg",
+      "fuente": "RedesZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-01T12:04:44.000Z",
+      "fechaAgregada": "2026-12-02T00:03:34.523Z",
+      "puntosClave": [
+        "OpenAI y Google facilitan la monitorización directa de cuotas y tokens consumidos desde el panel de usuario.",
+        "Anthropic restringe la visibilidad métrica del uso de Claude exclusivamente a suscriptores de pago.",
+        "La disparidad en la transparencia de consumo complica la estandarización operativa para quienes alternan entre múltiples LLMs."
+      ],
+      "porQueImporta": "La falta de métricas de consumo homogéneas y accesibles amenaza los flujos de trabajo profesionales, donde un bloqueo imprevisto por límite de cuota detiene procesos críticos de desarrollo y despliegue empresarial.",
+      "tags": [
+        "LLMs",
+        "Productividad",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "cffe1c21-f44f-4b54-b2b2-c5996c82ca62",
+      "titulo": "La IA de Anthropic descubre un nuevo ataque cuántico que amenaza el futuro del cifrado",
+      "resumen": "Anthropic anunció el 30 de noviembre de 2026 el hallazgo de un algoritmo cuántico teórico capaz de atacar los fundamentos matemáticos de ML-KEM y ML-DSA, dos de los estándares de criptografía poscuántica del NIST.",
+      "url": "https://www.redeszone.net/noticias/seguridad/algoritmo-cuantico-claude-ml-kem-ml-dsa/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/logo-claude-pantalla-movil.jpg",
+      "fuente": "RedesZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-01T07:45:45.000Z",
+      "fechaAgregada": "2026-12-02T00:03:34.524Z",
+      "puntosClave": [
+        "Modelos de IA de Anthropic formularon un método teórico para vulnerar la base matemática de ML-KEM y ML-DSA.",
+        "El descubrimiento pone en jaque dos de los estándares clave de cifrado poscuántico recién homologados por el NIST.",
+        "El hallazgo anticipa que los algoritmos de IA acelerarán el descubrimiento de fallas criptográficas antes de que exista hardware cuántico a gran escala."
+      ],
+      "porQueImporta": "Invalida la hoja de ruta de ciberseguridad global que confiaba en estos estándares para proteger infraestructuras críticas, obligando a los equipos de seguridad y al NIST a rediseñar de urgencia sus defensas criptográficas.",
+      "tags": [
+        "Ciberseguridad",
+        "Computación Cuántica",
+        "Anthropic",
+        "Criptografía"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "66281a24-63c2-4a5b-8fc7-dc02cd74dea8",
+      "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+      "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+      "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T15:38:32.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.312Z",
+      "puntosClave": [
+        "Anthropic prepara un anuncio sobre criptografía que ha encendido las alarmas en la comunidad de ciberseguridad.",
+        "El sector teme avances de IA capaces de vulnerar algoritmos de cifrado esenciales para la seguridad global de internet.",
+        "Los expertos aceleran la necesidad de adoptar protocolos criptográficos poscuánticos y resistentes a modelos avanzados."
+      ],
+      "porQueImporta": "Si los modelos fundacionales pueden acelerar el descifrado de llaves estándar, la industria del software se verá forzada a rediseñar de urgencia arquitecturas bancarias, de autenticación y de transporte de datos confidenciales.",
+      "tags": [
+        "Anthropic",
+        "Ciberseguridad",
+        "Criptografía",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "940e331a-70a0-4cfd-a4e5-ea1f80113da0",
+      "titulo": "Dos dientes de una mina de Tailandia revelan un roedor de unos 30 kilos de aproximadamente 34 millones de años, y adelantan la aparición de los roedores gigantes",
+      "resumen": "Una muela de poco más de un centímetro de lado y un trozo de incisivo. Aparecieron muy cerca el uno del otro, en una capa de arcilla intercalada en la veta principal de carbón de la mina de lignito de Krabi, y con eso un equipo de Tailandia, Francia y Canadá ha descrito una especie nueva: un roedor…",
+      "url": "https://www.xatakaciencia.com/evolucion/dos-dientes-mina-tailandia-revelan-roedor-unos-30-kilos-aproximadamente-34-millones-anos-adelantan-aparicion-roedores-gigantes",
+      "imagen": "https://i.blogs.es/3f690f/dos-dientes-de-una-mina-de-tailandia-revelan-un-roedor-de-unos-30-kilos-de-aproximadamente-34-millones-de-anos/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2026-11-30T11:00:22.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.794Z",
+      "puntosClave": [
+        "El hallazgo de dos piezas dentales en Krabi permitió clasificar un roedor extinto de 30 kilos.",
+        "El fósil data de hace unos 34 millones de años, adelantando la línea temporal del gigantismo en esta familia.",
+        "El análisis morfológico comparativo demuestra la viabilidad de reconstruir especies enteras a partir de datos biológicos mínimos."
+      ],
+      "porQueImporta": "Impulsa el desarrollo de modelos de visión artificial y machine learning aplicados a la paleogenómica, optimizando la reconstrucción 3D y la inferencia biológica con escasos datos de entrenamiento.",
+      "tags": [
+        "CienciaDeDatos",
+        "Modelado3D",
+        "Bioinformática"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "05739374-3e8a-4b8e-b2b7-2fa8ae92cfca",
+      "titulo": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
+      "resumen": "La IA podrá ayudar a detectar antes el riesgo de demencia y facilitar el seguimiento, la intervención y el apoyo a las personas afectadas",
+      "url": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/N6SC4KCOJNBH7CGXVJOQIAQSLE.jpg?auth=8ddbb733ea502f29c6fb8f974c8e6f0024664d50a757d856860517368e69f488",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T04:30:01.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.312Z",
+      "puntosClave": [
+        "Algoritmos de aprendizaje profundo identifican patrones sutiles de riesgo antes de que se manifieste el deterioro clínico.",
+        "La detección precoz permite diseñar planes de intervención preventiva y seguimiento asistencial adaptados a cada paciente.",
+        "El enfoque transforma la gestión de enfermedades neurodegenerativas, pasando de la reacción médica a la prevención anticipada."
+      ],
+      "porQueImporta": "Abre una enorme oportunidad para desarrolladores en el sector HealthTech al impulsar la integración de modelos predictivos en el diagnóstico clínico. Para la industria, valida el valor estratégico de la IA en la reducción de costes sanitarios y el tratamiento preventivo.",
+      "tags": [
+        "HealthTech",
+        "IA Predictiva",
+        "Biomedicina",
+        "Algoritmos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "753f9a31-a103-4bd1-a195-9e62e6efaab8",
+      "titulo": "Rebelión científica tras el anuncio de un colaborador de OpenAI que asegura haber resuelto el gran problema de la física",
+      "resumen": "Ven Chandrasekaran, de Stanford, propone una descripción de la gravedad cuántica, difundida y aplaudida por Sam Altman en redes. La élite del campo la cuestiona y la tacha de operación de márketing",
+      "url": "https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YXJZEQE34NOFNCUR5MNHWRCHZQ.jpg?auth=e940f0e0ef664419ee56d2ddbfa1c80a825c13b78e2fc14b72fea9df740b3e45",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-27T21:13:06.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.312Z",
+      "puntosClave": [
+        "Un investigador afiliado a Stanford y OpenAI afirmó haber formulado una solución teórica a la gravedad cuántica.",
+        "El respaldo mediático de Sam Altman catapultó la visibilidad del paper antes de pasar por una revisión formal por pares.",
+        "Físicos teóricos y académicos desestimaron el hallazgo, calificándolo de maniobra publicitaria que elude el rigor científico habitual."
+      ],
+      "porQueImporta": "El caso evidencia el riesgo de usar el hype de la IA para validar avances en ciencias duras sin revisión por pares, advirtiendo a la industria sobre la distorsión entre la autoridad corporativa y la verificación metodológica real.",
+      "tags": [
+        "OpenAI",
+        "Comunidad Científica",
+        "Sam Altman",
+        "Física Teórica"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "1e7e7bf1-1593-42aa-866a-3c6d4e9aa393",
+      "titulo": "Llamadas para comprar una bici, mangos o un tratamiento para la vagina: qué pasa si la IA distribuye tu número de teléfono",
+      "resumen": "Un hombre cuenta cómo recibe llamadas con quejas y dudas de clientes de clínicas estéticas, tiendas de persianas o farmacias online después de que Gemini y ChatGPT ofrecieran su móvil por error",
+      "url": "https://elpais.com/tecnologia/2026-11-20/llamadas-para-comprar-una-bici-mangos-o-un-tratamiento-para-la-vagina-que-pasa-si-la-ia-distribuye-tu-numero-de-telefono.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ANI4MBLTO5AG7AKHBGSFSSIRSU.jpg?auth=30338ac70ce95e3ee755c14f091c7a240aed8ec3f635fdf4835966958aa0b1e0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-20T04:30:01.000Z",
+      "fechaAgregada": "2026-12-02T00:03:33.313Z",
+      "puntosClave": [
+        "Modelos líderes como ChatGPT y Gemini sufrieron alucinaciones que asociaron un número telefónico privado a diversos comercios y servicios.",
+        "El afectado comenzó a recibir constantes llamadas de desconocidos reclamando productos y citas de negocios ajenos.",
+        "El incidente expone la persistente fragilidad de los LLMs al verificar datos de contacto y la falta de cortafuegos eficaces contra la exposición de datos personales."
+      ],
+      "porQueImporta": "Evidencia un grave vacío en el cumplimiento de normativas de privacidad como el RGPD, obligando a los desarrolladores a implementar filtros de salida más estrictos que impidan la generación aleatoria de datos identificables reales.",
+      "tags": [
+        "LLMs",
+        "Privacidad",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
