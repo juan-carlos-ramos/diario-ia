@@ -1,0 +1,283 @@
+{
+  "fecha": "2026-12-05",
+  "generado": "2026-12-05T14:48:11.605Z",
+  "total": 11,
+  "enriquecidasConIA": 11,
+  "noticias": [
+    {
+      "id": "420e7823-2e5e-4328-82b9-82ab8cd3f8ad",
+      "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+      "resumen": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los riesgos de la inteligencia artificial es Bill Gates.",
+      "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+      "imagen": "https://i.blogs.es/6ee13d/retrato-editorial-con-fondo-windows-texturizado/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-05T11:00:26.000Z",
+      "fechaAgregada": "2026-12-05T14:33:48.425Z",
+      "puntosClave": [
+        "Bill Gates alerta sobre los graves riesgos que la implantación acelerada de la IA representa para infraestructuras críticas como la banca y la sanidad.",
+        "El cofundador de Microsoft señala que la resolución de estos fallos y vulnerabilidades operativas no será inmediata.",
+        "Se estima un periodo de transición de al menos cinco años de desarrollo técnico para estabilizar y asegurar estos entornos."
+      ],
+      "porQueImporta": "Para las empresas de software y ciberseguridad, esta advertencia redefine la prioridad del sector: la urgencia ya no es lanzar modelos más potentes, sino construir capas de blindaje, cumplimiento normativo y alineamiento que permitan desplegar IA en sectores donde un fallo cuesta vidas o millones de dólares.",
+      "tags": [
+        "Bill Gates",
+        "Ciberseguridad",
+        "IA Empresarial",
+        "Banca y Salud"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "ba31bed6-2684-472a-ae16-6da601d26b43",
+      "titulo": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
+      "resumen": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT, Gemini o Google, pero hay una larga lista de países que la usan más.",
+      "url": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+      "imagen": "https://i.blogs.es/32fef9/iaaaa/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-05T09:00:26.000Z",
+      "fechaAgregada": "2026-12-05T14:33:48.426Z",
+      "puntosClave": [
+        "Existe una contradicción global entre el desarrollo de soluciones de IA y la tasa de adopción por parte de sus ciudadanos.",
+        "A pesar de albergar a los gigantes tecnológicos como OpenAI y Google, Estados Unidos registra un uso menor de estas herramientas frente a otros países.",
+        "El nivel de desconfianza y recelo hacia la IA tiende a ser directamente proporcional al volumen de penetración de esta tecnología en la sociedad."
+      ],
+      "porQueImporta": "Esta paradoja evidencia que el éxito técnico no garantiza la aceptación social, obligando a la industria y a los desarrolladores a priorizar la transparencia y la ética para evitar que el recelo del usuario frene la monetización de sus productos.",
+      "tags": [
+        "Adopción de IA",
+        "Tendencias",
+        "Industria Tecnológica",
+        "Sociedad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "acec9fb5-9efb-4c1a-a7b9-4830047bb11c",
+      "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+      "resumen": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía previsto, según cuentan desde The Information. Qué está pasando.",
+      "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "imagen": "https://i.blogs.es/9a65d5/openai/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-05T07:00:25.000Z",
+      "fechaAgregada": "2026-12-05T14:33:48.426Z",
+      "puntosClave": [
+        "OpenAI proyecta un gasto masivo de 45.000 millones de dólares para el ejercicio de 2026.",
+        "La tasa de consumo de capital supera en un 80 % la planificación financiera previa de la organización.",
+        "El coste extremo de la infraestructura y el entrenamiento pone bajo máxima presión la rentabilidad a corto plazo."
+      ],
+      "porQueImporta": "Este desvío presupuestario demuestra que la carrera hacia modelos más avanzados exige una escala financiera casi insostenible, lo que podría empujar a OpenAI a encarecer sus API o exigir nuevas rondas de inversión multimillonarias que condicionen el mercado de la IA.",
+      "tags": [
+        "OpenAI",
+        "Infraestructura IA",
+        "Modelos de Negocio",
+        "Inversión"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "113d6552-3acf-47d7-9ad1-e87944c35b47",
+      "titulo": "Intel rompe barreras en la fabricación de chips para IA con encapsulados de 120 mm",
+      "resumen": "Los aceleradores de inteligencia artificial necesitan cada vez más potencia, memoria y capacidad para mover datos entre sus componentes. Y eso está llevando a la industria de los semiconductores a explorar un terreno que hasta hace poco parecía reservado a diseños excepcionales: los encapsulados…",
+      "url": "https://www.muycomputer.com/2026/12/04/intel-rompe-barreras-en-la-fabricacion-de-chips-para-ia-con-encapsulados-de-120-mm/",
+      "imagen": "https://picsum.photos/seed/62/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-04T18:59:11.000Z",
+      "fechaAgregada": "2026-12-05T14:33:52.527Z",
+      "puntosClave": [
+        "Intel escala el tamaño del empaquetado hasta los 120 mm para responder a la demanda de potencia y memoria de los modelos de IA modernos.",
+        "El nuevo diseño permite interconectar una densidad sin precedentes de chiplets y memoria HBM en un solo módulo, superando barreras reticulares previas.",
+        "Este avance posiciona la tecnología de encapsulado avanzado (Foveros/CoWoS) como el nuevo campo de batalla crucial frente al dominio de TSMC."
+      ],
+      "porQueImporta": "El cuello de botella de la IA ya no es solo la potencia de cálculo, sino la velocidad de transferencia de datos. Romper el límite físico del encapsulado permite a las empresas entrenar LLMs exponencialmente más grandes en menos tiempo, reactivando la competencia en el hardware de supercomputación.",
+      "tags": [
+        "Hardware",
+        "Intel",
+        "Semiconductores",
+        "Infraestructura IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "ed41eb46-9b7f-43ad-9eeb-4104e82832ce",
+      "titulo": "Instagram pone coto a la IA que se hace pasar por realidad",
+      "resumen": "Hubo un tiempo en el que las imágenes generadas con inteligencia artificial eran fácilmente reconocibles por sus imperfecciones, desde manos con seis dedos hasta expresiones faciales poco naturales.",
+      "url": "https://www.muycomputer.com/2026/12/04/instagram-pone-coto-a-la-ia-que-se-hace-pasar-por-realidad/",
+      "imagen": "https://picsum.photos/seed/101/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-04T18:12:15.000Z",
+      "fechaAgregada": "2026-12-05T14:33:52.527Z",
+      "puntosClave": [
+        "Instagram endurece sus políticas para detectar y etiquetar contenidos hiperrealistas generados por inteligencia artificial.",
+        "El salto cualitativo de los modelos generativos ha eliminado los fallos anatómicos del pasado, complicando la distinción a simple vista.",
+        "La medida busca mitigar la propagación de desinformación y frenar el uso engañoso de 'deepfakes' fotorrealistas en redes sociales."
+      ],
+      "porQueImporta": "El movimiento de Meta sienta un precedente regulatorio que obligará a los creadores y empresas de IA a implementar metadatos de trazabilidad (como el estándar C2PA) en sus herramientas generativas si quieren mantener su alcance e integración en las principales plataformas globales.",
+      "tags": [
+        "Meta",
+        "Instagram",
+        "IA Generativa",
+        "Deepfakes"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "71c054c5-84b6-4782-9c71-025250e3099b",
+      "titulo": "El número de multimillonarios supera los 3.000 por primera vez y su fortuna se ha más que duplicado en la última década",
+      "resumen": "La Real Academia (RAE) define “multimillonario” como aquel que tiene “muchos millones”, una clase de persona con la que no es habitual cruzarse al caminar por la calle o ir a comprar pan al súper.",
+      "url": "https://www.xataka.com/empresas-y-economia/alguien-ha-calculado-cuantos-multimillonarios-hay-mundo-cuanto-patrimonio-manejan-se-ha-encontrado-cifras-record",
+      "imagen": "https://i.blogs.es/980551/54348704457_ab73799054_k/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-04T15:00:00.000Z",
+      "fechaAgregada": "2026-12-05T14:33:48.428Z",
+      "puntosClave": [
+        "El número de fortunas globales ha superado el hito histórico de los 3.000 multimillonarios.",
+        "El patrimonio acumulado por este grupo exclusivo se ha multiplicado por más de dos en los últimos diez años.",
+        "La concentración de capital alcanza niveles nunca antes vistos en la economía moderna."
+      ],
+      "porQueImporta": "Esta acumulación de riqueza acelerada se traduce directamente en una capacidad de inversión masiva e ininterrumpida hacia infraestructuras de IA, donde grandes capitales individuales están financiando startups clave y centros de datos de última generación.",
+      "tags": [
+        "Economía",
+        "Inversión",
+        "Tendencias",
+        "Tecnología"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "911e7fa4-a92e-43d5-8822-9e99fef4b5c3",
+      "titulo": "Tailscale añade cifrado poscuántico a sus conexiones con un esquema híbrido basado en ML-KEM-768",
+      "resumen": "Tailscale ha añadido cifrado poscuántico a las conexiones entre dispositivos de su red privada, según confirma el listado de cambios en su infraestructura.",
+      "url": "https://www.redeszone.net/noticias/seguridad/tailscale-cifrado-poscuantico-mlkem768/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/representacion-conceptual-haz-particulas-luminosas-atravesando-conducto.jpg",
+      "fuente": "RedesZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-04T10:05:12.000Z",
+      "fechaAgregada": "2026-12-05T14:33:50.900Z",
+      "puntosClave": [
+        "Tailscale ha integrado protección criptográfica poscuántica para blindar el tráfico directo entre los dispositivos de sus redes privadas.",
+        "La actualización implementa el estándar ML-KEM-768 mediante una arquitectura híbrida que combina la seguridad tradicional con la resistencia cuántica.",
+        "Esta mejora se despliega de forma transparente en la infraestructura existente para mitigar ataques de interceptación a largo plazo."
+      ],
+      "porQueImporta": "Anticipa la amenaza de 'capturar ahora, descifrar después' al permitir que empresas y desarrolladores aseguren sus redes VPN contra la futura computación cuántica, garantizando la confidencialidad de datos críticos sin mermar el rendimiento actual.",
+      "tags": [
+        "Ciberseguridad",
+        "Criptografía Poscuántica",
+        "Redes",
+        "Tailscale"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "c3ce5b3a-7c1a-4da5-9ec6-4e31a9f3cdb7",
+      "titulo": "Taylor Swift no quiere que la inteligencia artificial cante por ella",
+      "resumen": "Pocas artistas han defendido con tanta determinación el control sobre sus propias creaciones como Taylor Swift. Su decisión de volver a grabar buena parte de su discografía, bajo el sello Taylor’s Version, convirtió una disputa por los derechos de sus grabaciones originales en uno de los grandes…",
+      "url": "https://www.muycomputer.com/2026/12/03/taylor-swift-no-quiere-que-la-inteligencia-artificial-cante-por-ella/",
+      "imagen": "https://picsum.photos/seed/446/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T19:03:40.000Z",
+      "fechaAgregada": "2026-12-05T14:33:52.528Z",
+      "puntosClave": [
+        "Taylor Swift traslada su histórica defensa del copyright musical al terreno del entrenamiento y la clonación vocal por IA.",
+        "La artista busca sienta un precedente legal para evitar que los algoritmos utilicen su registro vocal o composición sin licencia explícita.",
+        "La postura de la cantante refuerza la presión de la industria creativa contra los vacíos legales del uso de datos por grandes modelos."
+      ],
+      "porQueImporta": "El posicionamiento de figuras globales como Swift obliga a las empresas de IA generativa de audio a replantear la arquitectura de sus datasets y a negociar marcos de licenciamiento directo, transformando el desarrollo técnico hacia modelos estrictamente éticos y legalmente auditables.",
+      "tags": [
+        "IA Generativa",
+        "Derechos de Autor",
+        "Audio AI",
+        "Legislación IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "6dc40921-b9ba-44c4-9738-ed198545d95d",
+      "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
+      "resumen": "Un bufete internacional de abogados lleva a OpenAI ante el Consejo de Derechos Humanos de la ONU ante el riesgo que suponen sus emisiones de efecto invernadero",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4IRGMERGLNHPBI4SIMJ7VM32UI.jpg?auth=193b69d5c620ab4ea9e396e4f59511644167a64e55ff8ecde1216c136e40f42b",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T12:48:26.000Z",
+      "fechaAgregada": "2026-12-05T14:33:49.061Z",
+      "puntosClave": [
+        "Un bufete internacional escala la huella de carbono de OpenAI al Consejo de Derechos Humanos de la ONU, vinculando las emisiones de la IA con el impacto climático global.",
+        "Las grandes empresas del sector evitan fijar límites vinculantes a la desorbitada demanda energética requerida para entrenar y ejecutar sus modelos.",
+        "El caso sienta un precedente que desplaza el debate de la responsabilidad social corporativa hacia la gobernanza climática y la regulación legal internacional."
+      ],
+      "porQueImporta": "Esta acción legal marca el inicio de una fiscalización regulatoria severa sobre la infraestructura del sector. Forzará a la industria a priorizar la optimización energética y el 'Green AI', condicionando el diseño de futuros modelos y aumentando la exigencia de transparencia ESG para las empresas que despliegan IA a gran escala.",
+      "tags": [
+        "OpenAI",
+        "Sostenibilidad",
+        "Regulación",
+        "Gobernanza de la IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "86b13996-0cb1-4a45-af0e-e73e0dd502f9",
+      "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+      "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+      "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T15:38:32.000Z",
+      "fechaAgregada": "2026-12-05T14:33:49.061Z",
+      "puntosClave": [
+        "Anthropic prepara un anuncio inminente sobre criptografía que ha desatado especulaciones en la comunidad tecnológica.",
+        "Expertos temen que los nuevos modelos de IA tengan la capacidad de vulnerar los estándares de cifrado que protegen la web.",
+        "El avance anticipa una aceleración forzada en la adopción de infraestructuras de seguridad de última generación."
+      ],
+      "porQueImporta": "Si la IA logra romper los algoritmos de cifrado actuales, la confianza en la banca digital, las comunicaciones privadas y la firma de código colapsará, obligando a empresas y desarrolladores a rediseñar de inmediato toda la arquitectura de seguridad de internet.",
+      "tags": [
+        "Anthropic",
+        "Ciberseguridad",
+        "Criptografía",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "e564649f-03e8-4297-9b73-d7f53bcd6ebc",
+      "titulo": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
+      "resumen": "La IA podrá ayudar a detectar antes el riesgo de demencia y facilitar el seguimiento, la intervención y el apoyo a las personas afectadas",
+      "url": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/N6SC4KCOJNBH7CGXVJOQIAQSLE.jpg?auth=8ddbb733ea502f29c6fb8f974c8e6f0024664d50a757d856860517368e69f488",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T04:30:01.000Z",
+      "fechaAgregada": "2026-12-05T14:33:49.061Z",
+      "puntosClave": [
+        "Nuevos modelos predictivos de IA identifican patrones biológicos y conductuales sutiles previos al deterioro cognitivo visible.",
+        "El enfoque traslada la atención médica desde la reacción sintomática tardía hacia la medicina preventiva personalizada.",
+        "La tecnología optimiza la monitorización continua y la asignación temprana de recursos terapéuticos para pacientes de alto riesgo."
+      ],
+      "porQueImporta": "Abre un mercado crítico para el desarrollo de algoritmos de diagnóstico precoz y biomarcadores digitales, impulsando a las empresas de HealthTech a colaborar con sistemas sanitarios públicos bajo estrictos marcos de validación clínica.",
+      "tags": [
+        "Salud",
+        "Machine Learning",
+        "Medicina Predictiva",
+        "HealthTech"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
