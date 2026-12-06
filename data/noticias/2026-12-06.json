@@ -1,0 +1,252 @@
+{
+  "fecha": "2026-12-06",
+  "generado": "2026-12-06T15:00:27.273Z",
+  "total": 11,
+  "enriquecidasConIA": 3,
+  "noticias": [
+    {
+      "id": "3661d508-a0b2-42e1-8a1c-27a3c7db8e55",
+      "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+      "resumen": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organizar el amigo invisible de cada año. Y hemos llegado a esa fecha.",
+      "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+      "imagen": "https://i.blogs.es/846c91/dot-amigo-invisible-ia-lab/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T13:02:20.000Z",
+      "fechaAgregada": "2026-12-06T14:34:04.485Z",
+      "puntosClave": [
+        "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro.",
+        "Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organizar el amigo invisible de cada año.",
+        "Y hemos llegado a esa fecha."
+      ],
+      "porQueImporta": "«Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "1d8fe62b-1c27-4e52-9b72-06c4646bc8eb",
+      "titulo": "Qualcomm quiere llevar la IA de los smartphones a otro nivel",
+      "resumen": "La creciente presencia de la inteligencia artificial en los smartphones está empezando a plantear desafíos que no se resuelven únicamente incrementando la capacidad de procesamiento de sus SoC.",
+      "url": "https://www.muycomputer.com/2026/12/06/qualcomm-quiere-llevar-la-ia-de-los-smartphones-a-otro-nivel/",
+      "imagen": "https://picsum.photos/seed/454/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T12:01:08.000Z",
+      "fechaAgregada": "2026-12-06T14:34:08.578Z",
+      "puntosClave": [
+        "La creciente presencia de la inteligencia artificial en los smartphones está empezando a plantear desafíos que no se resuelven únicamente…"
+      ],
+      "porQueImporta": "«Qualcomm quiere llevar la IA de los smartphones a otro nivel» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "e5575516-a501-4cdf-a34a-626f3460ba49",
+      "titulo": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA",
+      "resumen": "Tu inteligencia personal. Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia artificial.",
+      "url": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Jan-AI-Robot-Logo.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T09:00:00.000Z",
+      "fechaAgregada": "2026-12-06T14:34:04.654Z",
+      "puntosClave": [
+        "Tu inteligencia personal.",
+        "Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia…"
+      ],
+      "porQueImporta": "«Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios…» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "fc02a377-48d4-4b9a-9700-a47155d3409d",
+      "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+      "resumen": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de ello.",
+      "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+      "imagen": "https://i.blogs.es/3e9077/cerebro-y-claves-hacia-el-candado-digital/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T08:17:00.000Z",
+      "fechaAgregada": "2026-12-06T14:34:04.486Z",
+      "puntosClave": [
+        "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica",
+        "lo que hizo que saltaran todas las alarmas",
+        "la privacidad en internet (y todos los servicios que albergan) dependen de ello."
+      ],
+      "porQueImporta": "«OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "736524d2-953f-4ed1-b7bf-0e0c6ffea357",
+      "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+      "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los más jóvenes nunca lleguen a desarrollarlas",
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/OUPUG6CCLJFPNO7TCKULX5RH5Y.jpg?auth=3dd5ab8c36ba016951d308c5201cdddb9330cf7960ccac607aa06dcd3cae45d0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T04:30:01.000Z",
+      "fechaAgregada": "2026-12-06T14:34:05.281Z",
+      "puntosClave": [
+        "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir.",
+        "Los expertos alertan de un riesgo aún mayor: que los más jóvenes nunca lleguen a desarrollarlas"
+      ],
+      "porQueImporta": "«El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "376f44c4-e6b2-4472-9b86-e6806f26890f",
+      "titulo": "Intel rompe barreras en la fabricación de chips para IA con encapsulados de 120 mm",
+      "resumen": "Los aceleradores de inteligencia artificial necesitan cada vez más potencia, memoria y capacidad para mover datos entre sus componentes. Y eso está llevando a la industria de los semiconductores a explorar un terreno que hasta hace poco parecía reservado a diseños excepcionales: los encapsulados…",
+      "url": "https://www.muycomputer.com/2026/12/04/intel-rompe-barreras-en-la-fabricacion-de-chips-para-ia-con-encapsulados-de-120-mm/",
+      "imagen": "https://picsum.photos/seed/50/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-04T18:59:11.000Z",
+      "fechaAgregada": "2026-12-06T14:34:08.579Z",
+      "puntosClave": [
+        "Los aceleradores de inteligencia artificial necesitan cada vez más potencia, memoria y capacidad para mover datos entre sus componentes.",
+        "Y eso está llevando a la industria de los semiconductores a explorar un terreno que hasta hace poco parecía reservado a diseños…"
+      ],
+      "porQueImporta": "«Intel rompe barreras en la fabricación de chips para IA con encapsulados de 120…» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "f2f6b75a-669a-4896-bd7c-ed54b515db1e",
+      "titulo": "Instagram pone coto a la IA que se hace pasar por realidad",
+      "resumen": "Hubo un tiempo en el que las imágenes generadas con inteligencia artificial eran fácilmente reconocibles por sus imperfecciones, desde manos con seis dedos hasta expresiones faciales poco naturales.",
+      "url": "https://www.muycomputer.com/2026/12/04/instagram-pone-coto-a-la-ia-que-se-hace-pasar-por-realidad/",
+      "imagen": "https://picsum.photos/seed/47/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-04T18:12:15.000Z",
+      "fechaAgregada": "2026-12-06T14:34:08.579Z",
+      "puntosClave": [
+        "Hubo un tiempo en el que las imágenes generadas con inteligencia artificial eran fácilmente reconocibles por sus imperfecciones",
+        "desde manos con seis dedos hasta expresiones faciales poco naturales."
+      ],
+      "porQueImporta": "«Instagram pone coto a la IA que se hace pasar por realidad» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "59db1ad4-1bb5-40ee-86ae-18afa371e374",
+      "titulo": "Taylor Swift no quiere que la inteligencia artificial cante por ella",
+      "resumen": "Pocas artistas han defendido con tanta determinación el control sobre sus propias creaciones como Taylor Swift. Su decisión de volver a grabar buena parte de su discografía, bajo el sello Taylor’s Version, convirtió una disputa por los derechos de sus grabaciones originales en uno de los grandes…",
+      "url": "https://www.muycomputer.com/2026/12/03/taylor-swift-no-quiere-que-la-inteligencia-artificial-cante-por-ella/",
+      "imagen": "https://picsum.photos/seed/223/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T19:03:40.000Z",
+      "fechaAgregada": "2026-12-06T14:34:08.580Z",
+      "puntosClave": [
+        "Taylor Swift extiende su histórica defensa de la propiedad intelectual al terreno de la IA generativa, rechazando la clonación no autorizada de su voz.",
+        "La postura de la artista busca frenar el uso de su catálogo e identidad sonora en el entrenamiento de modelos de audio generativo sin su consentimiento.",
+        "Este movimiento sienta un precedente decisivo para el resto de la industria discográfica en la batalla legal contra la suplantación sintética."
+      ],
+      "porQueImporta": "El rechazo explícito de figuras de alto impacto acelera la regulación legal de la clonación vocal y fuerza a las desarrolladoras de IA a implementar sistemas de licencias estrictos y filtros de copyright antes de comercializar sus modelos musicales.",
+      "tags": [
+        "IA Musical",
+        "Derechos de Autor",
+        "Clonación Vocal",
+        "Legal Tech"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "5ad9b5e3-de89-4de3-8af1-f06d68223467",
+      "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
+      "resumen": "Un bufete internacional de abogados lleva a OpenAI ante el Consejo de Derechos Humanos de la ONU ante el riesgo que suponen sus emisiones de efecto invernadero",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4IRGMERGLNHPBI4SIMJ7VM32UI.jpg?auth=193b69d5c620ab4ea9e396e4f59511644167a64e55ff8ecde1216c136e40f42b",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T12:48:26.000Z",
+      "fechaAgregada": "2026-12-06T14:34:05.281Z",
+      "puntosClave": [
+        "Un bufete internacional ha denunciado a OpenAI ante el Consejo de Derechos Humanos de la ONU por el impacto ambiental de sus modelos de IA.",
+        "Las grandes tecnológicas enfrentan duras críticas por resistirse a establecer límites estrictos al elevado consumo energético de su infraestructura.",
+        "El caso sienta un precedente que vincula la huella de carbono de los centros de datos con los derechos humanos a nivel global."
+      ],
+      "porQueImporta": "Esta escalada legal ante la ONU anticipa futuras regulaciones ambientales que podrían encarecer el entrenamiento de LLMs y obligar a desarrolladores y empresas a auditar la huella ecológica de sus aplicaciones de IA.",
+      "tags": [
+        "OpenAI",
+        "Sostenibilidad",
+        "RegulaciónIA",
+        "CentrosDeDatos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "9d221b95-deb8-4058-b002-d9204d803d5d",
+      "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+      "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+      "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T15:38:32.000Z",
+      "fechaAgregada": "2026-12-06T14:34:05.281Z",
+      "puntosClave": [
+        "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos…"
+      ],
+      "porQueImporta": "«Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Anthropic"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "789a8bd0-1223-4de0-b75f-b6f45f4e256d",
+      "titulo": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
+      "resumen": "La IA podrá ayudar a detectar antes el riesgo de demencia y facilitar el seguimiento, la intervención y el apoyo a las personas afectadas",
+      "url": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/N6SC4KCOJNBH7CGXVJOQIAQSLE.jpg?auth=8ddbb733ea502f29c6fb8f974c8e6f0024664d50a757d856860517368e69f488",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T04:30:01.000Z",
+      "fechaAgregada": "2026-12-06T14:34:05.281Z",
+      "puntosClave": [
+        "Modelos de aprendizaje automático logran identificar patrones sutiles de deterioro cognitivo previo a la aparición de manifestaciones clínicas.",
+        "La tecnología permite optimizar el seguimiento continuo del paciente y estructurar planes de intervención médica temprana altamente personalizados.",
+        "El enfoque transforma la gestión neurológica al priorizar la medicina preventiva y proactiva sobre el tratamiento reactivo de la enfermedad."
+      ],
+      "porQueImporta": "Para la industria MedTech y los desarrolladores de IA, este avance impulsa la creación de algoritmos especializados en datos biomédicos complejos, abriendo un mercado clave para integrar analítica predictiva en dispositivos portátiles ('wearables') y plataformas de salud global.",
+      "tags": [
+        "MedTech",
+        "Salud",
+        "IA Predictiva",
+        "Biomedicina"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
