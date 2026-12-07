@@ -1,0 +1,335 @@
+{
+  "fecha": "2026-12-07",
+  "generado": "2026-12-07T17:38:23.262Z",
+  "total": 14,
+  "enriquecidasConIA": 8,
+  "noticias": [
+    {
+      "id": "373e446f-d1ef-4d4c-856f-e89ea590f495",
+      "titulo": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
+      "resumen": "La IA se ha convertido en la excusa favorita de muchas tecnológicas para recortar plantillas, mientras a los más jóvenes les cuesta más entrar en el sector. Narayana Murthy, fundador de Infosys, defiende ahora lo contrario: que las empresas sigan contratando a recién graduados.",
+      "url": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+      "imagen": "https://i.blogs.es/618d98/murthy-y-los-empleos-junior/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T15:00:19.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.110Z",
+      "puntosClave": [
+        "El fundador de Infosys advierte que prescindir de los recién graduados en favor de la automatización compromete el futuro operativo de las empresas.",
+        "Frente a la tendencia del sector tech de usar la IA como pretexto para recortar plantillas, se defiende el valor estratégico del talento joven.",
+        "La falta de contrataciones junior amenaza con romper la cadena de aprendizaje y generar una escasez crítica de expertos en los próximos años."
+      ],
+      "porQueImporta": "Esta postura desafía la narrativa dominante de la eficiencia inmediata vía automatización. Recuerda a la industria que, si se elimina la base junior hoy, las empresas no tendrán desarrolladores senior capaces de supervisar y hacer evolucionar los propios sistemas de IA mañana.",
+      "tags": [
+        "Empleo Tech",
+        "Talento Junior",
+        "Estrategia Empresarial",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "486c2c89-d33a-4c14-ae01-9d2b29270c6d",
+      "titulo": "Comparativa de empresas de memoria: ¿cuál es mejor para invertir? Samsung vs Micron vs SK Hynix vs Sandisk",
+      "resumen": "En 2026 la bolsa estadounidense ha vivido una auténtica montaña rusa y mucha culpa de ello la tienen las empresas tecnológicas vinculadas a la inteligencia artificial.",
+      "url": "https://www.adslzone.net/noticias/fintech/comparativa-empresas-memoria-invertir-sandisk-micron-sk-hynix/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/rotura-stock-bolsa-memorias.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T14:54:30.000Z",
+      "fechaAgregada": "2026-12-07T17:19:52.829Z",
+      "puntosClave": [
+        "En 2026 la bolsa estadounidense ha vivido una auténtica montaña rusa y mucha culpa de ello la tienen las empresas tecnológicas vinculadas…"
+      ],
+      "porQueImporta": "«Comparativa de empresas de memoria: ¿cuál es mejor para invertir?» según ADSLZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "9b929311-61c2-40c0-a1a1-71f8e5b859d7",
+      "titulo": "Si quieres un móvil que haga buenas fotos, esta sería mi elección: un Google Pixel que vuelve de oferta tras el Black Friday",
+      "resumen": "Una de las mejores ofertas en móviles durante el Black Friday fue la del Google Pixel 11 Pro XL que bajó hasta 949 euros. Tras unos días, volvemos a encontrarlo de oferta a un precio similar, ya que MediaMarkt ahora mismo lo tiene por 999 euros.",
+      "url": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
+      "imagen": "https://i.blogs.es/96756a/google-pixel-11-pro-xl/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T14:18:20.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.110Z",
+      "puntosClave": [
+        "Una de las mejores ofertas en móviles durante el Black Friday fue la del Google Pixel 11 Pro XL que bajó hasta 949 euros.",
+        "Tras unos días, volvemos a encontrarlo de oferta a un precio similar, ya que MediaMarkt ahora mismo lo tiene por 999 euros."
+      ],
+      "porQueImporta": "«Si quieres un móvil que haga buenas fotos, esta sería mi elección: un Google…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "2ba2f849-ad4f-4ce7-9cdb-745c40b350bb",
+      "titulo": "La IA revoluciona la fabricación de discos duros y abre la puerta a capacidades nunca vistas",
+      "resumen": "Los discos duros actuales tienen un límite, y no podemos fabricar uno con capacidad «infinita», por lo que se necesitan nuevas técnicas, materiales y procesos para hacerlos posibles, y que sean funcionales, no se estropeen, y, sobre todo, rentables en cuanto a precio de fabricación y venta.",
+      "url": "https://hardzone.es/noticias/componentes/fabricacion-discos-duros-ilimitados-ia/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2021/02/hdd-1.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T14:00:37.000Z",
+      "fechaAgregada": "2026-12-07T17:19:55.485Z",
+      "puntosClave": [
+        "La IA se integra en el diseño de hardware para superar las barreras físicas que limitan la densidad de datos en los discos duros actuales.",
+        "Nuevos algoritmos optimizan procesos y materiales avanzados, garantizando la fiabilidad de las unidades sin disparar sus costes de producción.",
+        "El avance busca viabilizar la fabricación en masa de almacenamiento de altísima capacidad a precios competitivos para el mercado."
+      ],
+      "porQueImporta": "La infraestructura para entrenar y desplegar modelos masivos de IA requiere almacenamiento a gran escala a bajo coste; aplicar IA a la fabricación de hardware resuelve el cuello de botella físico de los data centers.",
+      "tags": [
+        "Hardware",
+        "Almacenamiento",
+        "Infraestructura",
+        "Innovación"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "a46e3e54-57c0-4777-b8b2-3d7ef388fe1b",
+      "titulo": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+      "resumen": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub.",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "imagen": "https://i.blogs.es/a8ab39/esfera-iridiscente-con-red-neuronal/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T12:30:00.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.111Z",
+      "puntosClave": [
+        "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado…",
+        "Sus resultados llegaron en forma de seis documentos que ha publicado en GitHub."
+      ],
+      "porQueImporta": "«OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "d21f5dde-2f6d-43e1-ae98-a5ea81038603",
+      "titulo": "Este truco para usar ChatGPT y otras IA te ayudará a garantizar que la información que te den sea correcta",
+      "resumen": "Trabajar con la IA es algo que se ha convertido en rutina para miles de personas. No obstante, lo que no todo el mundo quiere asimilar es que, en muchos casos, las respuestas que proporcionan ChatGPT, Gemini o Claude son erróneas.",
+      "url": "https://www.adslzone.net/noticias/ia/truco-chatgpt-respuestas-correctas/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/Chica-sorpresa-logos-varias-IA.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T11:04:19.000Z",
+      "fechaAgregada": "2026-12-07T17:19:52.829Z",
+      "puntosClave": [
+        "Trabajar con la IA es algo que se ha convertido en rutina para miles de personas.",
+        "No obstante, lo que no todo el mundo quiere asimilar es que, en muchos casos, las respuestas que proporcionan ChatGPT, Gemini o Claude son…"
+      ],
+      "porQueImporta": "«Este truco para usar ChatGPT y otras IA te ayudará a garantizar…» según ADSLZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "a1b960d9-bb66-44ee-9765-1bacd73d0a86",
+      "titulo": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+      "resumen": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios.",
+      "url": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "imagen": "https://i.blogs.es/0c1b38/bill-gates/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T11:00:00.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.112Z",
+      "puntosClave": [
+        "Bill Gates proyecta una era donde los ciberataques de alto impacto se convertirán en un titular noticioso semanal casi inevitable.",
+        "La postura del cofundador de Microsoft marca un giro notable, pasando de su tradicional optimismo tecnológico a una alerta severa sobre seguridad.",
+        "Las declaraciones en el evento de IA sugieren que la aceleración de estas herramientas también está sofisticando los vectores de ataque globales."
+      ],
+      "porQueImporta": "La advertencia de Gates exige desplazar la ciberseguridad al centro del ciclo de desarrollo; las empresas y desarrolladores deben asumir que la resiliencia defensiva impulsada por IA ya no es una opción, sino una condición crítica de supervivencia operativa.",
+      "tags": [
+        "Ciberseguridad",
+        "Bill Gates",
+        "Seguridad IA",
+        "Tendencias Tech"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "491f4f4e-9bbf-4146-81a6-f882695459a7",
+      "titulo": "AMD prepara su propio DLSS 5 y promete llevar FSR a más tarjetas gráficas Radeon",
+      "resumen": "En 2026 no hemos visto ninguna nueva gráfica por parte de NVIDIA, Intel y AMD, sin embargo, el equipo verde se sacó de la manga DLSS 5, una tecnología de renderizado neuronal que permite exprimir al máximo los modelos ya disponibles en el mercado, una tecnología en la que AMD está trabajando según…",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/amd-dlss-fsr-tarjetas-graficas-radeon/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/oficnas-amd.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T09:32:44.000Z",
+      "fechaAgregada": "2026-12-07T17:19:55.486Z",
+      "puntosClave": [
+        "En 2026 no hemos visto ninguna nueva gráfica por parte de NVIDIA",
+        "el equipo verde se sacó de la manga DLSS 5",
+        "una tecnología de renderizado neuronal que permite exprimir al máximo los modelos ya disponibles en el mercado"
+      ],
+      "porQueImporta": "«AMD prepara su propio DLSS 5 y promete llevar FSR a más tarjetas gráficas Radeon» según HardZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "NVIDIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "e1fcbbc5-9745-4874-849a-e129e2b0e90c",
+      "titulo": "Tu NVIDIA RTX 30 puede ganar hasta un 15 % más de rendimiento en juegos gracias a este mod de DLSS",
+      "resumen": "Cambiar de gráfica en la actualidad con los precios por las nubes está agudizando el ingenio de los modders, quienes están haciendo todo lo posible para poder modificar el rendimiento del hardware antiguo.",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/mod-dlssg-sm86-mejora-dlss-rtx-rtx/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/03/rtx-3060-ti.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T07:57:38.000Z",
+      "fechaAgregada": "2026-12-07T17:19:55.486Z",
+      "puntosClave": [
+        "La comunidad de modders ha desarrollado una modificación que permite a las GPUs NVIDIA RTX serie 30 ejecutar versiones más eficientes de DLSS.",
+        "El mod logra optimizar el uso de los Tensor Cores de arquitectura Ampere, alcanzando hasta un 15 % de mejora en la tasa de fotogramas.",
+        "Esta solución alternativa surge como respuesta directa al alto coste actual de actualizar el hardware gráfico."
+      ],
+      "porQueImporta": "Demuestra cómo la optimización por software mediante algoritmos de escalado por IA puede extender la vida útil del hardware existente, desafiando las estrategias de obsolescencia comercial de los fabricantes de semiconductores.",
+      "tags": [
+        "Hardware",
+        "NVIDIA",
+        "DLSS",
+        "Optimización"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "0796f727-1c6d-4e78-a2bb-5df1e5b90de3",
+      "titulo": "La carrera secreta de la NSA para frenar a la IA: \"No hay forma de mantener un monopolio sobre las matemáticas\"",
+      "resumen": "Habemus nuevo capítulo en el culebrón que amenaza la seguridad de internet mediante el cifrado criptográfico que hay detrás, esto es, las matemáticas que protegen operaciones como entrar en una cuenta, pagar algo que compras online o mandar un mensaje.",
+      "url": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+      "imagen": "https://i.blogs.es/7f76f9/lupa-iluminando-un-candado-digital/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T07:43:07.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.112Z",
+      "puntosClave": [
+        "La NSA trabaja a marchas forzadas para contrarrestar la capacidad de la IA de vulnerar los sistemas de cifrado tradicionales.",
+        "La ciberseguridad global —desde transacciones bancarias hasta mensajería privada— enfrenta un riesgo sistémico si los modelos de IA descifran su base matemática.",
+        "La imposibilidad de democratizar o monopolizar los avances matemáticos impide que las potencias mantengan el control exclusivo sobre estas amenazas."
+      ],
+      "porQueImporta": "Esta carrera obliga a desarrolladores y empresas a acelerar de inmediato la adopción de algoritmos criptográficos resistentes a la IA, ya que la infraestructura actual de autenticación y privacidad en internet se encamina a una rápida obsolescencia.",
+      "tags": [
+        "Ciberseguridad",
+        "Criptografía",
+        "NSA",
+        "Seguridad IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "a24ded63-2d91-4447-8dab-75b08d933e46",
+      "titulo": "Iban a llevar agua a una aldea de Galicia y acabaron encontrando más de 3.400 monedas romanas enterradas desde hace 1.600 años",
+      "resumen": "Está claro que la arqueología no empieza siempre a partir de la llegada de un equipo de especialistas a un lugar concreto. Hay que remontarse a finales de mayo de 1991 cuando, unos operarios con pala en mano, abrieron una zanja en Quintá, una pequeña aldea de la parroquia de A Grade, en Chantada.",
+      "url": "https://www.xataka.com/magnet/iban-a-llevar-agua-a-aldea-galicia-acabaron-encontrando-3-400-monedas-romanas-enterradas-hace-1-600-anos",
+      "imagen": "https://i.blogs.es/9a681b/monton-de-monedas-antiguas-oxidadas/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T07:00:24.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.113Z",
+      "puntosClave": [
+        "Un trabajo rutinario de canalización de agua en 1991 desenterró accidentalmente un tesoro de más de 3.400 monedas romanas en Chantada, Galicia.",
+        "El yacimiento permaneció oculto durante 1.600 años hasta que la maquinaria de obra civil topó con el depósito histórico.",
+        "El suceso demuestra cómo los descubrimientos de gran valor patrimonial suelen ocurrir al margen de las campañas arqueológicas planificadas."
+      ],
+      "porQueImporta": "Estos hallazgos fortuitos evidencian la necesidad de integrar IA geoespacial y escaneo LiDAR predictivo en la planificación de obras públicas, permitiendo a empresas e ingenieros detectar anomalias subterráneas antes de excavar y protegiendo el patrimonio mediante visión por computador.",
+      "tags": [
+        "IA Geoespacial",
+        "Arqueología Tech",
+        "Computer Vision",
+        "LiDAR"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "b5092b32-55d0-48ad-8564-271706d95ede",
+      "titulo": "YouTube pone coto al negocio de la música generada con IA",
+      "resumen": "La capacidad de la inteligencia artificial para generar miles de canciones en muy poco tiempo empieza a plantear un problema económico de considerable magnitud para la industria musical.",
+      "url": "https://www.muycomputer.com/2026/12/06/youtube-pone-coto-al-negocio-de-la-musica-generada-con-ia/",
+      "imagen": "https://picsum.photos/seed/28/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T19:33:29.000Z",
+      "fechaAgregada": "2026-12-07T17:19:56.559Z",
+      "puntosClave": [
+        "La capacidad de la inteligencia artificial para generar miles de canciones en muy poco tiempo empieza a plantear un problema económico…"
+      ],
+      "porQueImporta": "«YouTube pone coto al negocio de la música generada con IA» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "cd02521d-a9c6-42dd-a71c-1d17335fe6f5",
+      "titulo": "Qualcomm quiere llevar la IA de los smartphones a otro nivel",
+      "resumen": "La creciente presencia de la inteligencia artificial en los smartphones está empezando a plantear desafíos que no se resuelven únicamente incrementando la capacidad de procesamiento de sus SoC.",
+      "url": "https://www.muycomputer.com/2026/12/06/qualcomm-quiere-llevar-la-ia-de-los-smartphones-a-otro-nivel/",
+      "imagen": "https://picsum.photos/seed/3/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T12:01:08.000Z",
+      "fechaAgregada": "2026-12-07T17:19:56.559Z",
+      "puntosClave": [
+        "La simple adición de potencia bruta en los procesadores móviles resulta insuficiente ante la complejidad de los modelos de IA actuales.",
+        "Qualcomm busca superar las limitaciones físicas de los procesadores actuales centrándose en la eficiencia energética y la gestión de memoria.",
+        "El cambio de paradigma impulsará la migración de la IA generativa desde los servidores en la nube hacia la ejecución directa en el propio dispositivo."
+      ],
+      "porQueImporta": "Para la industria y los desarrolladores, este enfoque desbloquea la ejecución de modelos de IA locales sin latencia y con máxima privacidad, reduciendo la dependencia de costosas infraestructuras en la nube y abriendo la puerta a una nueva generación de software móvil optimizado para el 'edge computing'.",
+      "tags": [
+        "Qualcomm",
+        "Edge AI",
+        "Hardware",
+        "Smartphones"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "ff22e903-9ada-46f3-9a97-b4b9d5d2b176",
+      "titulo": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA",
+      "resumen": "Tu inteligencia personal. Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia artificial.",
+      "url": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Jan-AI-Robot-Logo.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T09:00:00.000Z",
+      "fechaAgregada": "2026-12-07T17:19:51.218Z",
+      "puntosClave": [
+        "La aplicación Jan permite ejecutar y chatear con múltiples modelos de inteligencia artificial directamente en el ordenador del usuario.",
+        "Se trata de una solución completamente gratuita y de código abierto que busca democratizar el acceso local a la IA.",
+        "Ofrece una alternativa privada al software comercial en la nube, permitiendo elegir el modelo que mejor se adapte a cada tarea."
+      ],
+      "porQueImporta": "Herramientas como Jan impulsan la soberanía de datos y la privacidad al procesar la IA en local, permitiendo a desarrolladores y empresas probar distintos LLMs sin incurrir en costes de API ni exponer información confidencial a terceros.",
+      "tags": [
+        "OpenSource",
+        "LocalAI",
+        "LLMs",
+        "Privacidad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
