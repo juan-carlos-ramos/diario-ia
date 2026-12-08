@@ -1,0 +1,258 @@
+{
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08T17:04:48.243Z",
+  "total": 10,
+  "enriquecidasConIA": 10,
+  "noticias": [
+    {
+      "id": "c8000f51-3229-42ce-9cfd-376f05165cd0",
+      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+      "resumen": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o menos del precio promocional de sus predecesores.",
+      "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+      "imagen": "https://i.blogs.es/027708/solen-feyissa-norcov89xm0-unsplash/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-08T10:00:23.000Z",
+      "fechaAgregada": "2026-12-08T16:57:22.746Z",
+      "puntosClave": [
+        "Anthropic reduce un 20 % los costes de procesamiento de entrada y salida en su nuevo modelo Claude Opus 5.5.",
+        "OpenAI intensifica la guerra de precios lanzando GPT-6 Sol y Luna a menos de la mitad del coste de sus versiones previas.",
+        "El sector de los LLM desplaza su eje competitivo principal desde la potencia bruta hacia la optimización del coste por inferencia."
+      ],
+      "porQueImporta": "El desplome del precio por token democratiza el uso de modelos de alta gama, permitiendo a startups y empresas escalar arquitecturas complejas y agentes autónomos sin que los costes operativos destruyan su margen de beneficio.",
+      "tags": [
+        "LLMs",
+        "OpenAI",
+        "Anthropic",
+        "EconomíaIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4d667f36-f5b0-4d02-ba01-0444e2a78e55",
+      "titulo": "La IA revoluciona la fabricación de discos duros y abre la puerta a capacidades nunca vistas",
+      "resumen": "Los discos duros actuales tienen un límite, y no podemos fabricar uno con capacidad «infinita», por lo que se necesitan nuevas técnicas, materiales y procesos para hacerlos posibles, y que sean funcionales, no se estropeen, y, sobre todo, rentables en cuanto a precio de fabricación y venta.",
+      "url": "https://hardzone.es/noticias/componentes/fabricacion-discos-duros-ilimitados-ia/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2021/02/hdd-1.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T14:00:37.000Z",
+      "fechaAgregada": "2026-12-08T16:57:27.365Z",
+      "puntosClave": [
+        "Algoritmos de aprendizaje automático están optimizando el diseño de materiales y procesos de manufactura para superar las barreras físicas del almacenamiento magnético.",
+        "La integración de la IA garantiza la estabilidad térmica y la durabilidad de los componentes en densidades de datos sin precedentes.",
+        "El nuevo enfoque busca la viabilidad comercial, reduciendo costes de producción para llevar estas unidades de ultra-alta capacidad al mercado masivo."
+      ],
+      "porQueImporta": "En una era dominada por el entrenamiento de modelos masivos de IA y el análisis de Big Data, la infraestructura de almacenamiento es un cuello de botella crítico. Optimizar la fabricación de discos mediante IA permitirá a los centros de datos escalar su capacidad por un menor coste por terabyte, sosteniendo la creciente demanda computacional global.",
+      "tags": [
+        "Hardware",
+        "Almacenamiento",
+        "Infraestructura IA",
+        "Innovación"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "05180735-6642-423c-afbe-9e9d86b152a5",
+      "titulo": "AMD prepara su propio DLSS 5 y promete llevar FSR a más tarjetas gráficas Radeon",
+      "resumen": "En 2026 no hemos visto ninguna nueva gráfica por parte de NVIDIA, Intel y AMD, sin embargo, el equipo verde se sacó de la manga DLSS 5, una tecnología de renderizado neuronal que permite exprimir al máximo los modelos ya disponibles en el mercado, una tecnología en la que AMD está trabajando según…",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/amd-dlss-fsr-tarjetas-graficas-radeon/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/oficnas-amd.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T09:32:44.000Z",
+      "fechaAgregada": "2026-12-08T16:57:27.366Z",
+      "puntosClave": [
+        "AMD prepara su respuesta directa a DLSS 5 apostando por la integración de renderizado neuronal de última generación.",
+        "El equipo rojo busca democratizar el acceso a sus tecnologías ampliando la compatibilidad de FSR en un espectro más amplio de GPUs Radeon.",
+        "La competición en el mercado gráfico evoluciona de la potencia bruta a la eficiencia algorítmica impulsada por inteligencia artificial."
+      ],
+      "porQueImporta": "La transición acelerada hacia el renderizado neuronal consolida a la IA como el pilar fundamental del procesamiento gráfico. Para los desarrolladores de videojuegos y motores 3D, esto implica rediseñar sus pipelines hacia modelos generativos en tiempo real, mientras que para los consumidores garantiza un rendimiento superior sin exigir constantes saltos de hardware.",
+      "tags": [
+        "Hardware",
+        "IA",
+        "AMD",
+        "NVIDIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "06af4ac5-c5ff-4dc5-921f-1aa9996debee",
+      "titulo": "Tu NVIDIA RTX 30 puede ganar hasta un 15 % más de rendimiento en juegos gracias a este mod de DLSS",
+      "resumen": "Cambiar de gráfica en la actualidad con los precios por las nubes está agudizando el ingenio de los modders, quienes están haciendo todo lo posible para poder modificar el rendimiento del hardware antiguo.",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/mod-dlssg-sm86-mejora-dlss-rtx-rtx/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/03/rtx-3060-ti.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-07T07:57:38.000Z",
+      "fechaAgregada": "2026-12-08T16:57:27.366Z",
+      "puntosClave": [
+        "La comunidad de modders ha logrado incrementar hasta un 15 % el rendimiento en juegos de las GPUs RTX serie 30 ajustando archivos del sistema DLSS.",
+        "Esta solución técnica surge como respuesta directa a la inflación en los precios de las tarjetas gráficas de última generación.",
+        "El mod demuestra que el software de escalado por IA de anterior generación aún tiene margen de optimización no explotado por Nvidia."
+      ],
+      "porQueImporta": "Demuestra cómo la optimización algorítmica por software puede extender la vida útil del hardware mediante IA, presionando a los grandes fabricantes a no limitar artificialmente las mejoras de rendimiento a sus arquitecturas más recientes.",
+      "tags": [
+        "NVIDIA",
+        "DLSS",
+        "Hardware",
+        "GPU"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "61949d96-6303-46e5-8fa5-616a3ac52e6d",
+      "titulo": "YouTube pone coto al negocio de la música generada con IA",
+      "resumen": "La capacidad de la inteligencia artificial para generar miles de canciones en muy poco tiempo empieza a plantear un problema económico de considerable magnitud para la industria musical.",
+      "url": "https://www.muycomputer.com/2026/12/06/youtube-pone-coto-al-negocio-de-la-musica-generada-con-ia/",
+      "imagen": "https://picsum.photos/seed/220/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T19:33:29.000Z",
+      "fechaAgregada": "2026-12-08T16:57:28.677Z",
+      "puntosClave": [
+        "YouTube implementa medidas para limitar la monetización y proliferación masiva de tracks creados mediante IA.",
+        "La sobreproducción automatizada de audio amenaza con diluir los ingresos del modelo de streaming tradicional.",
+        "La plataforma busca proteger el derecho de autor y preservar la sostenibilidad financiera de los artistas humanos."
+      ],
+      "porQueImporta": "Este movimiento fija un precedente regulatorio crítico para las plataformas de contenido, obligando a los desarrolladores de modelos de IA generativa de audio a replantear la trazabilidad, los derechos de entrenamiento y los esquemas de monetización de sus herramientas.",
+      "tags": [
+        "YouTube",
+        "IA Generativa",
+        "Industria Musical",
+        "Derechos de Autor"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "25389a3e-b8cf-4f1d-95cc-b7f49c7ef1b3",
+      "titulo": "Qualcomm quiere llevar la IA de los smartphones a otro nivel",
+      "resumen": "La creciente presencia de la inteligencia artificial en los smartphones está empezando a plantear desafíos que no se resuelven únicamente incrementando la capacidad de procesamiento de sus SoC.",
+      "url": "https://www.muycomputer.com/2026/12/06/qualcomm-quiere-llevar-la-ia-de-los-smartphones-a-otro-nivel/",
+      "imagen": "https://picsum.photos/seed/166/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T12:01:08.000Z",
+      "fechaAgregada": "2026-12-08T16:57:28.677Z",
+      "puntosClave": [
+        "La escalada bruta en la capacidad de cálculo de los SoC resulta insuficiente para las exigencias de la IA moderna en smartphones.",
+        "Qualcomm busca redefinir la arquitectura del hardware móvil enfocándose en la eficiencia energética y la optimización del ancho de banda.",
+        "El nuevo enfoque prioritario apunta a superar las limitaciones térmicas y de batería al ejecutar modelos generativos complejos directamente en el dispositivo."
+      ],
+      "porQueImporta": "Este cambio de enfoque hacia la optimización estructural permitirá a los desarrolladores desplegar modelos de lenguaje y visión localmente más sofisticados sin agotar la batería del usuario ni depender constantemente de la latencia y costes de los servidores en la nube.",
+      "tags": [
+        "Qualcomm",
+        "Hardware",
+        "Edge AI",
+        "Smartphones"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "63d4b2fe-9c6e-42fb-84dc-689677a0be31",
+      "titulo": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA",
+      "resumen": "Tu inteligencia personal. Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia artificial.",
+      "url": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Jan-AI-Robot-Logo.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T09:00:00.000Z",
+      "fechaAgregada": "2026-12-08T16:57:22.923Z",
+      "puntosClave": [
+        "Jan es un software de escritorio 'open source' que permite ejecutar modelos de IA localmente en el ordenador sin costo.",
+        "Elimina la dependencia de servidores externos, garantizando la privacidad absoluta de los datos e interacciones del usuario.",
+        "Ofrece una interfaz intuitiva para alternar entre diferentes LLMs de código abierto según las necesidades del usuario."
+      ],
+      "porQueImporta": "Impulsa la tendencia de la 'IA local', permitiendo a desarrolladores y empresas procesar información confidencial sin riesgos de filtración ni costes por API, descentralizando el dominio que gigantes como OpenAI tienen sobre la inteligencia generativa.",
+      "tags": [
+        "OpenSource",
+        "LocalAI",
+        "LLMs",
+        "Privacidad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "42a23088-db90-4623-8ec1-a67be968953f",
+      "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+      "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los más jóvenes nunca lleguen a desarrollarlas",
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/OUPUG6CCLJFPNO7TCKULX5RH5Y.jpg?auth=3dd5ab8c36ba016951d308c5201cdddb9330cf7960ccac607aa06dcd3cae45d0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T04:30:01.000Z",
+      "fechaAgregada": "2026-12-08T16:57:24.086Z",
+      "puntosClave": [
+        "La automatización intensiva amenaza con atrofiar la intuición técnica y el pensamiento crítico en profesionales experimentados.",
+        "Existe un riesgo estructural para los perfiles júnior, quienes podrían perder la fase clave de aprendizaje básico al apoyarse tempranamente en la IA.",
+        "Sectores de alta responsabilidad, como la salud y la programación, enfrentan una eventual crisis de supervisión humana cualificada."
+      ],
+      "porQueImporta": "Si la industria delega a ciegas la resolución de problemas fundamentales en la IA, creará organizaciones incapaces de auditar, corregir o innovar cuando los modelos fallen. Mantener el criterio técnico humano es el único seguro contra la obsolescencia cognitiva y los riesgos operativos.",
+      "tags": [
+        "Futuro del Trabajo",
+        "Productividad",
+        "Desarrollo de Software",
+        "Educación"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "2a292054-3b38-41a2-9021-2dcf3bf5e377",
+      "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
+      "resumen": "Un bufete internacional de abogados lleva a OpenAI ante el Consejo de Derechos Humanos de la ONU ante el riesgo que suponen sus emisiones de efecto invernadero",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4IRGMERGLNHPBI4SIMJ7VM32UI.jpg?auth=193b69d5c620ab4ea9e396e4f59511644167a64e55ff8ecde1216c136e40f42b",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T12:48:26.000Z",
+      "fechaAgregada": "2026-12-08T16:57:24.086Z",
+      "puntosClave": [
+        "Un bufete legal internacional recurre al Consejo de Derechos Humanos de la ONU para denunciar el impacto ambiental y las emisiones de OpenAI.",
+        "Las grandes tecnológicas enfrentan un escrutinio creciente por evitar compromisos firmes para reducir el desmedido consumo energético de la IA.",
+        "La presión ética sobre el sector evoluciona desde los riesgos abstractos de la AGI hacia consecuencias socioambientales directas e inmediatas."
+      ],
+      "porQueImporta": "Esta acción legal sienta un precedente que podría acelerar regulaciones ambientales estrictas para las infraestructuras de IA, forzando a empresas y desarrolladores a priorizar la eficiencia algorítmica y los costes energéticos frente al simple escalado de modelos.",
+      "tags": [
+        "OpenAI",
+        "Sostenibilidad",
+        "Regulación",
+        "Centros de Datos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "736ed5aa-399b-4876-8ce5-8e840b269551",
+      "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+      "resumen": "Anthropic tiene a punto un misterioso anuncio sobre criptografía que ha provocado todo tipo de rumores catastróficos",
+      "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VJSJ57D53NGLLNDJ2DFDHHHFFQ.jpg?auth=5190a0e47037b2f202320fd501fae5fd7f154f1f2d19a79dc265eb7dc9811788",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-11-30T15:38:32.000Z",
+      "fechaAgregada": "2026-12-08T16:57:24.086Z",
+      "puntosClave": [
+        "Anthropic prepara un anuncio sobre criptografía que ha desatado especulaciones sobre la capacidad de la IA para vulnerar la seguridad web.",
+        "Los expertos temen que los avances en inteligencia artificial aceleren la obsolescencia de los algoritmos de cifrado tradicionales.",
+        "El sector de la ciberseguridad se ve obligado a acelerar la implantación de estándares de protección más robustos y resistentes a la IA."
+      ],
+      "porQueImporta": "Un avance de esta magnitud obligaría a reconfigurar la infraestructura de ciberseguridad global, forzando a empresas y desarrolladores a migrar masivamente hacia la criptografía poscuántica para proteger transacciones, datos y comunicaciones.",
+      "tags": [
+        "Anthropic",
+        "Ciberseguridad",
+        "Criptografía",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
