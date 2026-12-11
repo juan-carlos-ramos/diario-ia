@@ -1,0 +1,333 @@
+{
+  "fecha": "2026-12-11",
+  "generado": "2026-12-11T22:21:45.086Z",
+  "total": 13,
+  "enriquecidasConIA": 13,
+  "noticias": [
+    {
+      "id": "96ac2b86-c7ac-451f-bf67-9592af09ddda",
+      "titulo": "GPT-6.3 Astra aprende a ver, escuchar y trabajar durante horas",
+      "resumen": "Apenas 24 días después de la presentación de GPT-6.2, OpenAI vuelve a elevar el listón de las capacidades de sus modelos de inteligencia artificial. Como ya vimos en septiembre, con el lanzamiento de GPT-6 Astra, buena parte de los esfuerzos de la compañía se centran en desarrollar modelos capaces…",
+      "url": "https://www.muycomputer.com/2026/12/11/gpt-6-3-astra-aprende-a-ver-escuchar-y-trabajar-durante-horas/",
+      "imagen": "https://picsum.photos/seed/131/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T18:57:31.000Z",
+      "fechaAgregada": "2026-12-11T22:11:14.551Z",
+      "puntosClave": [
+        "OpenAI acelera su ritmo de desarrollo lanzando GPT-6.3 Astra menos de un mes después de su versión previa.",
+        "La nueva iteración integra capacidades nativas de visión y audición con una estabilidad operativa prolongada.",
+        "El enfoque de la compañía se consolida hacia agentes autónomos capaces de ejecutar tareas complejas durante horas."
+      ],
+      "porQueImporta": "La capacidad de mantener flujos de trabajo autónomos durante horas sin degradación transforma la automatización empresarial, permitiendo a los desarrolladores delegar procesos complejos de software y análisis multimodal a agentes de IA de alta persistencia.",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "Multimodalidad",
+        "AgentesIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "237ebd91-0409-4bb1-9427-d6645b148263",
+      "titulo": "OpenAI cuenta por fin cuánta agua y electricidad gasta ChatGPT",
+      "resumen": "Desde que ChatGPT llegó hace cuatro años, las cifras sobre lo que gasta cada pregunta han sido para todos los gustos, desde la famosa botella de agua por cada correo de 100 palabras hasta las cinco gotas que defienden algunas tecnológicas.",
+      "url": "https://www.muycomputer.com/2026/12/11/openai-agua-electricidad-chatgpt/",
+      "imagen": "https://www.muycomputer.com/wp-content/uploads/2026/12/2-2-centro-datos-servidores.jpg",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T15:00:32.000Z",
+      "fechaAgregada": "2026-12-11T22:11:14.551Z",
+      "puntosClave": [
+        "OpenAI pone fin a años de especulación al revelar datos oficiales sobre la huella hídrica y eléctrica de ChatGPT.",
+        "El impacto real se contrapone a las estimaciones previas, que oscilaban drásticamente entre el gasto de medio litro de agua por consulta y unas pocas gotas.",
+        "La publicación del consumo energético establece un marco de transparencia clave para evaluar la sostenibilidad del sector."
+      ],
+      "porQueImporta": "Conocer el consumo exacto permite a las empresas calcular el costo ESG de desplegar soluciones de IA a gran escala, forzando a la industria hacia arquitecturas de cómputo más eficientes y a un uso responsable de los centros de datos.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Sostenibilidad",
+        "Centros de Datos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "d40be17b-306c-4911-824f-f68d5754d884",
+      "titulo": "Franc Carreras, experto en IA, sobre los ciberataques a los bancos: \"Un día tendremos un susto y nos haremos daño de verdad\"",
+      "resumen": "Franc Carreras, experto en transformación digital y profesor de Esade, ha abordado los riesgos digitales en el programa ‘Versió RAC1’, y su su pronóstico es que “un día tendremos un susto y hasta que no nos hagamos daño de verdad, quizá no tomaremos algunas medidas necesarias, como pasó…",
+      "url": "https://www.xatakaciencia.com/tecnologia/franc-carreras-experto-ia-ciberataques-a-bancos-dia-tendremos-susto-nos-haremos-dano-verdad",
+      "imagen": "https://i.blogs.es/dbdbb9/franc-carreras-experto-en-ia-sobre-los-ciberataques-a-los-bancos/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2026-12-11T12:01:20.000Z",
+      "fechaAgregada": "2026-12-11T22:11:11.135Z",
+      "puntosClave": [
+        "Expertos advierten que el sector financiero mantiene una actitud reactiva frente a ofensivas digitales cada vez más sofisticadas.",
+        "La integración de herramientas basadas en IA amplifica la superficie de ataque y la precisión del cibercrimen contra la banca.",
+        "Se pronostica un punto de inflexión inevitable donde una brecha crítica forzará la adopción de protocolos de seguridad estructurales."
+      ],
+      "porQueImporta": "Obliga a los equipos de desarrollo fintech y ciberseguridad a transicionar hacia arquitecturas Zero Trust e implementar IA defensiva autónoma antes de que el coste regulatorio y reputacional de un fallo masivo sea irreparable.",
+      "tags": [
+        "Ciberseguridad",
+        "Fintech",
+        "Seguridad IA",
+        "Transformación Digital"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "da9702e7-d502-4e68-8be5-33c03bb03ec0",
+      "titulo": "Bertrand Russell pidió jornadas de cuatro horas en 1932. Los ensayos de la semana de cuatro días le dan la razón a medias",
+      "resumen": "Hace casi un siglo, Bertrand Russell defendió que el progreso tecnológico debía servir para trabajar menos y vivir más. Los experimentos de reducción de la jornada laboral realizados en Reino Unido y España permiten comprobar hasta qué punto tenía razón.",
+      "url": "https://www.xataka.com/magnet/bertrand-russell-pidio-jornadas-cuatro-horas-1932-ensayos-semana-cuatro-dias-le-dan-razon-a-medias",
+      "imagen": "https://i.blogs.es/2e031a/retrato-vintage-de-filosofo-con-pipa/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T11:47:00.000Z",
+      "fechaAgregada": "2026-12-11T22:11:08.935Z",
+      "puntosClave": [
+        "Casi un siglo después de la visión utópica de Russell, los datos empíricos de España y Reino Unido muestran que la tecnología permite reducir el tiempo de trabajo, aunque la meta de las cuatro horas diarias sigue siendo lejana.",
+        "Los ensayos actuales prueban que la optimización de procesos mantiene o incluso incrementa la productividad al concentrar la jornada laboral en cuatro días.",
+        "La brecha entre el dividendo tecnológico y la reducción real de horas evidencia que la automatización no traduce sus ganancias directamente en tiempo libre para el trabajador."
+      ],
+      "porQueImporta": "Para la industria tecnológica, este debate redefine la adopción de herramientas de IA: las empresas que usen la automatización para optimizar la eficiencia y ofrecer jornadas más flexibles atraerán el mejor talento técnico, mientras que el sector deberá decidir si la IA incrementará las cuotas de producción o la calidad de vida de los desarrolladores.",
+      "tags": [
+        "Productividad",
+        "FuturoDelTrabajo",
+        "Automatización",
+        "IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "fd51aef0-4098-448a-b6cf-6aacbe7ff6fb",
+      "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+      "resumen": "El físico y emprendedor ha logrado que su startup, que protagonizó la mayor salida a Bolsa de la historia, adelante a gigantes como Google o OpenAI en la carrera de la inteligencia artificial",
+      "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/EK7XMCXPZBOMJA4DEW4GJ3Z2BY.jpg?auth=07b839e79dec0b714ac87050b60aaeb077c77d11900314298014096f6b99fdc4",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T09:50:08.000Z",
+      "fechaAgregada": "2026-12-11T22:11:10.227Z",
+      "puntosClave": [
+        "Dario Amodei, cofundador de Anthropic, es nombrado 'Persona del Año' por Time tras liderar el crecimiento de su startup.",
+        "La compañía protagonizó una salida a Bolsa de récord que consolidó su valor de mercado en el ecosistema tecnológico.",
+        "Anthropic logra superar el posicionamiento mediático y técnico de rivales directos como OpenAI y Google."
+      ],
+      "porQueImporta": "El galardón y el éxito financiero de Anthropic validan ante los inversores un enfoque de IA centrado en la seguridad técnica, acelerando la competencia corporativa y obligando a los desarrolladores a diversificar sus arquitecturas más allá del monopolio de OpenAI.",
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "LLMs",
+        "Negocios IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "790b9178-9d5d-4612-8917-2b5585c7956a",
+      "titulo": "EEUU quiere limitar la IA por «seguridad»: la NSA impone restricciones a investigaciones criptográficas y limitarán las IA abiertas",
+      "resumen": "Estados Unidos quiere imponer restricciones a las IA que todos conocemos, las más afectadas serían Claude, ChatGPT y también Gemini, con el objetivo de que las personas alrededor de todo el mundo no dispongan de los mejores modelos disponibles para sus investigaciones, sobre todo las que se refieren…",
+      "url": "https://www.redeszone.net/noticias/seguridad/eeuu-limitar-ia-seguridad-nsa-restricciones-investigaciones-criptograficas/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/EEUU_limitar_ia_seguridad_nacional_destacada.jpg",
+      "fuente": "RedesZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T09:15:13.000Z",
+      "fechaAgregada": "2026-12-11T22:11:12.628Z",
+      "puntosClave": [
+        "La NSA y el gobierno de EE.UU. preparan controles para restringir el acceso global a LLMs punteros como ChatGPT, Claude y Gemini.",
+        "El foco de las limitaciones apunta a salvaguardar la seguridad nacional, frenando el avance no controlado en criptografía y ciberdefensa.",
+        "Los modelos de código abierto y la investigación académica transfronteriza sufrirán las trabas regulatorias más severas."
+      ],
+      "porQueImporta": "Supone un punto de inflexión proteccionista que amenaza la descentralización del software: obligará a empresas e investigadores a operar bajo controles de exportación militar, fragmentando el ecosistema global de código abierto y ralentizando el desarrollo criptográfico comercial.",
+      "tags": [
+        "Regulación",
+        "Seguridad Nacional",
+        "LLMs",
+        "Criptografía"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "14fad16d-bb70-4393-b8bb-78b8399e4d6c",
+      "titulo": "Lo próximo de ChatGPT podrá hacer llamadas por ti",
+      "resumen": "Vivimos en una época en la que la gran mayoría de las personas le tenemos aversión a las llamadas. No importa de qué marca sea nuestro móvil, es probable que para lo que menos lo usemos sea para hablar por teléfono con otra persona.",
+      "url": "https://hipertextual.com/tecnologia/openai-chatgpt-dots-llamadas-en-tu-nombre/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/09/OpenAI-Dots-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-10T20:10:47.000Z",
+      "fechaAgregada": "2026-12-11T22:11:09.362Z",
+      "puntosClave": [
+        "OpenAI prepara capacidades de voz autónomas para que ChatGPT gestione llamadas telefónicas en nombre del usuario.",
+        "La función apunta a resolver gestiones cotidianas y burocráticas automatizando la interacción por voz en tiempo real.",
+        "El avance consolida la transición de los LLMs hacia agentes capaces de operar directamente en telecomunicaciones tradicionales."
+      ],
+      "porQueImporta": "Abre la puerta a la era de los agentes de voz autónomos, obligando a los centros de atención al cliente y plataformas de telecomunicaciones a rediseñar sus sistemas para interactuar con IAs intermediarias en lugar de usuarios humanos.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Agentes IA",
+        "Voz"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "02529a4f-37de-4dc5-abbd-96186ab54053",
+      "titulo": "Gemini Notebook gana en inteligencia, precisión y fiabilidad",
+      "resumen": "Uno de los grandes atractivos de Gemini Notebook, desde sus orígenes como NotebookLM hasta su cambio de denominación el pasado mes de julio, reside en la posibilidad de trabajar con un conjunto delimitado de fuentes y comprobar de dónde procede la información que nos proporciona.",
+      "url": "https://www.muycomputer.com/2026/12/10/gemini-notebook-gana-en-inteligencia-precision-y-fiabilidad/",
+      "imagen": "https://picsum.photos/seed/452/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-10T19:02:14.000Z",
+      "fechaAgregada": "2026-12-11T22:11:14.551Z",
+      "puntosClave": [
+        "Gemini Notebook refuerza su precisión al restringir sus respuestas exclusivamente a los documentos suministrados por el usuario.",
+        "La herramienta consolida su transición desde el proyecto experimental NotebookLM hacia una solución analítica más robusta y fiable.",
+        "El sistema de atribución directa permite verificar de inmediato la fuente de cada dato, minimizando el riesgo de alucinaciones."
+      ],
+      "porQueImporta": "Al erradicar las alucinaciones mediante la delimitación de fuentes y citas auditables, Google ofrece a empresas e investigadores una vía segura para analizar propiedad intelectual y documentación técnica crítica.",
+      "tags": [
+        "Google",
+        "LLMs",
+        "Productividad",
+        "Gestión del Conocimiento"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "e359717c-1ae9-4604-93ea-e4f8e8fc2cec",
+      "titulo": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
+      "resumen": "Google sigue añadiendo funciones de IA en todas sus aplicaciones y servicios y la más reciente tiene que ver con el hogar conectado. Gemini for Home recibirá una función que te ayudará a recordar información personal y localizar objetos o personas dentro de la casa.",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/altavoz-google.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-10T18:10:45.000Z",
+      "fechaAgregada": "2026-12-11T22:11:09.362Z",
+      "puntosClave": [
+        "Google integrará en Gemini for Home capacidades para rastrear la ubicación de objetos y personas en el hogar.",
+        "El asistente actuará como una memoria contextual doméstica mediante procesamiento de datos e imágenes en tiempo real.",
+        "La actualización busca transformar los dispositivos domésticos pasivos en agentes proactivos con conciencia espacial."
+      ],
+      "porQueImporta": "Marca la transición del IoT tradicional hacia la 'IA espacial' doméstica, abriendo a desarrolladores la posibilidad de crear flujos de trabajo basados en el inventario físico y la visión computacional en el borde.",
+      "tags": [
+        "Gemini",
+        "Domótica",
+        "IoT",
+        "Visión por Computador"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4bd8393a-b28f-4a7d-97c1-140287120684",
+      "titulo": "Gemini quiere ser la memoria de tu hogar",
+      "resumen": "¿En qué cajón guardé las llaves de repuesto? ¿Dónde está el manual de la lavadora? Son preguntas bastante habituales en el día a día para las que, hasta ahora, los asistentes de voz domésticos no siempre tenían respuesta.",
+      "url": "https://www.muycomputer.com/2026/12/10/gemini-quiere-ser-la-memoria-de-tu-hogar/",
+      "imagen": "https://picsum.photos/seed/404/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-10T17:49:16.000Z",
+      "fechaAgregada": "2026-12-11T22:11:14.551Z",
+      "puntosClave": [
+        "Google orienta a Gemini hacia la gestión contextual del hogar, dotándolo de memoria a largo plazo sobre objetos y rutinas.",
+        "El asistente evoluciona desde la simple automatización de comandos hacia la resolución proactiva de olvidos domésticos cotidianos.",
+        "Esta integración busca convertir el ecosistema de hardware de Google en una base de datos visual y semántica de la vida personal."
+      ],
+      "porQueImporta": "Supone un cambio de paradigma en domótica: los asistentes dejan de ser interfaces reactivas de voz para convertirse en agentes de contexto persistente, obligando a los desarrolladores a construir integraciones basadas en memoria episódica y privacidad local.",
+      "tags": [
+        "Google Gemini",
+        "Smart Home",
+        "Asistentes Virtuales",
+        "IoT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "2fed03f0-b4e4-4d00-b191-16715befea0f",
+      "titulo": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone",
+      "resumen": "El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el trono, como WhatsApp o TikTok.",
+      "url": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-chatgpt.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-09T22:50:00.000Z",
+      "fechaAgregada": "2026-12-11T22:11:09.362Z",
+      "puntosClave": [
+        "ChatGPT y Gemini encabezaron las listas anuales de descargas en la App Store de Apple, superando a gigantes del consumo masivo.",
+        "El consumo digital dio un giro histórico al relegar a líderes tradicionales como WhatsApp y TikTok frente a los asistentes conversacionales.",
+        "El hito consolida a los modelos de lenguaje no como herramientas de nicho, sino como la capa de software primaria en dispositivos móviles."
+      ],
+      "porQueImporta": "El cambio en los hábitos de descarga obliga a las empresas a rediseñar sus estrategias móviles: la IA generativa ya no es una función agregada, sino la interfaz principal donde los usuarios resuelven tareas cotidianas, amenazando el modelo de negocio basado en la atención pasiva de las redes sociales.",
+      "tags": [
+        "OpenAI",
+        "Google Gemini",
+        "iOS",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "63fbe893-07ef-43b2-940e-c847bcfa1789",
+      "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+      "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los más jóvenes nunca lleguen a desarrollarlas",
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/OUPUG6CCLJFPNO7TCKULX5RH5Y.jpg?auth=3dd5ab8c36ba016951d308c5201cdddb9330cf7960ccac607aa06dcd3cae45d0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T04:30:01.000Z",
+      "fechaAgregada": "2026-12-11T22:11:10.227Z",
+      "puntosClave": [
+        "El uso continuado de asistentes de IA provoca una atrofia gradual en competencias complejas ya consolidadas en veteranos de la medicina o la programación.",
+        "Existe una brecha de aprendizaje crítica: las nuevas generaciones corren el riesgo de no construir nunca el razonamiento base que requiere su profesión.",
+        "Expertos plantean el dilema de si la ganancia de eficiencia a corto plazo compensa la pérdida del conocimiento técnico profundo a largo plazo."
+      ],
+      "porQueImporta": "Si el talento junior no desarrolla intuición ni fundamentos técnicos propios, la industria tecnológica enfrentará una dependencia sistémica peligrosa, quedando incapacitada para auditar, corregir o innovar cuando los modelos de IA fallen.",
+      "tags": [
+        "Productividad",
+        "Desarrollo de Software",
+        "Ética IA",
+        "Educación Tech"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "8f891bd4-f550-46b0-b652-0c43a44044ff",
+      "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
+      "resumen": "Un bufete internacional de abogados lleva a OpenAI ante el Consejo de Derechos Humanos de la ONU ante el riesgo que suponen sus emisiones de efecto invernadero",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4IRGMERGLNHPBI4SIMJ7VM32UI.jpg?auth=193b69d5c620ab4ea9e396e4f59511644167a64e55ff8ecde1216c136e40f42b",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T12:48:26.000Z",
+      "fechaAgregada": "2026-12-11T22:11:10.227Z",
+      "puntosClave": [
+        "Un bufete legal internacional eleva a la ONU una denuncia contra OpenAI por la desmedida huella de carbono de sus modelos.",
+        "El sector de la IA generativa enfrenta críticas por esquivar compromisos firmes que mitiguen el elevado consumo energético de sus infraestructuras.",
+        "El caso sienta un precedente legal al vincular el impacto medioambiental de la supercomputación directamente con la vulneración de derechos fundamentales."
+      ],
+      "porQueImporta": "Este hito escala el debate ambiental a un marco internacional sin precedentes, lo que podría obligar a las tecnológicas a auditar la sostenibilidad de sus centros de datos e imponer estándares estricto de eficiencia energética en el entrenamiento de nuevos modelos.",
+      "tags": [
+        "OpenAI",
+        "Sostenibilidad",
+        "RegulaciónIA",
+        "DerechosHumanos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
