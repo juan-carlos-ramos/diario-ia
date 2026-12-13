@@ -1,0 +1,333 @@
+{
+  "fecha": "2026-12-13",
+  "generado": "2026-12-13T20:11:46.988Z",
+  "total": 13,
+  "enriquecidasConIA": 13,
+  "noticias": [
+    {
+      "id": "51d4e2c6-54c4-458a-b954-e3721fadd14a",
+      "titulo": "Los monitores OLED ya llevan coprocesadores para IA integrados",
+      "resumen": "Hace mucho que la Inteligencia Artificial dejó de ser algo de los procesadores y gráficas. Muchos son los productos que incorporan esta coletilla, desde placas base hasta fuentes de alimentación llegando incluso a monitores OLED.",
+      "url": "https://hardzone.es/noticias/perifericos/monitores-oled-procesadores-inteligencia-artificial/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/09/monitor-gaming-oled-ia-samsung.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T18:28:05.000Z",
+      "fechaAgregada": "2026-12-13T20:07:28.066Z",
+      "puntosClave": [
+        "Los fabricantes de monitores OLED comienzan a integrar coprocesadores dedicados de IA directamente en el chasis de la pantalla.",
+        "Estos chips especializados gestionan de forma autónoma algoritmos para mitigar el 'burn-in', mejorar el reescalado y calibrar el color en tiempo real.",
+        "La inferencia en el borde se consolida en periféricos visuales, aliviando la carga de procesamiento de la CPU y la GPU del sistema principal."
+      ],
+      "porQueImporta": "El traslado del procesamiento de IA a los periféricos redefine la arquitectura de hardware: los paneles dejan de ser meros receptores de señal para convertirse en nodos de cómputo autónomos, optimizando la longevidad del OLED y reduciendo la latencia de procesado de imagen sin penalizar los recursos del ordenador.",
+      "tags": [
+        "Hardware",
+        "Edge Computing",
+        "OLED",
+        "Monitores"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "21097186-17d5-48d0-b4e9-cc92751b1239",
+      "titulo": "Una mujer de hace 23.000 años hallada en Francia deja una pregunta inquietante: por qué demonios tenía ADN de Siberia y neandertal",
+      "resumen": "Hace unos 23.000 años, en pleno Último Máximo Glacial, enterraron a una mujer en Cuzoul de Vers, un yacimiento arqueológico situado en la región de Quercy. Hasta aquí, todo normal.",
+      "url": "https://www.xataka.com/magnet/mujer-hace-23-000-anos-hallada-francia-deja-pregunta-inquietante-que-demonios-tenia-adn-siberia-neandertal",
+      "imagen": "https://i.blogs.es/e4099c/mapa-cientifico-minimalista-de-europa/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T17:01:22.000Z",
+      "fechaAgregada": "2026-12-13T20:07:20.939Z",
+      "puntosClave": [
+        "Restos de una mujer de hace 23.000 años en Francia revelan una insólita combinación genética de linajes neandertales y siberianos.",
+        "El hallazgo desafía los modelos migratorios y de aislamiento poblacional aceptados durante el Último Máximo Glacial europeo.",
+        "La secuenciación genómica antigua impulsa la necesidad de algoritmos avanzados para reconstruir árboles genealógicos y mestizajes complejos."
+      ],
+      "porQueImporta": "Evidencia cómo el cruce entre paleogenómica y modelos de 'machine learning' es vital para procesar ADN degradado, abriendo mercado a herramientas bioinformáticas predictivas que luego se aplican a la medicina genómica moderna.",
+      "tags": [
+        "Bioinformática",
+        "Genómica",
+        "Machine Learning",
+        "Algoritmos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "a5c06799-4d77-4a10-b8a1-17d16668910c",
+      "titulo": "Claude encuentra un posible planeta enano oculto durante años en los datos astronómicos",
+      "resumen": "¿Cuántos descubrimientos científicos están todavía pendientes de producirse a partir de los datos que ya tenemos a nuestra disposición? La pregunta adquiere una dimensión especialmente interesante tras conocer el último éxito de Claude en el ámbito de la investigación científica.",
+      "url": "https://www.muycomputer.com/2026/12/13/claude-encuentra-un-posible-planeta-enano-oculto-durante-anos-en-los-datos-astronomicos/",
+      "imagen": "https://picsum.photos/seed/265/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T13:04:38.000Z",
+      "fechaAgregada": "2026-12-13T20:07:29.504Z",
+      "puntosClave": [
+        "Claude identificó indicios de un planeta enano inédito analizando archivos astronómicos históricos que habían pasado desapercibidos.",
+        "El hallazgo valida la capacidad de los LLMs para actuar como asistentes analíticos en minería de datos científicos complejos.",
+        "El caso abre la puerta a reexaminar décadas de registros observacionales acumulados mediante modelos de lenguaje avanzados."
+      ],
+      "porQueImporta": "Demuestra que los LLMs han madurado más allá de la generación de código o texto, convirtiéndose en motores de descubrimiento capaces de procesar 'cold data' científico y acelerar la investigación sin requerir nuevas inversiones en telescopios.",
+      "tags": [
+        "Anthropic",
+        "Ciencia",
+        "LLMs",
+        "Big Data"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "98ce4879-2487-4ecb-9740-f888bbe82694",
+      "titulo": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
+      "resumen": "El boom de la IA va por barrios, aún no tenemos muy claro quién gana con los centros de datos, pero si hay un lugar que se está viendo beneficiado por esta industria, ese es Taiwán: según su oficina de estadística (DGBAS), en 2026 crecerán hasta el 13,28 %, una cifra que no se daba desde 1978.",
+      "url": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+      "imagen": "https://i.blogs.es/1d732b/tai/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T12:00:00.000Z",
+      "fechaAgregada": "2026-12-13T20:07:20.941Z",
+      "puntosClave": [
+        "Taiwán prevé un crecimiento económico récord del 13,28 % para 2026, su nivel más alto desde finales de los años 70.",
+        "El auge de la infraestructura de inteligencia artificial y la demanda de semiconductores posicionan a la isla como la gran ganadora de la cadena de suministro.",
+        "El fenómeno plantea dudas sobre su sostenibilidad a medio plazo ante posibles cuellos de botella y la volatilidad del sector tecnológico."
+      ],
+      "porQueImporta": "Confirma que el negocio tangible e inmediato de la IA sigue estando en el silicio y la fundición avanzada; para la industria global, consolida la crítica dependencia de un único territorio geográfico para escalar modelos y hardware de cómputo.",
+      "tags": [
+        "Hardware",
+        "Semiconductores",
+        "Economía",
+        "Infraestructura IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "0ce83cfc-0962-430d-ac03-b690fba26592",
+      "titulo": "Android Auto Beta ya está disponible para todo el mundo con una gran cantidad de cambios",
+      "resumen": "Finalmente ha llegado el momento que esperaban muchos conductores: Android Auto Beta está disponible para todos. Google ha anunciado que el programa beta ha abierto las puertas para que cualquier persona pueda instalarlo y así beneficiarse de todas las novedades y cambios que trae su aplicación.",
+      "url": "https://www.adslzone.net/e-movilidad/noticias-tecnologia/android-auto-beta-disponible-todos/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/Android-Auto-Beta-abierta-modo-oscuro.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-12T17:03:39.000Z",
+      "fechaAgregada": "2026-12-13T20:07:24.552Z",
+      "puntosClave": [
+        "Google elimina las restricciones de cupo y abre el programa beta de Android Auto a nivel global.",
+        "La nueva versión introduce un rediseño de interfaz enfocado en optimizar la navegación y la gestión multitarea al volante.",
+        "El despliegue masivo acelerará la recopilación de telemetría y 'feedback' directo para pulir la integración de Gemini en el vehículo."
+      ],
+      "porQueImporta": "Permite a los desarrolladores testear cómo interactúan sus aplicaciones de voz y movilidad con el ecosistema de IA de Google antes de su lanzamiento definitivo, acelerando el ciclo de vida del software 'in-car'.",
+      "tags": [
+        "Android Auto",
+        "Google",
+        "Automoción",
+        "Software"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4b1366ac-3719-4cd5-b7ba-f0eda6b1cd31",
+      "titulo": "Cómo mejorar la calidad de sonido de tu micrófono sin gastar dinero",
+      "resumen": "Cuando compramos unos auriculares gaming, buscamos la mejor calidad de sonido posible dentro de nuestras posibilidades económicas, olvidándonos casi por completo de la calidad del micrófono, especialmente si no jugamos a títulos multijugador.",
+      "url": "https://hardzone.es/noticias/perifericos/mejorar-calidad-sonido-microfono-gratis/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/10/microfono-oferta.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-12T15:31:58.000Z",
+      "fechaAgregada": "2026-12-13T20:07:28.067Z",
+      "puntosClave": [
+        "Los usuarios suelen priorizar la salida de audio sobre la captura de voz al adquirir periféricos para PC.",
+        "El auge de la IA en procesamiento de señales permite compensar el hardware deficiente mediante software sin coste adicional.",
+        "Herramientas de supresión de ruido y ecualización neuronal transforman micrófonos básicos en herramientas aptas para comunicación profesional."
+      ],
+      "porQueImporta": "En la era del teletrabajo y las reuniones remotas, democratizar el procesamiento de audio mediante algoritmos de IA elimina barreras de hardware, optimizando la claridad en comunicaciones críticas sin obligar a empresas o empleados a renovar equipos.",
+      "tags": [
+        "Hardware",
+        "Procesamiento de Audio",
+        "Productividad",
+        "Algoritmos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "c29e7a08-2432-44e0-a44f-431a13abcdc2",
+      "titulo": "GPT-6 Astra ya está entrenado: qué sabemos y por qué Altman pide cautela",
+      "resumen": "La versión de GPT-6 Astra fue presentada el 3 de septiembre de este 2026, consiguiendo sorprender a muchas personas que creían que lo habían visto todo, debido no solo a su mejor precisión en cierto tipo de tareas, sino, sobre todo, a la velocidad con las que las hace.",
+      "url": "https://hardzone.es/noticias/inteligencia-artificial/gpt-6-astra-entrenado-que-sabemos-por-que-altman-pide-cautela/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/09/GPT-6-Astra.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-12T13:03:22.000Z",
+      "fechaAgregada": "2026-12-13T20:07:28.067Z",
+      "puntosClave": [
+        "OpenAI culmina el entrenamiento de GPT-6 Astra, fijando su presentación oficial a finales del tercer trimestre de 2026.",
+        "El nuevo modelo destaca principalmente por una drástica reducción en la latencia de respuesta y una precisión refinada en flujos de trabajo complejos.",
+        "Pese a los avances técnicos logrados, Sam Altman insiste en modular las expectativas públicas ante el despliegue de esta nueva generación."
+      ],
+      "porQueImporta": "El salto en velocidad de procesamiento abre la puerta a integraciones de IA en tiempo real sin fricción, permitiendo a las empresas reducir costes de cómputo por consulta y automatizar tareas críticas donde la latencia previa era un cuello de botella inviable.",
+      "tags": [
+        "OpenAI",
+        "GPT-6",
+        "LLMs",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "c2912d92-767b-4322-b9e9-c457c44aaa4b",
+      "titulo": "ChatGPT triplica el uso incluido de GPT-6.3 Astra",
+      "resumen": "A medida que la inteligencia artificial evoluciona hacia modelos capaces de asumir proyectos cada vez más complejos, los límites de uso adquieren una importancia creciente a la hora de valorar las distintas suscripciones.",
+      "url": "https://www.muycomputer.com/2026/12/12/chatgpt-triplica-el-uso-incluido-de-gpt-6-3-astra/",
+      "imagen": "https://picsum.photos/seed/42/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-12T10:14:38.000Z",
+      "fechaAgregada": "2026-12-13T20:07:29.504Z",
+      "puntosClave": [
+        "OpenAI amplía drásticamente el acceso a su modelo avanzado GPT-6.3 Astra multiplicando por tres su cuota base.",
+        "La medida responde a la necesidad de gestionar flujos de trabajo extensos sin cortes frecuentes de servicio.",
+        "La flexibilización de límites busca consolidar la fidelidad de los usuarios de pago frente a la presión de la competencia."
+      ],
+      "porQueImporta": "Al reducir los cuellos de botella operativos en proyectos complejos, los desarrolladores y empresas pueden integrar flujos de razonamiento profundo continuos sin verse obligados a fragmentar tareas o asumir costes imprevistos vía API.",
+      "tags": [
+        "OpenAI",
+        "LLMs",
+        "ChatGPT",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "6d8e5866-77de-4ead-a0f3-62e2287fb858",
+      "titulo": "GPT-6.3 Astra aprende a ver, escuchar y trabajar durante horas",
+      "resumen": "Apenas 24 días después de la presentación de GPT-6.2, OpenAI vuelve a elevar el listón de las capacidades de sus modelos de inteligencia artificial. Como ya vimos en septiembre, con el lanzamiento de GPT-6 Astra, buena parte de los esfuerzos de la compañía se centran en desarrollar modelos capaces…",
+      "url": "https://www.muycomputer.com/2026/12/11/gpt-6-3-astra-aprende-a-ver-escuchar-y-trabajar-durante-horas/",
+      "imagen": "https://picsum.photos/seed/405/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T18:57:31.000Z",
+      "fechaAgregada": "2026-12-13T20:07:29.505Z",
+      "puntosClave": [
+        "OpenAI acelera su ciclo de desarrollo lanzando GPT-6.3 Astra a menos de un mes de su versión previa.",
+        "El nuevo modelo integra procesamiento multimodal nativo que combina visión artificial, comprensión auditiva y ejecución prolongada de tareas.",
+        "La actualización consolida la línea Astra hacia una autonomía operativa continua capaz de sostener flujos de trabajo de varias horas sin degradación."
+      ],
+      "porQueImporta": "La capacidad de operar de forma ininterrumpida durante horas transforma a los LLMs de simples asistentes de consulta en auténticos agentes autónomos para empresas, permitiendo delegar flujos complejos de ingeniería de software y operaciones sin supervisión humana constante.",
+      "tags": [
+        "OpenAI",
+        "GPT-6",
+        "Agentes Autónomos",
+        "Multimodalidad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "b0167229-25e5-4e6a-ad43-2755a16db148",
+      "titulo": "OpenAI cuenta por fin cuánta agua y electricidad gasta ChatGPT",
+      "resumen": "Desde que ChatGPT llegó hace cuatro años, las cifras sobre lo que gasta cada pregunta han sido para todos los gustos, desde la famosa botella de agua por cada correo de 100 palabras hasta las cinco gotas que defienden algunas tecnológicas.",
+      "url": "https://www.muycomputer.com/2026/12/11/openai-agua-electricidad-chatgpt/",
+      "imagen": "https://www.muycomputer.com/wp-content/uploads/2026/12/2-2-centro-datos-servidores.jpg",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T15:00:32.000Z",
+      "fechaAgregada": "2026-12-13T20:07:29.505Z",
+      "puntosClave": [
+        "OpenAI rompe el secretismo y publica las métricas oficiales del consumo hídrico y eléctrico derivado del uso de ChatGPT.",
+        "Los datos buscan poner fin a años de estimaciones contradictorias sobre la huella ambiental generada por cada consulta procesada.",
+        "El informe establece un estándar de transparencia largamente demandado por reguladores y observadores de la industria tecnológica."
+      ],
+      "porQueImporta": "Permite a las empresas calcular con precisión el impacto ESG de integrar LLMs en sus flujos de trabajo y presiona al resto del ecosistema a auditar la sostenibilidad de sus centros de datos.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Sostenibilidad",
+        "Data Centers"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "69acb9bd-bdbd-4e3e-98a9-876300919d08",
+      "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+      "resumen": "El físico y emprendedor ha logrado que su startup, que protagonizó la mayor salida a Bolsa de la historia, adelante a gigantes como Google o OpenAI en la carrera de la inteligencia artificial",
+      "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/EK7XMCXPZBOMJA4DEW4GJ3Z2BY.jpg?auth=07b839e79dec0b714ac87050b60aaeb077c77d11900314298014096f6b99fdc4",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T09:50:08.000Z",
+      "fechaAgregada": "2026-12-13T20:07:22.341Z",
+      "puntosClave": [
+        "Dario Amodei recibe la distinción de persona del año por la revista Time tras consolidar a Anthropic en la élite tecnológica.",
+        "La compañía culmina con éxito una histórica salida a Bolsa que refuerza su músculo financiero frente a las 'Big Tech'.",
+        "El liderazgo de la familia Claude posiciona a la startup por delante de titanes consolidados como OpenAI y Google."
+      ],
+      "porQueImporta": "El reconocimiento y la solidez financiera de Anthropic consagran el enfoque de 'seguridad primero' como un modelo comercialmente viable, forzando a los proveedores corporativos a replantearse qué LLMs integran en sus infraestructuras críticas.",
+      "tags": [
+        "Anthropic",
+        "LLMs",
+        "Negocios IA",
+        "Claude"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "9232aad3-5de5-4977-adeb-1110aa4f04b2",
+      "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+      "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los más jóvenes nunca lleguen a desarrollarlas",
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/OUPUG6CCLJFPNO7TCKULX5RH5Y.jpg?auth=3dd5ab8c36ba016951d308c5201cdddb9330cf7960ccac607aa06dcd3cae45d0",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-06T04:30:01.000Z",
+      "fechaAgregada": "2026-12-13T20:07:22.341Z",
+      "puntosClave": [
+        "La automatización intensiva acelera la atrofia de destrezas críticas en perfiles sénior de medicina y desarrollo de software.",
+        "El mayor peligro reside en las nuevas generaciones, que corren el riesgo de no forjar criterio técnico propio al depender de atajos algorítmicos.",
+        "Delegar el razonamiento analítico amenaza con crear profesionales incapaces de validar o corregir los fallos de los propios modelos."
+      ],
+      "porQueImporta": "Crea una vulnerabilidad sistémica en la industria: si la fuerza laboral pierde la capacidad de auditar el código o las decisiones de la IA, el tejido productivo quedará indefenso ante errores algorítmicos y sin relevo generacional cualificado.",
+      "tags": [
+        "Educación",
+        "Productividad",
+        "Programación",
+        "Talento"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "738c01a8-9041-4f6c-96b9-557a3024b303",
+      "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
+      "resumen": "Un bufete internacional de abogados lleva a OpenAI ante el Consejo de Derechos Humanos de la ONU ante el riesgo que suponen sus emisiones de efecto invernadero",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4IRGMERGLNHPBI4SIMJ7VM32UI.jpg?auth=193b69d5c620ab4ea9e396e4f59511644167a64e55ff8ecde1216c136e40f42b",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-03T12:48:26.000Z",
+      "fechaAgregada": "2026-12-13T20:07:22.342Z",
+      "puntosClave": [
+        "OpenAI enfrenta una denuncia ante la ONU por el impacto de su huella de carbono y el consumo energético de sus modelos.",
+        "Las Big Tech de la IA eluden fijar límites vinculantes a sus emisiones pese a la expansión masiva de sus centros de datos.",
+        "La ofensiva jurídica busca enmarcar la crisis climática generada por el cómputo de la IA como una vulneración de derechos humanos."
+      ],
+      "porQueImporta": "Abre la puerta a litigios climáticos y presiones regulatorias que podrían encarecer el acceso a cómputo y forzar a las empresas a auditar la eficiencia energética de sus arquitecturas.",
+      "tags": [
+        "OpenAI",
+        "Sostenibilidad",
+        "Regulación",
+        "Centros de Datos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
