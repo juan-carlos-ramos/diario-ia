@@ -1,0 +1,358 @@
+{
+  "fecha": "2026-12-14",
+  "generado": "2026-12-14T23:10:15.214Z",
+  "total": 14,
+  "enriquecidasConIA": 14,
+  "noticias": [
+    {
+      "id": "11e0e399-b947-4657-9b70-76971d29307d",
+      "titulo": "OpenAI lanza Skydive: ChatGPT ya controla tu ordenador con la voz y lo hace más rápido que tú",
+      "resumen": "OpenAI ha presentado Skydive, una nueva interfaz para la aplicación de ChatGPT en macOS que convierte las órdenes de voz o texto en acciones sobre el ordenador en tiempo real.",
+      "url": "https://www.adslzone.net/noticias/ia/openai-skydive-chatgpt-maneja-mac/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/foto-pcpal-az-3.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T19:13:36.000Z",
+      "fechaAgregada": "2026-12-14T23:00:34.187Z",
+      "puntosClave": [
+        "OpenAI introduce Skydive, una integración para macOS que permite a ChatGPT ejecutar acciones directas en el sistema operativo mediante instrucciones de voz o texto.",
+        "La herramienta opera en tiempo real sobre la interfaz del equipo, automatizando tareas complejas con una velocidad de ejecución superior a la humana.",
+        "Este movimiento marca la evolución formal de los modelos conversacionales hacia agentes de IA operativos con control sobre el software de escritorio."
+      ],
+      "porQueImporta": "Skydive acelera la transición hacia los agentes autónomos de escritorio, transformando la IA de un simple asistente textual a un operador directo del sistema. Para las empresas y desarrolladores, esto redefine la automatización de flujos de trabajo sin depender de APIs dedicadas, marcando el estándar de la interacción hombre-máquina.",
+      "tags": [
+        "OpenAI",
+        "macOS",
+        "Agentes IA",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "be8f5188-9571-42de-bf40-be4456bdbfb3",
+      "titulo": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+      "resumen": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara con investigadores que llevan en este campo de la computación desde antes…",
+      "url": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
+      "imagen": "https://i.blogs.es/c63eeb/yann-lecunn-y-jordan/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T19:10:20.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.311Z",
+      "puntosClave": [
+        "Científicos e investigadores veteranos en computación cuestionan el discurso hegemónico de figuras corporativas como Sam Altman y Dario Amodei.",
+        "La comunidad académica rechaza el catastrofismo existencial extremo y exige priorizar la precarización laboral y la concentración de poder actual.",
+        "Se evidencia una brecha entre el 'hype' comercial de Silicon Valley y el consenso técnico riguroso sobre las capacidades reales de los modelos."
+      ],
+      "porQueImporta": "Desmontar la narrativa milenarista de las 'Big Tech' permite a empresas y desarrolladores evaluar los LLMs por su utilidad productiva real, evitando regulaciones desmedidas impulsadas por el miedo que solo benefician el monopolio de unos pocos laboratorios.",
+      "tags": [
+        "Industria IA",
+        "OpenAI",
+        "Anthropic",
+        "Ética IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "729b7519-bcf7-486c-be5a-95259c6a5f03",
+      "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
+      "resumen": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial.",
+      "url": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores-1",
+      "imagen": "https://i.blogs.es/c1caad/ia-trabajo-ayuda/1024_2000.jpeg",
+      "fuente": "Genbeta",
+      "categoria": "productividad",
+      "fechaPublicacion": "2026-12-14T19:01:23.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.815Z",
+      "puntosClave": [
+        "La Justicia valida el despido disciplinario de empleados que utilicen herramientas de IA generativa contraviniendo órdenes corporativas directas.",
+        "El fallo se fundamenta en el Estatuto de los Trabajadores, tipificando la desobediencia como una transgresión contractual grave.",
+        "La sentencia sienta un precedente clave para empresas de software que vetan LLMs por riesgos de propiedad intelectual y fuga de código."
+      ],
+      "porQueImporta": "Este fallo fulmina la práctica del 'Shadow AI' entre desarrolladores y blinda legalmente a las empresas para exigir transparencia o prohibir modelos generativos, marcando el fin de la impunidad legal al usar IA a espaldas de la dirección.",
+      "tags": [
+        "Legislación",
+        "Productividad",
+        "Desarrollo de Software",
+        "Shadow AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "f7e81e89-ae69-4936-ab6b-77c6c7d35467",
+      "titulo": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
+      "resumen": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de una conversación.",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-agent-portada.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T18:56:34.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.430Z",
+      "puntosClave": [
+        "Google evoluciona su modelo hacia Gemini Agent, un sistema enfocado en la autonomía operativa y la ejecución continua de flujos de trabajo.",
+        "El asistente pasa de ser un chatbot reactivo a un gestor proactivo capaz de coordinar tareas diarias mediante lenguaje natural.",
+        "El movimiento sitúa a Google en competencia directa con las soluciones de automatización y agentes autónomos presentadas recientemente por Meta."
+      ],
+      "porQueImporta": "Marca el cambio de paradigma de los LLMs conversacionales hacia agentes accionables capaces de interactuar con software y APIs; para las empresas, esto abre la puerta a la automatización de procesos complejos sin necesidad de programar flujos rígidos.",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Agentes IA",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "cc048ecf-b582-4ce7-9956-df166d8e1cac",
+      "titulo": "Corea del Sur quiere convertir la IA en un servicio universal",
+      "resumen": "La democratización del acceso a la inteligencia artificial empieza a adquirir una nueva dimensión, en la que las administraciones públicas pueden desempeñar un papel determinante.",
+      "url": "https://www.muycomputer.com/2026/12/14/corea-del-sur-quiere-convertir-la-ia-en-un-servicio-universal/",
+      "imagen": "https://picsum.photos/seed/293/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T18:31:21.000Z",
+      "fechaAgregada": "2026-12-14T23:00:36.269Z",
+      "puntosClave": [
+        "El gobierno surcoreano planea integrar la inteligencia artificial como un servicio público esencial para toda su población.",
+        "La iniciativa busca cerrar la brecha digital mediante subsidios estatales e infraestructura de computación accesible.",
+        "El plan posiciona a la administración pública como el motor principal de adopción tecnológica frente al modelo privado occidental."
+      ],
+      "porQueImporta": "Establece un precedente regulatorio global donde la IA se trata como un suministro básico (tipo agua o luz), abriendo licitaciones masivas para desarrolladores locales y forzando a las 'Big Tech' a competir con infraestructura subsidiada por el Estado.",
+      "tags": [
+        "Políticas Públicas",
+        "Corea del Sur",
+        "Infraestructura IA",
+        "Democratización"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "9617bae3-805c-4637-8919-b19013ab773c",
+      "titulo": "El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
+      "resumen": "Dario Amodei, uno de los personajes más influyentes en el desarrollo de la inteligencia artificial, admitió que no entiende del todo esa tecnología. El director ejecutivo de Anthropic afirmó que ni su empresa ni el resto de la industria comprenden lo que ocurre dentro de los modelos avanzados de IA.",
+      "url": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/dario-amodei-anthropic.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T17:45:37.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.431Z",
+      "puntosClave": [
+        "Dario Amodei confiesa que ni Anthropic ni el sector dominan los procesos internos de las redes neuronales profundas.",
+        "La falta de interpretabilidad en los LLMs modernos persiste como una 'caja negra' incluso para sus propios arquitectos.",
+        "El sector avanza hacia modelos más potentes asumiendo el riesgo técnico de no poder auditar su razonamiento exacto."
+      ],
+      "porQueImporta": "Evidencia la brecha crítica entre la capacidad de los modelos y su explicabilidad, obligando a desarrolladores y empresas reguladas a extremar precauciones de seguridad ante comportamientos emergentes imposibles de predecir o auditar.",
+      "tags": [
+        "Anthropic",
+        "LLMs",
+        "Seguridad IA",
+        "Interpretabilidad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "45469530-aa15-447d-b8d5-e9680d3174b9",
+      "titulo": "Anthropic y la paradoja de crear una inteligencia artificial que todavía no comprendemos",
+      "resumen": "Ayer mismo nos hacíamos eco del descubrimiento de un posible planeta enano con ayuda de Claude, una extraordinaria demostración de las posibilidades que ofrece la inteligencia artificial en el ámbito de la investigación científica.",
+      "url": "https://www.muycomputer.com/2026/12/14/anthropic-y-la-paradoja-de-crear-una-inteligencia-artificial-que-todavia-no-comprendemos/",
+      "imagen": "https://picsum.photos/seed/113/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T17:34:12.000Z",
+      "fechaAgregada": "2026-12-14T23:00:36.269Z",
+      "puntosClave": [
+        "Claude demostró su utilidad científica al colaborar activamente en la detección de un posible planeta enano.",
+        "El hito expone la paradoja de Anthropic: construir modelos con capacidades de deducción avanzadas cuya 'caja negra' aún no se domina del todo.",
+        "El avance consolida a los LLMs como aceleradores de descubrimientos empíricos, superando la simple generación de texto."
+      ],
+      "porQueImporta": "Valida a los modelos fundacionales como copilotos viables en investigación cuantitativa compleja, obligando a las empresas a priorizar la interpretabilidad algorítmica para poder auditar y confiar ciegamente en descubrimientos de misión crítica.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Investigación Científica",
+        "Interpretabilidad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "53152315-fb7e-4926-b301-439f40b76fb5",
+      "titulo": "Encontramos la primera gran oferta para un portátil con Nvidia RTX Spark: está en el Día sin IVA de MediaMarkt",
+      "resumen": "Os hemos hablado en varias ocasiones de equipos con la RTX Spark de Nvidia, tanto portátiles como mini PC. Estos equipos son especialmente recomendables para trabajar con modelos de IA en local, pero a día de hoy la gran mayoría de ellos (por no decir todos) tienen precios elevados.",
+      "url": "https://www.xataka.com/seleccion/encontramos-primera-gran-oferta-para-portatil-nvidia-rtx-spark-esta-dia-iva-mediamarkt",
+      "imagen": "https://i.blogs.es/519574/maxresdefault-53-/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T15:15:22.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.313Z",
+      "puntosClave": [
+        "Aparece el primer descuento significativo para portátiles equipados con la arquitectura Nvidia RTX Spark.",
+        "La promoción comercial reduce la barrera de entrada a un hardware optimizado para la ejecución de IA local.",
+        "El movimiento marca el inicio de una mayor accesibilidad en un segmento de consumo históricamente de precio prohibitivo."
+      ],
+      "porQueImporta": "Abaratar el acceso a silicio optimizado para inferencia local permite a desarrolladores independientes y pymes prototipar LLMs en sus propios equipos, reduciendo la dependencia y costes de computación en la nube.",
+      "tags": [
+        "Hardware",
+        "Nvidia",
+        "IA Local",
+        "Edge Computing"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "b7ee1fa9-8f55-48f2-a7bd-8f2ce9833933",
+      "titulo": "El nuevo modelo de OpenAI resolvió un misterio histórico de 200 años en 22 minutos",
+      "resumen": "Mark Humphries, profesor de historia en la Universidad Wilfrid Laurier (Canadá), probaba el nuevo modelo de OpenAI con fuentes primarias del comercio de pieles cuando le propuso un reto: averiguar quién dibujó un cuaderno de bocetos de 1808, con paisajes de los Grandes Lagos, cuyo autor llevaba más…",
+      "url": "https://www.xatakaciencia.com/tecnologia/nuevo-modelo-openai-resolvio-misterio-historico-200-anos-22-minutos",
+      "imagen": "https://i.blogs.es/415387/open-ai-experimento-descubrimiento-hsitorico-200-anos/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2026-12-14T11:45:19.000Z",
+      "fechaAgregada": "2026-12-14T23:00:33.280Z",
+      "puntosClave": [
+        "Un historiador utilizó la última IA de OpenAI para identificar al autor anónimo de un cuaderno de bocetos de 1808 sobre los Grandes Lagos.",
+        "El sistema cruzó fuentes primarias y registros históricos del siglo XIX para resolver el enigma en apenas 22 minutos.",
+        "El caso demuestra la madurez de los modelos avanzados para conectar datos dispersos en humanidades y tareas archivísticas complejas."
+      ],
+      "porQueImporta": "Demuestra la viabilidad de los LLMs con razonamiento avanzado como asistentes de investigación profunda, reduciendo décadas de cotejo documental en bases de datos a minutos y abriendo una vía comercial para la digitalización e indexación semántica de patrimonios históricos.",
+      "tags": [
+        "OpenAI",
+        "LLMs",
+        "Investigación",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "7f624435-a741-41fe-8f27-f360b1032814",
+      "titulo": "La inteligencia artificial da impulso en la industria",
+      "resumen": "La IA ha dejado de ser una promesa tecnológica para convertirse en una herramienta que mejora la productividad, la seguridad y el crecimiento empresarial. El reto está en integrarla de forma segura en el trabajo diario. Vodafone Empresas ha acompañado al Grupo Gransolar en este camino",
+      "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/JIHRSCBIZBDIVB2DYI3V3FS75A.jpg?auth=75009cc8fb42b0561c519cb5371d7247703bc0b50e81e6bd5e1f5bb648f9357f",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-14T09:00:29.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.918Z",
+      "puntosClave": [
+        "La adopción de IA en entornos corporativos pasa de la fase experimental al despliegue operativo para optimizar procesos y seguridad.",
+        "El principal desafío técnico radica en la integración controlada y la gobernanza de datos dentro de los flujos de trabajo diarios.",
+        "Alianzas entre operadoras como Vodafone Empresas y firmas como Grupo Gransolar marcan la pauta en la digitalización industrial aplicada."
+      ],
+      "porQueImporta": "Evidencia que el valor de la IA actual depende de la infraestructura y la integración segura más que del modelo base, abriendo un mercado crítico para consultores y desarrolladores especializados en despliegues corporativos.",
+      "tags": [
+        "Productividad",
+        "Industria",
+        "Ciberseguridad",
+        "Transformación Digital"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "bc3545eb-5b3b-40aa-a096-843bb1ab519b",
+      "titulo": "Qualcomm podría cambiar las reglas del diseño de los smartphones de gama alta",
+      "resumen": "Las limitaciones físicas de los smartphones están adquiriendo un protagonismo creciente en la evolución de sus procesadores. Ya lo vimos hace unos días, al abordar los planes de Qualcomm para potenciar la inteligencia artificial en estos dispositivos, y las últimas filtraciones apuntan…",
+      "url": "https://www.muycomputer.com/2026/12/13/qualcomm-podria-cambiar-las-reglas-del-diseno-de-los-smartphones-de-gama-alta/",
+      "imagen": "https://picsum.photos/seed/217/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T19:01:34.000Z",
+      "fechaAgregada": "2026-12-14T23:00:36.269Z",
+      "puntosClave": [
+        "Qualcomm planea rediseñar la arquitectura física de sus procesadores insignia para superar las barreras térmicas y de espacio.",
+        "La integración masiva de cómputo para IA en el dispositivo impulsa este cambio radical en los chasis de la gama alta.",
+        "Los fabricantes de móviles deberán adaptar sus sistemas de disipación y factores de forma a este nuevo estándar de silicio."
+      ],
+      "porQueImporta": "El cambio hacia modelos de IA ejecutados localmente choca contra el muro térmico móvil; obligar a rediseñar el hardware permitirá a desarrolladores desplegar LLMs más densos y rápidos sin depender de la nube ni estrangular la batería.",
+      "tags": [
+        "Hardware",
+        "Qualcomm",
+        "Edge Computing",
+        "Smartphones"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "ff3409da-440f-4fba-a525-12378af1a83b",
+      "titulo": "Los monitores OLED ya llevan coprocesadores para IA integrados",
+      "resumen": "Hace mucho que la Inteligencia Artificial dejó de ser algo de los procesadores y gráficas. Muchos son los productos que incorporan esta coletilla, desde placas base hasta fuentes de alimentación llegando incluso a monitores OLED.",
+      "url": "https://hardzone.es/noticias/perifericos/monitores-oled-procesadores-inteligencia-artificial/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/09/monitor-gaming-oled-ia-samsung.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T18:28:05.000Z",
+      "fechaAgregada": "2026-12-14T23:00:35.318Z",
+      "puntosClave": [
+        "Los fabricantes de monitores OLED comienzan a integrar silicio dedicado a tareas de IA directamente en las pantallas.",
+        "Estos coprocesadores buscan optimizar en tiempo real el consumo energético y prevenir el desgaste prematuro (burn-in) del panel.",
+        "La inferencia local en periféricos confirma la tendencia de descentralizar la IA de la CPU y la GPU principales."
+      ],
+      "porQueImporta": "El desembarco de NPUs en periféricos marca el inicio del 'Edge Display', permitiendo que los paneles procesen imagen y gestionen su degradación de forma autónoma sin consumir recursos de cómputo del sistema principal.",
+      "tags": [
+        "Hardware",
+        "Edge Computing",
+        "Semiconductores",
+        "IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "df06362d-d139-4710-88f6-cf1865ab8fac",
+      "titulo": "Claude encuentra un posible planeta enano oculto durante años en los datos astronómicos",
+      "resumen": "¿Cuántos descubrimientos científicos están todavía pendientes de producirse a partir de los datos que ya tenemos a nuestra disposición? La pregunta adquiere una dimensión especialmente interesante tras conocer el último éxito de Claude en el ámbito de la investigación científica.",
+      "url": "https://www.muycomputer.com/2026/12/13/claude-encuentra-un-posible-planeta-enano-oculto-durante-anos-en-los-datos-astronomicos/",
+      "imagen": "https://picsum.photos/seed/476/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-13T13:04:38.000Z",
+      "fechaAgregada": "2026-12-14T23:00:36.269Z",
+      "puntosClave": [
+        "Claude identificó indicios de un planeta enano previamente inadvertido analizando archivos históricos de observaciones astronómicas.",
+        "El hallazgo valida la capacidad de los modelos de lenguaje para procesar y correlacionar anomalías en grandes repositorios de datos científicos.",
+        "El caso abre la puerta a una revisión masiva de 'datos fríos' que la astronomía tradicional descartó o no pudo procesar por falta de recursos."
+      ],
+      "porQueImporta": "Demuestra que los LLMs avanzados ya no solo asisten en tareas de código o texto, sino que actúan como motores de minería heurística capaces de desbloquear propiedad intelectual y descubrimientos científicos enterrados en silos masivos de datos corporativos y académicos.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Ciencia",
+        "Big Data"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "2dfa16cf-2c9c-4895-8646-b88f4ec17342",
+      "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+      "resumen": "El físico y emprendedor ha logrado que su startup, que protagonizó la mayor salida a Bolsa de la historia, adelante a gigantes como Google o OpenAI en la carrera de la inteligencia artificial",
+      "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/EK7XMCXPZBOMJA4DEW4GJ3Z2BY.jpg?auth=07b839e79dec0b714ac87050b60aaeb077c77d11900314298014096f6b99fdc4",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-11T09:50:08.000Z",
+      "fechaAgregada": "2026-12-14T23:00:32.918Z",
+      "puntosClave": [
+        "Dario Amodei alcanza la portada de la revista Time tras posicionar a Anthropic en la cúspide del sector tecnológico.",
+        "La firma de IA protagonizó la oferta pública de venta (OPV) más grande registrada en la historia de los mercados.",
+        "El liderazgo de la startup logra sobrepasar temporalmente el dominio comercial y técnico de gigantes como Google y OpenAI."
+      ],
+      "porQueImporta": "El reconocimiento a Amodei ratifica el cambio de hegemonía en la industria de los modelos de lenguaje, demostrando que las arquitecturas centradas en la alineación y seguridad pueden superar comercialmente a los pioneros del sector y redefinir las valoraciones en Wall Street.",
+      "tags": [
+        "Anthropic",
+        "LLMs",
+        "Negocios Tech",
+        "OpenAI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
