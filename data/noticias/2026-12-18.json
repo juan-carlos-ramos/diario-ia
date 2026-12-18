@@ -1,0 +1,321 @@
+{
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T11:56:10.566Z",
+  "total": 14,
+  "enriquecidasConIA": 4,
+  "noticias": [
+    {
+      "id": "2a1c4135-7896-4c6b-86a1-408d22fa828b",
+      "titulo": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula pone en riesgo tu cuenta",
+      "resumen": "Está llegando a todos los usuarios y seguramente hayas notado su presencia: el peluche de WhatsApp, esa especie de monigote que aparece en tus conversaciones, es Muse, el nuevo agente de IA de Meta. Si quieres usarlo seguramente te resulte cómodo tenerlo a mano.",
+      "url": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
+      "imagen": "https://i.blogs.es/8c722b/icono-muse-whatsapp/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-18T10:33:09.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.280Z",
+      "puntosClave": [
+        "Está llegando a todos los usuarios y seguramente hayas notado su presencia: el peluche de WhatsApp, esa especie de monigote que aparece…",
+        "Si quieres usarlo seguramente te resulte cómodo tenerlo a mano."
+      ],
+      "porQueImporta": "«A día de hoy no se puede quitar el icono de Muse de WhatsApp.» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Meta IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "5272d2c7-95f4-42b4-b9a3-dbeae2f875a0",
+      "titulo": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
+      "resumen": "Anthropic presentó este jueves ‘quick write’, una función para su app de escritorio que convierte la voz en texto dentro de casi cualquier otro programa o web que estés viendo en el momento.",
+      "url": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+      "imagen": "https://i.blogs.es/02e93e/vmttlrlburou5rqxiq9h77/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-18T10:18:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.281Z",
+      "puntosClave": [
+        "Anthropic lanza 'quick write', dictado por voz integrado a nivel de sistema operativo para su cliente de escritorio.",
+        "El mecanismo se activa mediante un atajo de teclado para transcribir y redactar en tiempo real sobre editores de código, navegadores y suites ofimáticas.",
+        "La función elimina la fricción de copiar y pegar entre Claude y el entorno de trabajo del usuario."
+      ],
+      "porQueImporta": "Anthropic ataca directamente la capa de interacción del sistema operativo, convirtiendo a Claude en un asistente ambiental que compite contra el dictado nativo de Apple y Microsoft para acelerar flujos de trabajo profesionales sin cambiar de contexto.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Productividad",
+        "Software"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "a03d4bd0-0beb-4428-a92f-10e268834fbc",
+      "titulo": "La IA ya no solo resuelve problemas, también los fabrica: Anthropic publica cientos de posibles descubrimientos biológicos y pone 100 millones para comprobarlos",
+      "resumen": "Mientras nosotros hablábamos de otras cosas, miles de agentes de Claude se han pasado dos meses rebuscando en bases de datos públicas de genomas y estructuras de proteínas.",
+      "url": "https://www.xataka.com/investigacion/ia-no-solo-resuelve-problemas-tambien-fabrica-anthropic-publica-cientos-posibles-descubrimientos-biologicos-pone-100-millones-para-comprobarlos",
+      "imagen": "https://i.blogs.es/7e98fe/clujxs9c/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-18T09:46:05.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.281Z",
+      "puntosClave": [
+        "Mientras nosotros hablábamos de otras cosas",
+        "miles de agentes de Claude se han pasado dos meses rebuscando en bases de datos públicas de genomas y estructuras de proteínas."
+      ],
+      "porQueImporta": "«La IA ya no solo resuelve problemas, también los fabrica: Anthropic publica…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "a1b0fe8e-95ae-4528-9cd8-52bf77c78304",
+      "titulo": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48 días han puesto patas arriba las matemáticas",
+      "resumen": "La inteligencia artificial está extendiéndose por todo lo que conocemos en nuestro entorno, y ha hecho especial hincapié en el mundo científico al permitirnos crear vacunas personalizadas para tratar el cáncer o incluso resolver problemas a los que ningún humano había podido llegar antes.",
+      "url": "https://www.xataka.com/investigacion/han-elegido-a-ia-como-gran-avance-cientifico-2026-motivo-que-48-dias-han-puesto-patas-arriba-matematicas",
+      "imagen": "https://i.blogs.es/c33f8e/matematicas/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-18T08:06:44.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.281Z",
+      "puntosClave": [
+        "La inteligencia artificial está extendiéndose por todo lo que conocemos en nuestro entorno",
+        "y ha hecho especial hincapié en el mundo científico al permitirnos crear vacunas personalizadas para tratar el cáncer o incluso resolver…"
+      ],
+      "porQueImporta": "«Han elegido a la IA como el gran avance científico de 2026.» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "ad82f8a6-7a69-4503-9d83-95bd1012f8d3",
+      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta: los NemoChonks quieren hacer más con menos",
+      "resumen": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el informe AI Index 2026 de la Universidad de Stanford.",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "imagen": "https://i.blogs.es/986db7/nemochonks/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-17T20:32:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.282Z",
+      "puntosClave": [
+        "Mistral sella una alianza estratégica con NVIDIA para desarrollar la familia de modelos NemoChonks enfocada en máxima eficiencia computacional.",
+        "La iniciativa busca contrarrestar el dominio de los modelos abiertos chinos y reducir la dependencia europea de la tecnología extranjera.",
+        "El proyecto prioriza arquitecturas ligeras diseñadas para exprimir el hardware sin exigir centros de datos masivos."
+      ],
+      "porQueImporta": "Permite a desarrolladores y empresas europeas desplegar modelos abiertos altamente competitivos en infraestructuras locales modestas, esquivando los costes prohibitivos de cómputo y el bloqueo geopolítico entre EE. UU. y China.",
+      "tags": [
+        "LLMs",
+        "Hardware",
+        "OpenSource",
+        "NVIDIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "bc7bab97-ef88-48d2-a00d-6ff469e3e1ee",
+      "titulo": "Google Finance completa su salto al móvil con su llegada a iOS",
+      "resumen": "Algunos de los servicios más veteranos de Google están experimentando una segunda juventud gracias a la integración de la inteligencia artificial, que está ampliando considerablemente las posibilidades con las que fueron concebidos originalmente.",
+      "url": "https://www.muycomputer.com/2026/12/17/google-finance-completa-su-salto-al-movil-con-su-llegada-a-ios/",
+      "imagen": "https://picsum.photos/seed/196/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-17T19:02:30.000Z",
+      "fechaAgregada": "2026-12-18T11:30:00.199Z",
+      "puntosClave": [
+        "Google Finance se expande a iOS, llevando su plataforma bursátil veterana al ecosistema móvil de Apple.",
+        "El servicio se revitaliza mediante la integración nativa de funciones avanzadas de inteligencia artificial.",
+        "La estrategia busca modernizar herramientas clásicas para competir contra plataformas fintech nativas."
+      ],
+      "porQueImporta": "Evidencia cómo las Big Tech usan la IA para rejuvenecer software legacy y disputar cuota de mercado a las fintech, democratizando el análisis predictivo y el procesamiento de datos financieros en tiempo real para usuarios finales.",
+      "tags": [
+        "Google",
+        "Fintech",
+        "IA Aplicada",
+        "iOS"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "8622ba0a-e4b2-4311-bbbe-b1788cf11b4b",
+      "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+      "resumen": "La revista ‘Science’ elige como avance del año la irrupción de la inteligencia artificial en las matemáticas y destaca además un fármaco contra el cáncer de páncreas, implantes cerebrales que devuelven la voz o los primeros relojes nucleares",
+      "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/R73KLWTIY5AXJFOD5KJOJYRTV4.jpg?auth=a610005b04f4b5c2f40230555fe6dd205b584d949390fff4d7f1b6f930f113bd",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-17T19:00:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.824Z",
+      "puntosClave": [
+        "La revista ‘Science’ elige como avance del año la irrupción de la inteligencia artificial en las matemáticas y destaca además un fármaco…",
+        "implantes cerebrales que devuelven la voz o los primeros relojes nucleares"
+      ],
+      "porQueImporta": "«La IA que ha puesto patas arriba las matemáticas, elegido hito científico…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "378ccae0-e6fe-45f9-be7f-e2df1cbe8d49",
+      "titulo": "Tener un mayordomo siempre me ha parecido cosa de ricos. Ahora tengo tres en el móvil y dos me salen gratis",
+      "resumen": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa.",
+      "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+      "imagen": "https://i.blogs.es/5e8ada/mayordomos-digitales-2/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-17T16:00:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.283Z",
+      "puntosClave": [
+        "La democratización de los agentes personales permite acceder a asistentes de IA avanzados desde el móvil a coste cero o muy bajo.",
+        "La IA ha superado la fase de simple chat conversacional para convertirse en un ecosistema ejecutor de tareas complejas y creativas.",
+        "El modelo de suscripción freemium se afianza como la vía de entrada para popularizar el uso continuo de múltiples IAs en el día a día."
+      ],
+      "porQueImporta": "Esta democratización traslada la competencia de los grandes servidores al bolsillo del usuario, obligando a los desarrolladores a optimizar la latencia y la integración móvil para convertir a los agentes en la interfaz primaria de interacción digital.",
+      "tags": [
+        "Asistentes IA",
+        "Agentes de IA",
+        "Productividad",
+        "Mobile"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "7742105b-f016-4083-a358-449c17cf5dee",
+      "titulo": "Telefónica convierte Madrid en laboratorio: drones autónomos que vigilan las infraestructuras urbanas",
+      "resumen": "Telefónica ha conseguido autorización para desarrollar dos proyectos de innovación urbana en Madrid, uno con drones que supervisan las emisiones de gases de una planta de residuos y otro con sensores e Inteligencia Artificial que vigilan la legionela en una fuente ornamental.",
+      "url": "https://www.adslzone.net/noticias/operadores/telefonica-madrid-laboratorio-drones-infraestructuras-urbanas/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/11/telefonica-sumar-clientes-pcpal.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-17T15:30:47.000Z",
+      "fechaAgregada": "2026-12-18T11:29:58.888Z",
+      "puntosClave": [
+        "Telefónica ha conseguido autorización para desarrollar dos proyectos de innovación urbana en Madrid",
+        "uno con drones que supervisan las emisiones de gases de una planta de residuos y otro con sensores e Inteligencia Artificial que vigilan…"
+      ],
+      "porQueImporta": "«Telefónica convierte Madrid en laboratorio: drones autónomos que vigilan…» según ADSLZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "c9007141-66a9-4398-8f87-47fc6a911f4e",
+      "titulo": "¿Atascado en una fase? El nuevo monitor OLED de LG con IA te ayuda sin salir del juego",
+      "resumen": "Con el lanzamiento de ChatGPT, la Inteligencia Artificial se está utilizando como un simple reclamo comercial en productos donde no tiene ningún sentido aprovechando el desconocimiento de muchos usuarios. Afortunadamente, no siempre es así.",
+      "url": "https://hardzone.es/noticias/perifericos/ultragear-evo-45gx950c-monitor-oled/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/monitor-lg-ia.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-17T11:32:56.000Z",
+      "fechaAgregada": "2026-12-18T11:29:59.452Z",
+      "puntosClave": [
+        "Con el lanzamiento de ChatGPT, la Inteligencia Artificial se está utilizando como un simple reclamo comercial en productos donde no tiene…",
+        "Afortunadamente, no siempre es así."
+      ],
+      "porQueImporta": "«¿Atascado en una fase? El nuevo monitor OLED de LG con IA te ayuda sin salir…» según HardZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "0a7acf05-5d6a-4cde-93e5-7fdfaaf19088",
+      "titulo": "Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast",
+      "resumen": "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos, esta característica añade música, efectos de sonido y distintas voces para mejorar el resultado final.",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/11/gemini-notebook.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-16T21:25:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.326Z",
+      "puntosClave": [
+        "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas…",
+        "Conocida como resúmenes de audio inmersivos, esta característica añade música, efectos de sonido y distintas voces para mejorar el resultado…"
+      ],
+      "porQueImporta": "«Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante…» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "8996e0b2-07e7-43d8-b00f-2519db7c4361",
+      "titulo": "Adobe por fin te dejará desactivar la IA en Photoshop y Lightroom",
+      "resumen": "Adobe añadirá una nueva opción para desactivar la inteligencia artificial de sus aplicaciones Creative Cloud. En un paso que podría parecer extraño si consideramos la inversión en esta tecnología, la empresa confirmó que los usuarios podrán ocultar las funciones de IA generativa de Photoshop…",
+      "url": "https://hipertextual.com/inteligencia-artificial/adobe-desactivar-ia-photoshop-lightroom/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/adobe-photoshop-ia.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-16T19:15:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.327Z",
+      "puntosClave": [
+        "Adobe añadirá una nueva opción para desactivar la inteligencia artificial de sus aplicaciones Creative Cloud.",
+        "En un paso que podría parecer extraño si consideramos la inversión en esta tecnología, la empresa confirmó que los usuarios podrán ocultar…"
+      ],
+      "porQueImporta": "«Adobe por fin te dejará desactivar la IA en Photoshop y Lightroom» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "44ffead7-21de-46fb-a772-12684dcc69bc",
+      "titulo": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
+      "resumen": "Google ha presentado Gemini Titanium, una IA especializada en ciberseguridad defensiva que puede proteger sistemas frente a un ataque. El nuevo modelo está diseñado para detectar fallos, analizar amenazas y ayudar a blindar sistemas frente a ataques cada vez más sofisticados.",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-titanium-00.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-16T18:05:00.000Z",
+      "fechaAgregada": "2026-12-18T11:29:57.327Z",
+      "puntosClave": [
+        "Google ha presentado Gemini Titanium, una IA especializada en ciberseguridad defensiva que puede proteger sistemas frente a un ataque.",
+        "El nuevo modelo está diseñado para detectar fallos, analizar amenazas y ayudar a blindar sistemas frente a ataques cada vez más…"
+      ],
+      "porQueImporta": "«El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos…» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "ccb13796-574a-45f6-b223-0ae25da50e47",
+      "titulo": "Herizon Linux acerca la IA local a los PC más modestos",
+      "resumen": "Aunque las posibilidades de ejecutar modelos de inteligencia artificial en nuestros propios ordenadores no han dejado de crecer en los últimos años, los requisitos de hardware siguen constituyendo una importante barrera de entrada para muchos usuarios.",
+      "url": "https://www.muycomputer.com/2026/12/16/herizon-linux-acerca-la-ia-local-a-los-pc-mas-modestos/",
+      "imagen": "https://picsum.photos/seed/395/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-16T18:04:27.000Z",
+      "fechaAgregada": "2026-12-18T11:30:00.199Z",
+      "puntosClave": [
+        "Aunque las posibilidades de ejecutar modelos de inteligencia artificial en nuestros propios ordenadores no han dejado de crecer…",
+        "los requisitos de hardware siguen constituyendo una importante barrera de entrada para muchos usuarios."
+      ],
+      "porQueImporta": "«Herizon Linux acerca la IA local a los PC más modestos» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    }
+  ]
+}
