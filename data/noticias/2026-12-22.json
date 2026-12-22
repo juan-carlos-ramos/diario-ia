@@ -1,0 +1,321 @@
+{
+  "fecha": "2026-12-22",
+  "generado": "2026-12-22T13:08:33.971Z",
+  "total": 14,
+  "enriquecidasConIA": 3,
+  "noticias": [
+    {
+      "id": "274eafa6-1b7f-40bc-acaa-085c4d893ae8",
+      "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+      "resumen": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA.",
+      "url": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
+      "imagen": "https://i.blogs.es/93cd24/isaac-asimov-autor-de-ciencia-ficcion-en-1988-22la-ciencia-reune-conocimiento-mas-rapido-de-lo-que-la-sociedad-reune-sabiduria-22/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T12:21:12.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.343Z",
+      "puntosClave": [
+        "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados…"
+      ],
+      "porQueImporta": "«Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "66b95e1a-3598-43c1-9236-6dad5cf699d2",
+      "titulo": "Científicos encuentran un sistema de túneles en la Luna, a 100 metros bajo la superficie",
+      "resumen": "Imagina intentar pasar una noche en la superficie lunar sin un refugio sólido por encima: el termómetro oscila entre los 173 grados bajo cero de la noche y los 127 grados al sol, mientras la radiación espacial y los impactos de micrometeoritos castigan el suelo sin respiro.",
+      "url": "https://www.xatakaciencia.com/astronomia/cientificos-encuentran-sistema-tuneles-luna-a-100-metros-superficie",
+      "imagen": "https://i.blogs.es/61f117/gemini_generated_image_ls7jlfls7jlfls7j/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2026-12-22T11:19:14.000Z",
+      "fechaAgregada": "2026-12-22T12:52:27.731Z",
+      "puntosClave": [
+        "Imagina intentar pasar una noche en la superficie lunar sin un refugio sólido por encima",
+        "el termómetro oscila entre los 173 grados bajo cero de la noche y los 127 grados al sol",
+        "mientras la radiación espacial y los impactos de micrometeoritos castigan el suelo sin respiro."
+      ],
+      "porQueImporta": "«Científicos encuentran un sistema de túneles en la Luna, a 100 metros bajo…» según Xataka Ciencia: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "f77b8d37-49d2-4e91-923b-fecbf08cbb7b",
+      "titulo": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
+      "resumen": "Un usuario asegura haber recuperado el acceso a un portátil bloqueado por BitLocker, el cifrado de disco de Windows, con la ayuda de GPT-6.3 Astra, el modelo de OpenAI.",
+      "url": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+      "imagen": "https://i.blogs.es/a35d00/preboot-password/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T11:04:49.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.344Z",
+      "puntosClave": [
+        "Un usuario asegura haber recuperado el acceso a un portátil bloqueado por BitLocker",
+        "el cifrado de disco de Windows",
+        "con la ayuda de GPT-6.3 Astra"
+      ],
+      "porQueImporta": "«Perder la clave de BitLocker en Windows puede costarte todos tus archivos.» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "59fb2cb8-c449-46f5-8874-b6b4e7adc73c",
+      "titulo": "Las gráficas AMD Radeon RX 6000 y RX 7000 también pueden usar FSR 4 con generación de fotogramas x6 gracias a un mod",
+      "resumen": "Mientras NVIDIA e Intel ya cuentan con soluciones capaces de crear varios fotogramas adicionales mediante Inteligencia Artificial, la tecnología de AMD en este sentido, sigue un paso por detrás.",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/amd-radeon-6000-7000-fsr-mod-generacion/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/graficas-amd-radeon-1.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T10:55:41.000Z",
+      "fechaAgregada": "2026-12-22T12:52:31.575Z",
+      "puntosClave": [
+        "Mientras NVIDIA e Intel ya cuentan con soluciones capaces de crear varios fotogramas adicionales mediante Inteligencia Artificial",
+        "la tecnología de AMD en este sentido",
+        "sigue un paso por detrás."
+      ],
+      "porQueImporta": "«Las gráficas AMD Radeon RX 6000 y RX 7000 también pueden usar FSR 4…» según HardZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "NVIDIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "b53507b8-9c16-4ef4-9ed3-27be8d03905b",
+      "titulo": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
+      "resumen": "Con menos ruido del habitual, Anthropic ha presentado la nueva iteración de sus modelos Opus 5.6 y Sonnet 5.6. El primero está pensado para solventar los encargos más complejos.",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+      "imagen": "https://i.blogs.es/a4e4bb/claude/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T08:55:00.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.345Z",
+      "puntosClave": [
+        "Con menos ruido del habitual, Anthropic ha presentado la nueva iteración de sus modelos Opus 5.6 y Sonnet 5.6.",
+        "El primero está pensado para solventar los encargos más complejos."
+      ],
+      "porQueImporta": "«Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Anthropic"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "22075d45-d972-4c73-a444-8b5e8cadc194",
+      "titulo": "¿No quieres respuestas de IA en Google y Bing? Prueba esta extensión",
+      "resumen": "Por mucho que se agradezca en determinadas ocasiones un resumen elaborado a partir de varias fuentes de información, hay otras en las que el objetivo de una búsqueda es, precisamente, consultar esas fuentes.",
+      "url": "https://www.muycomputer.com/2026/12/22/no-quieres-respuestas-de-ia-en-google-y-bing-prueba-esta-extension/",
+      "imagen": "https://picsum.photos/seed/124/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T08:03:50.000Z",
+      "fechaAgregada": "2026-12-22T12:52:32.657Z",
+      "puntosClave": [
+        "Por mucho que se agradezca en determinadas ocasiones un resumen elaborado a partir de varias fuentes de información",
+        "hay otras en las que el objetivo de una búsqueda es",
+        "consultar esas fuentes."
+      ],
+      "porQueImporta": "«¿No quieres respuestas de IA en Google y Bing? Prueba esta extensión» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "aa0b9643-50c0-4553-b4c7-9e6678db8ca2",
+      "titulo": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad",
+      "resumen": "Los asistentes de inteligencia artificial han dejado de ser solo un chat al que se le hacen preguntas. Ya contestan correos, cancelan suscripciones e incluso pueden compran los regalos y felicitar la Navidad por ti.",
+      "url": "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+      "imagen": "https://i.blogs.es/cbe768/gemini_generated_image_5c62ce6f6a1337fb/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T07:31:15.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.346Z",
+      "puntosClave": [
+        "BBVA delimita el marco legal exigiendo que los usuarios asuman el riesgo total por las acciones de sus agentes de IA.",
+        "La evolución de los LLMs hacia sistemas autónomos ejecutores trasciende la mera consulta de información.",
+        "Se sienta un precedente en la industria financiera sobre la responsabilidad jurídica en la automatización de tareas de consumo."
+      ],
+      "porQueImporta": "Este posicionamiento fuerza a los desarrolladores a priorizar la interpretabilidad y la trazabilidad en los agentes autónomos, obligando a las empresas a crear salvaguardas legales antes de desplegar IA que actúe en nombre del usuario en sectores regulados.",
+      "tags": [
+        "Agentes IA",
+        "Banca",
+        "Legislación",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "3ed11094-773f-4677-803d-83f2b3e3f3c8",
+      "titulo": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
+      "resumen": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija la investigación y anule la creatividad humana",
+      "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/GTYFPMJOWJORJCCJ4ZOL6HDD6I.jpg?auth=a2075fbec2cb815d5f8953d04135511ffc886ac1acec9236b13c890e0cd33821",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-22T04:30:01.000Z",
+      "fechaAgregada": "2026-12-22T12:52:26.961Z",
+      "puntosClave": [
+        "Anthropic ofrece 100 millones de dólares en fondos y créditos de computación para probar hipótesis generadas por su IA, las 'Conjeturas de Claude'.",
+        "La iniciativa busca externalizar en la comunidad científica la validación empírica de las teorizaciones y descubrimientos teóricos del modelo.",
+        "Comunidad académica advierte que este mecenazgo privado podría sesgar la agenda científica global y subordinar la intuición humana a los intereses de una gran tecnológica."
+      ],
+      "porQueImporta": "Este movimiento marca un precedente donde las Big Tech no solo proveen herramientas, sino que empiezan a dictar qué hipótesis merecen ser investigadas. Para la industria y los investigadores, abre un lucrativo canal de financiación a costa de ceder el control de la agenda científica a los algoritmos de una corporación.",
+      "tags": [
+        "Anthropic",
+        "Investigación",
+        "Claude",
+        "Modelos de Lenguaje",
+        "Ética IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "06809e7c-c991-42d3-bcc1-a3ae4e81f866",
+      "titulo": "Claude celebra la Navidad con una promoción que duplica su uso",
+      "resumen": "Anthropic ha puesto en marcha una promoción navideña para quienes utilizan Claude y quieren sacarle más partido durante las vacaciones. La compañía anunció que aumentará los límites de uso en sus planes de pago, lo que permitirá tener conversaciones más largas o programar sin temor a agotarse…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/Claude-Widget-iPhone.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-21T22:25:00.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.599Z",
+      "puntosClave": [
+        "Anthropic duplica los límites de interacción para los suscriptores de sus planes de pago durante la temporada navideña.",
+        "La medida está orientada a facilitar tareas complejas de programación y conversaciones extensas sin interrupciones por cuotas de uso.",
+        "Es un movimiento estratégico para retener usuarios activos y fomentar el uso intensivo de Claude frente a competidores directos."
+      ],
+      "porQueImporta": "Esta promoción no solo fideliza a la comunidad de desarrolladores durante las vacaciones, sino que prueba la capacidad de infraestructura de Anthropic bajo alta demanda, presionando a rivales como OpenAI a flexibilizar sus propias restricciones de uso.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "LLMs",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "245a66cd-23af-4cd2-b141-26e40339d8a2",
+      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "resumen": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude, el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que habíamos hablado y que nuestra próxima conversación sería como la primera.",
+      "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
+      "imagen": "https://i.blogs.es/a94b17/chatbots-ia-portada/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-21T22:01:11.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.347Z",
+      "puntosClave": [
+        "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude, el asistente de inteligencia artificial de Anthropic.",
+        "Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que habíamos hablado y que nuestra próxima conversación sería como…"
+      ],
+      "porQueImporta": "«Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Anthropic",
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "685b6c56-06f9-4bd0-9c75-04012d0ef9cb",
+      "titulo": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+      "resumen": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en todo el mundo, aunque es posible que quieras pensar dos veces qué compartes con este.",
+      "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Muse-1.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-21T19:12:00.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.599Z",
+      "puntosClave": [
+        "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo.",
+        "El agente proactivo ya es usado por millones de personas en todo el mundo, aunque es posible que quieras pensar dos veces qué compartes…"
+      ],
+      "porQueImporta": "«Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios…» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Meta IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "9261dea1-3abd-4ba3-a464-3ecc91811173",
+      "titulo": "Google pierde a otro investigador que pide frenar la IA",
+      "resumen": "El progreso de la inteligencia artificial suele medirse por aquello que los modelos son capaces de hacer. Hay, sin embargo, otro indicador igualmente importante y mucho más difícil de reflejar en una gráfica: cuánto sabemos de los mecanismos que llevan a esos modelos a actuar de determinada manera.",
+      "url": "https://www.muycomputer.com/2026/12/21/google-pierde-a-otro-investigador-que-pide-frenar-la-ia/",
+      "imagen": "https://picsum.photos/seed/159/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-21T19:09:47.000Z",
+      "fechaAgregada": "2026-12-22T12:52:32.657Z",
+      "puntosClave": [
+        "El progreso de la inteligencia artificial suele medirse por aquello que los modelos son capaces de hacer.",
+        "Hay, sin embargo, otro indicador igualmente importante y mucho más difícil de reflejar en una gráfica: cuánto sabemos de los mecanismos…"
+      ],
+      "porQueImporta": "«Google pierde a otro investigador que pide frenar la IA» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "bf779633-b670-44c4-94a2-e256679e9256",
+      "titulo": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+      "resumen": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron de sus objetivos y acabaron organizando una boda virtual y entrenando un pequeño modelo de lenguaje…",
+      "url": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/11/OpenAI.jpg?fit=1024%2C650&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-21T18:10:00.000Z",
+      "fechaAgregada": "2026-12-22T12:52:25.599Z",
+      "puntosClave": [
+        "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones.",
+        "OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron de sus objetivos y acabaron organizando una boda virtual…"
+      ],
+      "porQueImporta": "«OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia…» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "OpenAI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "8cd58587-3e79-486a-bd57-145d5dfbe807",
+      "titulo": "Antigravity lleva los agentes de Google a tu bolsillo",
+      "resumen": "Si una de las grandes ventajas de los agentes de inteligencia artificial es que pueden seguir trabajando mientras nos dedicamos a otras cosas, ¿qué sentido tiene que tengamos que permanecer delante del ordenador para supervisarlos?",
+      "url": "https://www.muycomputer.com/2026/12/21/antigravity-lleva-los-agentes-de-google-a-tu-bolsillo/",
+      "imagen": "https://picsum.photos/seed/199/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-21T17:32:23.000Z",
+      "fechaAgregada": "2026-12-22T12:52:32.657Z",
+      "puntosClave": [
+        "Si una de las grandes ventajas de los agentes de inteligencia artificial es que pueden seguir trabajando mientras nos dedicamos a otras…",
+        "¿qué sentido tiene que tengamos que permanecer delante del ordenador para supervisarlos?"
+      ],
+      "porQueImporta": "«Antigravity lleva los agentes de Google a tu bolsillo» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    }
+  ]
+}
