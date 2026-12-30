@@ -1,0 +1,348 @@
+{
+  "fecha": "2026-12-30",
+  "generado": "2026-12-30T13:20:32.794Z",
+  "total": 14,
+  "enriquecidasConIA": 11,
+  "noticias": [
+    {
+      "id": "66c99520-90f6-41b1-885d-0d406f6576b7",
+      "titulo": "Gijón, Soria, Móstoles: los españoles que han convertido sus ciudades en videojuegos gracias a la IA",
+      "resumen": "Gracias a los últimos modelos de inteligencia artificial, cualquier usuario puede crear un videojuego de forma sencilla, con solo una idea y un poco de paciencia. Es lo que hemos visto estos días con ciudades como Gijón, Soria o Móstoles, aunque hay muchos más.",
+      "url": "https://hardzone.es/noticias/juegos/gijon-soria-mostoles-ciudades-videojuegos-ia/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/Soria-mapa.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T12:32:02.000Z",
+      "fechaAgregada": "2026-12-30T12:59:39.964Z",
+      "puntosClave": [
+        "Gracias a los últimos modelos de inteligencia artificial, cualquier usuario puede crear un videojuego de forma sencilla, con solo una idea…",
+        "Es lo que hemos visto estos días con ciudades como Gijón, Soria o Móstoles, aunque hay muchos más."
+      ],
+      "porQueImporta": "«Gijón, Soria, Móstoles: los españoles que han convertido sus ciudades…» según HardZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "c4beefb5-c5b3-47fb-99a0-b961cdc3efb2",
+      "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+      "resumen": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
+      "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T11:45:46.000Z",
+      "fechaAgregada": "2026-12-30T12:59:36.606Z",
+      "puntosClave": [
+        "Líderes del sector tecnológico afirman en Silicon Valley que la IA superará a los humanos en la creación y rentabilización de empresas.",
+        "Se anticipa un cambio de paradigma donde la toma de decisiones estratégicas y ejecutivas quedará en manos de sistemas autónomos.",
+        "Las declaraciones avivan la polémica sobre la eventual suplantación del talento humano en los niveles más altos del tejido empresarial."
+      ],
+      "porQueImporta": "Esta visión redefine el futuro del emprendimiento y la inversión: si la IA demuestra ser superior generando modelos de negocio, el rol de fundadores y desarrolladores cambiará radicalmente, obligando a las empresas a competir contra algoritmos diseñados específicamente para maximizar ingresos.",
+      "tags": [
+        "Silicon Valley",
+        "Negocios IA",
+        "Futuro del Trabajo",
+        "Meta"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "25a40c7b-1675-4090-bf7a-bd5fbc673d28",
+      "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
+      "resumen": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos somos tan estúpidos.",
+      "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+      "imagen": "https://i.blogs.es/ff1be6/wang/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T11:07:25.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.471Z",
+      "puntosClave": [
+        "Alexandr Wang (Meta) proyecta que la IA superará la capacidad humana para fundar y escalar startups exitosas.",
+        "El directivo fundamenta su visión en las limitaciones cognitivas y operativas que arrastran los emprendedores humanos.",
+        "La declaración abre el debate sobre la automatización completa del ciclo de emprendimiento y la toma de decisiones ejecutivas."
+      ],
+      "porQueImporta": "Que el liderazgo de IA en Meta anticipe empresas dirigidas por algoritmos transforma la noción del capital riesgo y la creación de negocio, obligando a fundadores y desarrolladores a aprender a co-crear o competir contra CEOs sintéticos optimizados en tiempo real.",
+      "tags": [
+        "Meta",
+        "Emprendimiento",
+        "IA General",
+        "Productividad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "d30fba81-c0ef-4ddf-bea0-a001aef7e55d",
+      "titulo": "Samsung Galaxy Z Fold8 y Galaxy AI: no sólo el mejor hardware, también el más inteligente",
+      "resumen": "De la Inteligencia Artificial se lleva hablando muchos años, pero no ha sido hasta que la hemos podido ver integrada en nuestro día a día, principalmente en nuestro teléfono, cuando hemos podido comprobar de primera mano todo lo que puede ofrecer.",
+      "url": "https://hipertextual.com/brands/samsung-galaxy-ai/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/galaxy-z-fold-8-4.jpg?fit=1024%2C656&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T10:50:08.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.902Z",
+      "puntosClave": [
+        "Samsung refuerza la integración de Galaxy AI en su línea plegable para redefinir el valor añadido del hardware de gama alta.",
+        "La transición de la IA teórica hacia herramientas cotidianas en smartphones marca un hito en la adopción masiva por parte del usuario final.",
+        "El formato plegable busca posicionarse como el soporte ideal para ejecutar funciones complejas de productividad asistida por IA."
+      ],
+      "porQueImporta": "La integración profunda de la IA en dispositivos móviles acelera el despliegue del Edge AI, obligando a los desarrolladores a optimizar modelos locales más eficientes y reduciendo la dependencia exclusiva de la nube para el procesamiento masivo.",
+      "tags": [
+        "Hardware",
+        "Galaxy AI",
+        "Samsung",
+        "Edge AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "bed1ab09-92bc-40e3-a010-37e076359b5a",
+      "titulo": "A Google le roban el código de dos modelos de IA Gemini 4",
+      "resumen": "Google ha confirmado que un atacante accedió los días 24 y 25 de diciembre a un entorno de pruebas en la nube y obtuvo copias de código de versiones de Gemini 4 Hydrogen y Gemini 4 Carbon, dos de sus modelos de inteligencia artificial ya disponibles en el mercado.Según explica la compañía…",
+      "url": "https://www.muycomputer.com/2026/12/30/a-google-le-roban-el-codigo-de-dos-modelos-de-ia-gemini-4/",
+      "imagen": "https://picsum.photos/seed/93/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T09:17:37.000Z",
+      "fechaAgregada": "2026-12-30T12:59:41.400Z",
+      "puntosClave": [
+        "Google ha confirmado que un atacante accedió los días 24 y 25 de diciembre a un entorno de pruebas en la nube y obtuvo copias de código…",
+        "dos de sus modelos de inteligencia artificial ya disponibles en el mercado.Según explica la compañía…"
+      ],
+      "porQueImporta": "«A Google le roban el código de dos modelos de IA Gemini 4» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "dcdb5fb6-59bd-46d9-a500-d20f7d37bc12",
+      "titulo": "Una vulnerabilidad en el Kernel de Linux permite ataques remotos",
+      "resumen": "Un atacante remoto, sin necesidad de autenticarse, puede llegar a corromper la memoria del kernel de Linux en servidores que admiten IPv4 e IPv6. Es lo que permite ConfusedTCP, el fallo que ha revelado el investigador de seguridad Juan Agustin Niccolini, con una puntuación de 8,1 en CVSS 3.1.",
+      "url": "https://www.redeszone.net/noticias/seguridad/confusedtcp-fallo-kernel-linux/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/fallo-seguridad-kernel-linux.jpg",
+      "fuente": "RedesZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T09:06:06.000Z",
+      "fechaAgregada": "2026-12-30T12:59:39.408Z",
+      "puntosClave": [
+        "Descubren 'ConfusedTCP', un fallo crítico que permite a atacantes no autenticados corromper la memoria del núcleo de Linux de forma remota.",
+        "La falla de seguridad alcanza una severidad de 8,1 en la escala CVSS y compromete a servidores que operan con protocolos IPv4 e IPv6 simultáneamente.",
+        "El hallazgo, atribuido al investigador Juan Agustín Niccolini, pone en riesgo la estabilidad y privacidad de la infraestructura de red global."
+      ],
+      "porQueImporta": "Gran parte de los servidores en la nube y la infraestructura que sostiene los modelos de IA se ejecutan sobre Linux; un fallo remoto de esta magnitud exige actualizaciones de emergencia para evitar la interrupción de servicios críticos y la infiltración en centros de datos.",
+      "tags": [
+        "Ciberseguridad",
+        "Linux",
+        "Servidores",
+        "Infraestructura"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "b44b3cd7-c818-46b3-8751-06e70c2102a4",
+      "titulo": "Hacienda vuelve a sufrir una brecha de seguridad. Esta vez también han tenido acceso a domicilios y fechas de nacimiento",
+      "resumen": "Con el fin de año tan movido que estamos teniendo, la Administración está más intranquila que nunca. Porque, si hace poco la Agencia Tributaria confirmaba un ciberataque, ahora ha comunicado otro todavía peor. Los atacantes lograron acceder a datos más sensibles.",
+      "url": "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento",
+      "imagen": "https://i.blogs.es/1acf2e/agencia-tributaria-oficina/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T07:58:18.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.471Z",
+      "puntosClave": [
+        "La Agencia Tributaria encadena un segundo ciberataque de mayor gravedad en un breve lapso de tiempo.",
+        "Los atacantes vulneraron la custodia de datos PII sensibles, filtrando domicilios particulares y fechas de nacimiento.",
+        "La reiteración de brechas evidencia vulnerabilidades críticas en la infraestructura tecnológica de la administración pública."
+      ],
+      "porQueImporta": "El acceso a datos de filiación exactos facilita campañas masivas de suplantación de identidad e ingeniería social potenciadas por IA. Para la industria tecnológica, este incidente subraya la urgencia de implantar arquitecturas Zero Trust y auditar la seguridad del sector público antes de integrar nuevos sistemas automatizados.",
+      "tags": [
+        "Ciberseguridad",
+        "Privacidad",
+        "Sector Público",
+        "Protección de Datos"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4ecc5945-a6e7-4514-b033-1c9d35b82605",
+      "titulo": "Ejecutar una IA avanzada en tu propio PC es cada vez más fácil: solo necesitas 16 GB de RAM",
+      "resumen": "Utilizar una IA online es muy sencillo, y todos hemos entrado a ChatGPT, Gemini, Claude, etc. Sin embargo, tener un modelo instalado en nuestro ordenador es más complicado, o al menos hasta ahora, ya que con solo 16 GB de RAM podremos tener una versión avanzada.",
+      "url": "https://hardzone.es/noticias/inteligencia-artificial/ejecutar-ia-avanzada-pc-16-gb-ram/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/09/ejecutar-ia-local.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T20:03:32.000Z",
+      "fechaAgregada": "2026-12-30T12:59:39.964Z",
+      "puntosClave": [
+        "La barrera del hardware se reduce: 16 GB de RAM en ordenadores de consumo son suficientes para procesar LLMs avanzados.",
+        "La optimización de modelos permite prescindir de servidores en la nube y GPUs profesionales de alto coste.",
+        "El procesamiento local gana terreno al ofrecer privacidad absoluta de datos y eliminar la latencia de red."
+      ],
+      "porQueImporta": "Este avance acelera la adopción de la IA local en empresas y desarrolladores, permitiendo procesar información confidencial de forma segura sin depender de APIs de terceros ni asumir costes recurrentes en la nube.",
+      "tags": [
+        "Hardware",
+        "LLMs",
+        "IA Local",
+        "Privacidad"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "e73c89ae-aadd-4e10-90e3-7e69194e607f",
+      "titulo": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
+      "resumen": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los usuarios, aunque Android Authority la encontró en el código de la aplicación de Google para Android.",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T19:58:44.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.902Z",
+      "puntosClave": [
+        "Google prepara la integración de capacidades locales en su app para utilizar Gemini sin conexión a internet.",
+        "El desarrollo fue descubierto mediante ingeniería inversa en el código de la aplicación por el portal Android Authority.",
+        "La función dependerá del procesamiento en el propio dispositivo, requiriendo hardware capacitado para ejecutar modelos reducidos."
+      ],
+      "porQueImporta": "Este movimiento acelera la adopción de la IA en el dispositivo (*Edge AI*), obligando a la industria a priorizar la optimización de modelos pequeños (SLMs) para eliminar la latencia, mejorar la privacidad y reducir los desorbitados costes del procesamiento en la nube.",
+      "tags": [
+        "Google Gemini",
+        "Edge AI",
+        "Android",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "6f5914e4-1c01-414a-9aae-2b94597231bd",
+      "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+      "resumen": "La compañía asegura que los atacantes obtuvieron material de Gemini 4 Hydrogen y Carbon, que salieron en noviembre",
+      "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/KIBQB247JNHNDLDFUJ5SOGZE5Q.jpg?auth=7cec4a886b64da94ab198b8f419e7202ad290e00a16b6940ab23c39b60a135d9",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T17:20:33.000Z",
+      "fechaAgregada": "2026-12-30T12:59:36.606Z",
+      "puntosClave": [
+        "Google sufrió una brecha de seguridad durante el periodo navideño que comprometió el código fuente de sus LLMs más avanzados.",
+        "La filtración afectó directamente a las arquitecturas Gemini 4 Hydrogen y Carbon, lanzadas al mercado pocas semanas antes del incidente.",
+        "El ataque pone en evidencia la extrema vulnerabilidad de los activos de propiedad intelectual más codiciados de la industria tecnológica."
+      ],
+      "porQueImporta": "La filtración del código base de modelos de frontera compromete la ventaja competitiva de Google y plantea severos riesgos de ciberseguridad, ya que permite a competidores y actores maliciosos auditar fallos del sistema o replicar arquitecturas sin asumir sus astronómicos costes de I+D.",
+      "tags": [
+        "Google",
+        "Ciberseguridad",
+        "LLMs",
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "a8d3dcf7-2ccf-4771-9a55-65d22762255e",
+      "titulo": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
+      "resumen": "Google informó que fue víctima de un hackeo durante las fechas navideñas que derivó en el robo de código perteneciente a dos de sus más recientes modelos de IA: Gemini 4 Hydrogen y Carbon.",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/GEMINI-4.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T16:53:29.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.902Z",
+      "puntosClave": [
+        "Un ciberataque perpetrado contra Google durante el periodo navideño expuso la propiedad intelectual de la compañía.",
+        "Los filtradores obtuvieron acceso al código fuente de 'Hydrogen' y 'Carbon', dos modelos pertenecientes a la futura familia Gemini 4.",
+        "El incidente expone serias brechas de seguridad en la infraestructura interna de una de las mayores potencias en IA."
+      ],
+      "porQueImporta": "La filtración del código de Gemini 4 rompe la ventaja competitiva de Google frente a sus rivales y amenaza con acelerar la clonación no autorizada de su arquitectura, forzando a la industria a redefinir sus protocolos de ciberseguridad para proteger la propiedad intelectual más codiciada del momento.",
+      "tags": [
+        "Ciberseguridad",
+        "Google Gemini",
+        "LLMs",
+        "Filtraciones"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "e2e2cea6-489f-4ae6-b8b3-6bfd8e5473ea",
+      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+      "resumen": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon.",
+      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "imagen": "https://i.blogs.es/731187/original/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T16:13:21.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.472Z",
+      "puntosClave": [
+        "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos…",
+        "Gemini 4 Hydrogen y Gemini 4 Carbon."
+      ],
+      "porQueImporta": "«Google ha confirmado el robo de código de dos modelos de Gemini 4.» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "925a6b89-41ba-4ce0-add9-592dea0e6fad",
+      "titulo": "Ni Gemini se libra de los hackeos: Google confirma el robo del código de dos de sus modelos de Inteligencia Artificial",
+      "resumen": "Un atacante entró durante Nochebuena y Navidad en un entorno de pruebas de Google y se llevó copias del código de Gemini 4 Hydrogen y Gemini 4 Carbon. La compañía ha bloqueado el acceso y trabaja con las autoridades para identificar al responsable.",
+      "url": "https://www.adslzone.net/noticias/seguridad/gemini-hackeo-robo-codigo-google-hydrogen-carbon-navidad/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/filtracion-google-pcpal-1212-az.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T16:09:05.000Z",
+      "fechaAgregada": "2026-12-30T12:59:38.889Z",
+      "puntosClave": [
+        "Un ciberataque durante las fiestas navideñas vulneró el entorno de pruebas de Google, exponiendo modelos de IA inéditos.",
+        "El filtrado incluye el código fuente completo de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon.",
+        "Google ha cerrado la brecha de seguridad y colabora con las fuerzas del orden para rastrear la exfiltración."
+      ],
+      "porQueImporta": "El robo de propiedad intelectual en modelos de frontera demuestra que la seguridad en los entornos de desarrollo de IA es el nuevo eslabón débil; este incidente podría acelerar el emulado no autorizado de la tecnología de Google o forzar a la industria a endurecer las auditorías de ciberseguridad en sus depósitos de código.",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Ciberseguridad",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "f24c3c6b-294a-405e-95e7-442b4fb12d03",
+      "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+      "resumen": "OpenAI ha añadido a Codex Cloud, su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en ChatGPT la app que tiene en mente y podrá probarla en el navegador, pedir cambios sobre la marcha, y todo…",
+      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "imagen": "https://i.blogs.es/6f078c/openai/1024_2000.png",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T12:46:56.000Z",
+      "fechaAgregada": "2026-12-30T12:59:35.473Z",
+      "puntosClave": [
+        "OpenAI integra en Codex Cloud un entorno de ejecución e inspección en tiempo real para aplicaciones de iOS y iPadOS.",
+        "Permite a los usuarios diseñar, prototipar e iterar software mediante lenguaje natural directamente desde el navegador móvil.",
+        "Elimina la dependencia inicial de hardware especializado o entornos de desarrollo complejos como Xcode para validar ideas."
+      ],
+      "porQueImporta": "Esta función democratiza el desarrollo móvil al reducir drásticamente la barrera de entrada para crear software iOS, acelerando el ciclo de prototipado para desarrolladores y permitiendo a perfiles no técnicos materializar aplicaciones funcionales en minutos desde cualquier lugar.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "iOS",
+        "Desarrollo Software"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    }
+  ]
+}
