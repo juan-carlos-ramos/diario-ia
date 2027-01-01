@@ -1,0 +1,328 @@
+{
+  "fecha": "2027-01-01",
+  "generado": "2027-01-01T14:08:24.011Z",
+  "total": 14,
+  "enriquecidasConIA": 5,
+  "noticias": [
+    {
+      "id": "c9c29802-37c8-4886-8905-256681f2a77b",
+      "titulo": "NVIDIA CUDA vs AMD ROCm vs Intel OneAPI",
+      "resumen": "Durante años, utilizar una GPU para algo más que jugar significaba, en la práctica, hablar de NVIDIA CUDA. AMD e Intel han intentado reducir esa dependencia con sus propias plataformas: ROCm y oneAPI, respectivamente.",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/nvidia-cuda-vs-amd-rocm-vs-intel-oneapi/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/10/cuda-vs-rocm-vs-oneapi.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-01T13:02:43.000Z",
+      "fechaAgregada": "2027-01-01T13:50:47.023Z",
+      "puntosClave": [
+        "CUDA mantiene su liderazgo histórico en computación acelerada gracias a un ecosistema de librerías profundamente optimizado.",
+        "ROCm de AMD gana tracción en grandes centros de datos, aunque todavía arrastra fricciones de compatibilidad en entornos de escritorio.",
+        "oneAPI de Intel apuesta por un estándar abierto y heterogéneo que busca unificar CPUs, GPUs y FPGAs bajo un mismo código."
+      ],
+      "porQueImporta": "Romper el monopolio de facto de CUDA es crítico para abaratar los costes de entrenamiento e inferencia en IA. La maduración de alternativas abiertas evitará el bloqueo de proveedores y democratizará el acceso a hardware de cómputo diversificado.",
+      "tags": [
+        "Hardware",
+        "Computación",
+        "GPUs",
+        "Desarrollo"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "33d2e18f-fcd7-4b08-8e00-78fb5ed8f9c9",
+      "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "resumen": "La discusión sobre cuándo deja la tecnología de ser una herramienta manejable por humanos volvió a tensarse el 15 de diciembre en una conferencia de Anthropic en Londres.",
+      "url": "https://www.xatakaciencia.com/programacion/cofundador-anthropic-asegura-que-comenzo-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
+      "imagen": "https://i.blogs.es/84f5f8/gemini_generated_image_67a2d60728b06cb1/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2027-01-01T13:00:52.000Z",
+      "fechaAgregada": "2027-01-01T13:50:44.709Z",
+      "puntosClave": [
+        "La cúpula de Anthropic sostiene que ya entramos en la singularidad, fase donde la velocidad del avance de la IA desborda la capacidad de adaptación humana.",
+        "El debate corporativo e intelectual se intensificó en Londres al cuestionar si los sistemas actuales siguen siendo herramientas plenamente gobernable.",
+        "El sector empieza a pivotar su discurso desde la anticipación futura de la AGI hacia la gestión de una disrupción técnica que ya consideran irreversible."
+      ],
+      "porQueImporta": "Obliga a la industria del software y a los líderes tecnológicos a rediseñar de inmediato sus marcos de control e integración de modelos, ya que operar bajo la premisa de que la singularidad ya comenzó exige priorizar la supervisión algorítmica sobre los flujos tradicionales de revisión humana.",
+      "tags": [
+        "Anthropic",
+        "Singularidad",
+        "Seguridad IA",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "f6a5e481-e1b6-4378-8270-472d36b11ce3",
+      "titulo": "Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
+      "resumen": "Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos, el catálogo de Android Auto sigue bajo un estricto control.",
+      "url": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
+      "imagen": "https://i.blogs.es/ecb358/aplicaciones-en-android-auto/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-01T09:00:47.000Z",
+      "fechaAgregada": "2027-01-01T13:50:43.165Z",
+      "puntosClave": [
+        "Google mantiene un ecosistema cerrado y restrictivo sobre el software ejecutable en Android Auto por motivos de seguridad.",
+        "Una iniciativa de código abierto elude estas limitaciones técnicas, habilitando el despliegue de cualquier aplicación en la consola del vehículo.",
+        "La herramienta democratiza el acceso al hardware automotriz, saltándose los filtros de certificación oficiales de Google Play."
+      ],
+      "porQueImporta": "Abre la puerta a que desarrolladores desplieguen interfaces personalizadas y asistentes de IA locales en cabina sin pasar por el filtro de Google, acelerando la innovación comunitaria frente a los jardines vallados del sector automotriz.",
+      "tags": [
+        "Android Auto",
+        "Open Source",
+        "Software",
+        "Automoción"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4f5d0a8d-bdf6-48e2-9f88-4f607a5704ff",
+      "titulo": "La consola ROG Xbox Ally X esconde una forma de pasar de 42 a 75 FPS y un usuario acaba de descubrirla",
+      "resumen": "Pese a que la consola ROG Xbox Ally X es un dispositivo bastante potente, capaz de ejecutar la mayoría de juegos con un rendimiento estable y alto, un usuario ha querido llevarla al límite, y exprimir todo su potencial, consiguiendo pasar de 42 a 75 FPS.",
+      "url": "https://hardzone.es/noticias/equipos/rog-xbox-ally-x-mejorar-fps/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/ROG-Xbox-Ally-X.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T15:33:06.000Z",
+      "fechaAgregada": "2027-01-01T13:50:47.024Z",
+      "puntosClave": [
+        "Un entusiasta logró incrementar el rendimiento de la ROG Ally X de 42 a 75 FPS mediante ajustes avanzados no documentados.",
+        "El hallazgo saca a la luz el potencial térmico y de procesamiento desaprovechado en la configuración de fábrica de la consola.",
+        "La comunidad demuestra nuevamente cómo la optimización a nivel de sistema puede superar los límites impuestos por el fabricante."
+      ],
+      "porQueImporta": "Este descubrimiento evidencia el amplio margen de mejora que aún existe en la arquitectura de procesadores portátiles, presionando a fabricantes de hardware y desarrolladores a liberar perfiles energéticos y controladores más eficientes sin depender del 'modding' de la comunidad.",
+      "tags": [
+        "Hardware",
+        "Gaming",
+        "Optimización"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "679b660d-4f54-4572-b814-f90b7d696b42",
+      "titulo": "ChatGPT convierte tu iPhone en un taller de aplicaciones",
+      "resumen": "A todos se nos ha ocurrido alguna vez una aplicación que nos vendría de maravilla, aunque la idea suele quedarse ahí cuando llega el momento de convertirla en algo que funcione.",
+      "url": "https://www.muycomputer.com/2026/12/31/chatgpt-convierte-tu-iphone-en-un-taller-de-aplicaciones/",
+      "imagen": "https://picsum.photos/seed/358/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T14:43:29.000Z",
+      "fechaAgregada": "2027-01-01T13:50:48.108Z",
+      "puntosClave": [
+        "A todos se nos ha ocurrido alguna vez una aplicación que nos vendría de maravilla",
+        "aunque la idea suele quedarse ahí cuando llega el momento de convertirla en algo que funcione."
+      ],
+      "porQueImporta": "«ChatGPT convierte tu iPhone en un taller de aplicaciones» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "3d4ba2f1-945d-43f9-b81c-24798baa753e",
+      "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+      "resumen": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus predicciones sobre la IA para 2027, como al estilo de lo que suele hacer el cofundador…",
+      "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+      "imagen": "https://i.blogs.es/9dc91e/retrato-editorial-de-mustafa-suleyman-en-azul-retro/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T13:30:49.000Z",
+      "fechaAgregada": "2027-01-01T13:50:43.167Z",
+      "puntosClave": [
+        "Mustafa Suleyman proyecta que para 2027 la IA exhibirá formas de razonamiento tan ajenas a la lógica humana que equivaldrán a interactuar con una inteligencia de origen alienígena.",
+        "El máximo responsable de Microsoft AI alinea su visión con la de otros líderes del sector como Dario Amodei, consolidando el año 2027 como el punto de inflexión decisivo para la superinteligencia.",
+        "Las proyecciones anticipan una autonomía cognitiva avanzada donde los sistemas no solo automatizarán tareas, sino que redefinirán la resolución de problemas a escala global."
+      ],
+      "porQueImporta": "Esta perspectiva desde la cúpula de Microsoft confirma que la industria no busca simplemente imitar la mente humana, sino desplegar un nuevo paradigma cognitivo que obligará a desarrolladores y empresas a reestructurar sus arquitecturas de software y modelos operativos en menos de tres años.",
+      "tags": [
+        "Microsoft",
+        "AGI",
+        "Mustafa Suleyman",
+        "Tendencias IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "1ba33b37-08fa-4865-af06-8264e5fdcb97",
+      "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+      "resumen": "Amodei, director ejecutivo de la compañía, confirma el ataque informático a su empresa e insta a reforzar la seguridad del sistema",
+      "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YNRWKYLMDNEGZIROWN6YNMW6SU.JPG?auth=f557bda15eb9469f616aaaf3ad4fbcc51216f80251b833b7479b9c40975cec75",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T12:00:56.000Z",
+      "fechaAgregada": "2027-01-01T13:50:44.304Z",
+      "puntosClave": [
+        "director ejecutivo de la compañía",
+        "confirma el ataque informático a su empresa e insta a reforzar la seguridad del sistema"
+      ],
+      "porQueImporta": "«Anthropic frena una tentativa de ciberataque apenas días después del robo…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Anthropic",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "029644d1-70e7-42ab-ac37-0a3ef8e28704",
+      "titulo": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
+      "resumen": "En abril de 1992, Microsoft lanzaba Windows 3.1, un sistema operativo que evidentemente hoy, con Windows 11 como última versión, está obsoleto (aunque haya gente que haya sido capaz de meterle ChatGPT) pero que en su momento fue clave por novedades como las fuentes TrueType o la ampliación de la aún…",
+      "url": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
+      "imagen": "https://i.blogs.es/441023/living_computer_museum_img_0029_-9636214849-/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T10:00:52.000Z",
+      "fechaAgregada": "2027-01-01T13:50:43.167Z",
+      "puntosClave": [
+        "En abril de 1992",
+        "Microsoft lanzaba Windows 3.1",
+        "un sistema operativo que evidentemente hoy"
+      ],
+      "porQueImporta": "«El código de Windows 3.1 aparece en internet 34 años después.» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT",
+        "Microsoft"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "5c1502bf-907f-49a8-8aef-f3569190cd00",
+      "titulo": "Cómo activar el menú «secreto» de Android Auto",
+      "resumen": "Android Auto ofrece muchas opciones de configuración para mejorar tu experiencia al volante. Puedes personalizar el lanzador, cambiar la apariencia de los mensajes o añadir un acceso directo al asistente de IA, Gemini, todo desde la configuración de la plataforma.",
+      "url": "https://www.muycomputer.com/2026/12/31/como-activar-el-menu-secreto-de-android-auto/",
+      "imagen": "https://www.muycomputer.com/wp-content/uploads/2026/12/menu_secreto_de_Android_Auto_2.jpg",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T09:50:13.000Z",
+      "fechaAgregada": "2027-01-01T13:50:48.108Z",
+      "puntosClave": [
+        "Android Auto ofrece muchas opciones de configuración para mejorar tu experiencia al volante.",
+        "Puedes personalizar el lanzador, cambiar la apariencia de los mensajes o añadir un acceso directo al asistente de IA, Gemini, todo…"
+      ],
+      "porQueImporta": "«Cómo activar el menú «secreto» de Android Auto» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "5249b615-f091-4247-bdb6-8e6dbced8b67",
+      "titulo": "Adiós al cifrado actual: EEUU publica la lista negra de algoritmos que han quedado obsoletos ante la IA",
+      "resumen": "Si gestionas servidores TLS, IPsec, SSH, PKI o certificados, parte de la criptografía de clave pública que proteges hoy está ahora en la lista de prioridades del Gobierno de Estados Unidos.",
+      "url": "https://www.redeszone.net/noticias/seguridad/eeuu-migrar-dsa-p256-ed25519-poscuantica/",
+      "imagen": "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/ilustracion-conceptual-candado-digital-circuitos-impresos-fracturandose.jpg",
+      "fuente": "RedesZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T09:35:51.000Z",
+      "fechaAgregada": "2027-01-01T13:50:46.515Z",
+      "puntosClave": [
+        "Si gestionas servidores TLS",
+        "PKI o certificados",
+        "parte de la criptografía de clave pública que proteges hoy está ahora en la lista de prioridades del Gobierno de Estados Unidos."
+      ],
+      "porQueImporta": "«Adiós al cifrado actual: EEUU publica la lista negra de algoritmos que han…» según RedesZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "df043ee7-8717-49bc-945d-ec77bd525165",
+      "titulo": "Grok 5 ya está en beta para unos pocos elegidos y Elon Musk asegura que supera a ChatGPT, Claude y Gemini",
+      "resumen": "Grok 5 ya ha empezado a llegar a un grupo reducido de usuarios. Elon Musk ha abierto una beta cerrada del nuevo modelo de Inteligencia Artificial y asegura que supera a todos los modelos fronterizos publicados en algunas pruebas reales de ingeniería de Tesla y SpaceX.",
+      "url": "https://www.adslzone.net/noticias/ia/grok-5-beta-usuarios-elegidos-elon-musk-supera-chatgpt-claude-gemini/",
+      "imagen": "https://www.adslzone.net/app/uploads-adslzone.net/2026/12/grokbot-pcpal-1212-az.jpg",
+      "fuente": "ADSLZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T08:57:53.000Z",
+      "fechaAgregada": "2027-01-01T13:50:45.329Z",
+      "puntosClave": [
+        "Grok 5 ya ha empezado a llegar a un grupo reducido de usuarios.",
+        "Elon Musk ha abierto una beta cerrada del nuevo modelo de Inteligencia Artificial y asegura que supera a todos los modelos fronterizos…"
+      ],
+      "porQueImporta": "«Grok 5 ya está en beta para unos pocos elegidos y Elon Musk asegura que supera…» según ADSLZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "a700ed2f-2093-4a6e-a9e1-4f0420fc2cfe",
+      "titulo": "Google despide a Camera Coach por falta de alumnos",
+      "resumen": "Hay profesores que se desesperan porque sus alumnos no prestan atención, pero lo de Camera Coach ha ido un paso más allá: Google ha decidido cerrar directamente la academia.",
+      "url": "https://www.muycomputer.com/2026/12/31/google-despide-a-camera-coach-por-falta-de-alumnos/",
+      "imagen": "https://picsum.photos/seed/37/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T07:03:55.000Z",
+      "fechaAgregada": "2027-01-01T13:50:48.108Z",
+      "puntosClave": [
+        "Hay profesores que se desesperan porque sus alumnos no prestan atención",
+        "pero lo de Camera Coach ha ido un paso más allá",
+        "Google ha decidido cerrar directamente la academia."
+      ],
+      "porQueImporta": "«Google despide a Camera Coach por falta de alumnos» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "7905a0ae-5373-4266-acbb-eb138f3c9d20",
+      "titulo": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
+      "resumen": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director de Inteligencia Nacional y del Director Nacional…",
+      "url": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+      "imagen": "https://i.blogs.es/8dffff/ciberseguridad-contra-el-tiempo-1-/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T06:49:00.000Z",
+      "fechaAgregada": "2027-01-01T13:50:43.168Z",
+      "puntosClave": [
+        "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador.",
+        "El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director…"
+      ],
+      "porQueImporta": "«Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables…» según Xataka: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Inteligencia Artificial"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "a46485a1-2709-49c6-bb81-e69ee144149e",
+      "titulo": "El jefe de IA de Meta y el socorrido «fuera de contexto»",
+      "resumen": "No sé si alguna vez os habéis encontrado en la tesitura de tener que pedir disculpas a toda la humanidad. Yo, que recuerde, todavía no, y cruzo los dedos para que siga siendo así.",
+      "url": "https://www.muycomputer.com/2026/12/30/el-jefe-de-ia-de-meta-y-el-socorrido-fuera-de-contexto/",
+      "imagen": "https://picsum.photos/seed/437/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T18:11:23.000Z",
+      "fechaAgregada": "2027-01-01T13:50:48.109Z",
+      "puntosClave": [
+        "No sé si alguna vez os habéis encontrado en la tesitura de tener que pedir disculpas a toda la humanidad.",
+        "Yo, que recuerde, todavía no, y cruzo los dedos para que siga siendo así."
+      ],
+      "porQueImporta": "«El jefe de IA de Meta y el socorrido «fuera de contexto»» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Meta IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    }
+  ]
+}
