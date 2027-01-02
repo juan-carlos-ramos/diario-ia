@@ -1,0 +1,340 @@
+{
+  "fecha": "2027-01-02",
+  "generado": "2027-01-02T12:50:47.980Z",
+  "total": 14,
+  "enriquecidasConIA": 9,
+  "noticias": [
+    {
+      "id": "b9aaa483-0afd-402b-be5b-467964d6db5b",
+      "titulo": "¿Son las placas base y fuentes de alimentación «con IA» una utilidad real o puro marketing?",
+      "resumen": "En los últimos años, la Inteligencia Artificial ha dejado de ser una tecnología asociada a grandes centros de datos y aplicaciones de software para convertirse en una etiqueta habitual en todo tipo de productos tecnológicos.",
+      "url": "https://hardzone.es/noticias/componentes/placas-base-inteligencia-artificial-utilidad-marketing/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/09/placa-base-psu-ia.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-02T10:27:11.000Z",
+      "fechaAgregada": "2027-01-02T12:28:08.492Z",
+      "puntosClave": [
+        "Los fabricantes de hardware integran la etiqueta 'IA' en componentes tradicionales como placas base y fuentes de poder.",
+        "La mayoría de estas funciones consisten en algoritmos predictivos básicos para regular curvas de ventilación o voltajes, no en IA generativa.",
+        "El sector corre el riesgo de saturar al consumidor con un sobreuso del término que diluye la innovación técnica genuina."
+      ],
+      "porQueImporta": "El auge del 'AI-washing' en el hardware de consumo infla artificialmente los costes de ensamblaje y desvía la atención de las necesidades reales de cómputo local que demandan los desarrolladores.",
+      "tags": [
+        "Hardware",
+        "Componentes PC",
+        "AI-washing",
+        "Tendencias"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "68141a3c-a244-4927-afe5-d7b2fa4410f8",
+      "titulo": "La IA en 2027 según Microsoft ¿Realidad o ciencia ficción?",
+      "resumen": "Mustafa Suleyman, responsable de la división de inteligencia artificial de Microsoft, ha compartido reflexiones sobre lo que espera de la IA en 2017. Y tienen su interés después de que su mismo jefe, Satya Nadella, pidiera esta semana un ‘apagado de emergencia’ para controlar los agentes de IA…",
+      "url": "https://www.muycomputer.com/2027/01/02/la-ia-en-2027-segun-microsoft-realidad-o-ciencia-ficcion/",
+      "imagen": "https://picsum.photos/seed/31/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-02T10:03:12.000Z",
+      "fechaAgregada": "2027-01-02T12:28:09.547Z",
+      "puntosClave": [
+        "Mustafa Suleyman (lider de Microsoft AI) proyecta un salto cualitativo hacia una IA altamente autónoma para 2027.",
+        "La visión futurista contrasta con la postura de Satya Nadella, quien exige implementar sistemas de 'apagado de emergencia'.",
+        "El debate interno evidencia la urgencia de regular los agentes autónomos antes de que escalen en entornos productivos."
+      ],
+      "porQueImporta": "Revela una tensión estratégica real en las Big Tech entre acelerar la autonomía de la IA y mantener el control operativo. Para empresas y desarrolladores, esto señala que la gobernanza y los protocolos de interrupción segura serán requisitos arquitectónicos obligatorios en los próximos años.",
+      "tags": [
+        "Microsoft",
+        "Agentes IA",
+        "Seguridad IA",
+        "Futuro de la IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "5018baf7-461d-4624-8233-27797e5efb96",
+      "titulo": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+      "resumen": "La lista está ampliamente dominada por todo lo relacionado con la inteligencia artificial",
+      "url": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/QO5QKV6N3JJRDH67UOPQFTNYPI.jpg?auth=f77d92bee32c38178ec47be0164f2fb9908a25f0342c9308c071e9a5ae11fd77",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-02T04:30:01.000Z",
+      "fechaAgregada": "2027-01-02T12:28:05.990Z",
+      "puntosClave": [
+        "La cobertura tecnológica de 2026 estuvo monopolizada por la IA, eclipsando el interés en otros sectores de la innovación.",
+        "El análisis anticipa que la rápida adopción sin control previo provocará vulnerabilidades operativas y éticas críticas de cara a 2027.",
+        "El interés del público evoluciona desde el asombro por las capacidades generativas hacia la preocupación por sus impactos sistémicos."
+      ],
+      "porQueImporta": "Este cambio de narrativa exige que empresas y desarrolladores pasen de la adopción desmedida a la construcción de arquitecturas seguras y auditables. En 2027, la prioridad de la industria no será desplegar más modelos, sino mitigar los fallos masivos derivados de una integración apresurada.",
+      "tags": [
+        "Inteligencia Artificial",
+        "Tendencias 2026",
+        "Riesgos Tecnológicos",
+        "Industria Tech"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "b1b82ee7-ac37-48b0-8a85-2dc81c64d7b3",
+      "titulo": "Chrome abre la puerta a los rivales de Gemini",
+      "resumen": "Hace casi tres años, Google encontró un lugar privilegiado para Gemini en Chrome: la barra de direcciones. Como ya contamos en 2024, bastaba con escribir una arroba para llamar al asistente sin buscar su página web. Ahora parece que va a tocarle compartir escaparate.",
+      "url": "https://www.muycomputer.com/2027/01/01/chrome-abre-la-puerta-a-los-rivales-de-gemini/",
+      "imagen": "https://picsum.photos/seed/222/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-01T17:41:08.000Z",
+      "fechaAgregada": "2027-01-02T12:28:09.547Z",
+      "puntosClave": [
+        "Google planea abrir la barra de direcciones de Chrome a otros asistentes de IA, acabando con la exclusividad directa de Gemini.",
+        "El acceso rápido mediante el comando '@' permitirá invocar herramientas de la competencia sin necesidad de navegar a sus webs oficiales.",
+        "La medida representa un cambio hacia una plataforma más abierta en el navegador dominante del mercado mundial."
+      ],
+      "porQueImporta": "Este movimiento altera las reglas de distribución de la IA de consumo: arrebata a Google la ventaja competitiva de la preinstalación por defecto y abre a rivales como OpenAI o Anthropic una vía directa al flujo de trabajo diario de miles de millones de usuarios.",
+      "tags": [
+        "Google Chrome",
+        "Gemini",
+        "Navegadores",
+        "LLMs"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "dfefbe60-e90e-4538-af58-2b7c1fdec013",
+      "titulo": "NVIDIA CUDA vs AMD ROCm vs Intel OneAPI",
+      "resumen": "Durante años, utilizar una GPU para algo más que jugar significaba, en la práctica, hablar de NVIDIA CUDA. AMD e Intel han intentado reducir esa dependencia con sus propias plataformas: ROCm y oneAPI, respectivamente.",
+      "url": "https://hardzone.es/noticias/tarjetas-graficas/nvidia-cuda-vs-amd-rocm-vs-intel-oneapi/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/10/cuda-vs-rocm-vs-oneapi.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-01T13:02:43.000Z",
+      "fechaAgregada": "2027-01-02T12:28:08.492Z",
+      "puntosClave": [
+        "Durante años, utilizar una GPU para algo más que jugar significaba, en la práctica, hablar de NVIDIA CUDA.",
+        "AMD e Intel han intentado reducir esa dependencia con sus propias plataformas: ROCm y oneAPI, respectivamente."
+      ],
+      "porQueImporta": "«NVIDIA CUDA vs AMD ROCm vs Intel OneAPI» según HardZone: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "NVIDIA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "f0761de2-b94b-405f-96a8-12c06ea6675d",
+      "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "resumen": "La discusión sobre cuándo deja la tecnología de ser una herramienta manejable por humanos volvió a tensarse el 15 de diciembre en una conferencia de Anthropic en Londres.",
+      "url": "https://www.xatakaciencia.com/programacion/cofundador-anthropic-asegura-que-comenzo-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
+      "imagen": "https://i.blogs.es/84f5f8/gemini_generated_image_67a2d60728b06cb1/1024_2000.jpeg",
+      "fuente": "Xataka Ciencia",
+      "categoria": "investigacion",
+      "fechaPublicacion": "2027-01-01T13:00:52.000Z",
+      "fechaAgregada": "2027-01-02T12:28:06.303Z",
+      "puntosClave": [
+        "Anthropic sitúa en el debate público el inicio formal de la singularidad, donde la velocidad de evolución de la IA supera la capacidad cognitiva humana.",
+        "La declaración tuvo lugar en un evento clave en Londres, marcando un cambio de narrativa desde la IA como herramienta hacia sistemas autónomos indescifrables.",
+        "El hito plantea la necesidad inminente de rediseñar las interfaces de control y supervisión para no perder la trazabilidad de los desarrollos."
+      ],
+      "porQueImporta": "Para empresas y desarrolladores, esto implica que el cuello de botella ya no es la capacidad técnica de la IA, sino el tiempo de asimilación humano; quienes no automaticen la supervisión y adopten flujos de trabajo autónomos quedarán marginados por la velocidad del sector.",
+      "tags": [
+        "Anthropic",
+        "Singularidad",
+        "LLMs",
+        "Futuro de la IA"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "d14a2aa1-b36f-41be-9f91-545f18dc3fbb",
+      "titulo": "Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
+      "resumen": "Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos, el catálogo de Android Auto sigue bajo un estricto control.",
+      "url": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
+      "imagen": "https://i.blogs.es/ecb358/aplicaciones-en-android-auto/1024_2000.jpeg",
+      "fuente": "Xataka",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2027-01-01T09:00:47.000Z",
+      "fechaAgregada": "2027-01-02T12:28:05.212Z",
+      "puntosClave": [
+        "Google mantiene un estricto filtro sobre las aplicaciones autorizadas en Android Auto, priorizando la seguridad vial y el control de su ecosistema.",
+        "Una iniciativa de código abierto ha logrado eludir estas restricciones, habilitando la ejecución de cualquier aplicación de Android en la pantalla del vehículo.",
+        "El proyecto abre la puerta a la personalización total de la experiencia al volante, desafiando el modelo de jardín vallado de las grandes tecnológicas."
+      ],
+      "porQueImporta": "Este avance democratiza el software vehicular al liberar a los desarrolladores de la aprobación previa de Google, pero abre un debate crítico sobre la seguridad al volante y la responsabilidad legal frente a posibles distracciones causadas por aplicaciones no homologadas.",
+      "tags": [
+        "Android Auto",
+        "Open Source",
+        "Software Automotriz",
+        "Google"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "1a42a56f-662f-4ac5-b933-b76967353271",
+      "titulo": "La consola ROG Xbox Ally X esconde una forma de pasar de 42 a 75 FPS y un usuario acaba de descubrirla",
+      "resumen": "Pese a que la consola ROG Xbox Ally X es un dispositivo bastante potente, capaz de ejecutar la mayoría de juegos con un rendimiento estable y alto, un usuario ha querido llevarla al límite, y exprimir todo su potencial, consiguiendo pasar de 42 a 75 FPS.",
+      "url": "https://hardzone.es/noticias/equipos/rog-xbox-ally-x-mejorar-fps/",
+      "imagen": "https://hardzone.es/app/uploads-hardzone.es/2026/12/ROG-Xbox-Ally-X.jpg",
+      "fuente": "HardZone",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T15:33:06.000Z",
+      "fechaAgregada": "2027-01-02T12:28:08.492Z",
+      "puntosClave": [
+        "Un usuario de la comunidad ha descubierto un método de optimización no documentado para la consola portátil ROG Xbox Ally X.",
+        "El ajuste permite un incremento drástico en la fluidez de los juegos, elevando el rendimiento de 42 a 75 fotogramas por segundo.",
+        "El hallazgo evidencia que el hardware del dispositivo posee un margen de potencia desaprovechado por las configuraciones de fábrica."
+      ],
+      "porQueImporta": "Este descubrimiento pone de manifiesto la brecha existente entre la optimización de fábrica y el potencial real del hardware portátil x86. Para desarrolladores e ingenieros de la industria, subraya la necesidad de ofrecer perfiles de rendimiento más flexibles que permitan exprimir los procesadores sin depender del 'tuning' de la comunidad.",
+      "tags": [
+        "Hardware",
+        "Gaming",
+        "ROG Ally",
+        "Optimización"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "8f0a9c56-6b58-40e5-bc6f-fead5a5232e8",
+      "titulo": "ChatGPT convierte tu iPhone en un taller de aplicaciones",
+      "resumen": "A todos se nos ha ocurrido alguna vez una aplicación que nos vendría de maravilla, aunque la idea suele quedarse ahí cuando llega el momento de convertirla en algo que funcione.",
+      "url": "https://www.muycomputer.com/2026/12/31/chatgpt-convierte-tu-iphone-en-un-taller-de-aplicaciones/",
+      "imagen": "https://picsum.photos/seed/389/800/450",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T14:43:29.000Z",
+      "fechaAgregada": "2027-01-02T12:28:09.547Z",
+      "puntosClave": [
+        "A todos se nos ha ocurrido alguna vez una aplicación que nos vendría de maravilla",
+        "aunque la idea suele quedarse ahí cuando llega el momento de convertirla en algo que funcione."
+      ],
+      "porQueImporta": "«ChatGPT convierte tu iPhone en un taller de aplicaciones» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "ChatGPT"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "d50d4198-91a9-4d03-a0e1-2b15fdcf76be",
+      "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+      "resumen": "Amodei, director ejecutivo de la compañía, confirma el ataque informático a su empresa e insta a reforzar la seguridad del sistema",
+      "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YNRWKYLMDNEGZIROWN6YNMW6SU.JPG?auth=f557bda15eb9469f616aaaf3ad4fbcc51216f80251b833b7479b9c40975cec75",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T12:00:56.000Z",
+      "fechaAgregada": "2027-01-02T12:28:05.990Z",
+      "puntosClave": [
+        "director ejecutivo de la compañía",
+        "confirma el ataque informático a su empresa e insta a reforzar la seguridad del sistema"
+      ],
+      "porQueImporta": "«Anthropic frena una tentativa de ciberataque apenas días después del robo…» según El País Tecnología: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Anthropic",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "97af72ec-c278-4675-af8b-6fbe91b0329c",
+      "titulo": "Cómo activar el menú «secreto» de Android Auto",
+      "resumen": "Android Auto ofrece muchas opciones de configuración para mejorar tu experiencia al volante. Puedes personalizar el lanzador, cambiar la apariencia de los mensajes o añadir un acceso directo al asistente de IA, Gemini, todo desde la configuración de la plataforma.",
+      "url": "https://www.muycomputer.com/2026/12/31/como-activar-el-menu-secreto-de-android-auto/",
+      "imagen": "https://www.muycomputer.com/wp-content/uploads/2026/12/menu_secreto_de_Android_Auto_2.jpg",
+      "fuente": "MuyComputer",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-31T09:50:13.000Z",
+      "fechaAgregada": "2027-01-02T12:28:09.547Z",
+      "puntosClave": [
+        "Android Auto ofrece muchas opciones de configuración para mejorar tu experiencia al volante.",
+        "Puedes personalizar el lanzador, cambiar la apariencia de los mensajes o añadir un acceso directo al asistente de IA, Gemini, todo…"
+      ],
+      "porQueImporta": "«Cómo activar el menú «secreto» de Android Auto» según MuyComputer: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    },
+    {
+      "id": "a7d4e828-6596-4639-88f8-89e8a7b3fd21",
+      "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+      "resumen": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
+      "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/2A6M7IXDRZG5RGAYPVP6NTUPGA.jpg?auth=9a7270c51e3478526e92b6e3714dd7e25ed862852c00ebde538acb6cfb89d6e6",
+      "fuente": "El País Tecnología",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T11:45:46.000Z",
+      "fechaAgregada": "2027-01-02T12:28:05.990Z",
+      "puntosClave": [
+        "Líderes de la industria vaticinan que la inteligencia artificial superará holgadamente a las personas en la visión corporativa y la generación de ingresos.",
+        "Las declaraciones en eventos de Silicon Valley reflejan un consenso creciente sobre las limitaciones biológicas humanas frente al ritmo de procesamiento de los nuevos modelos.",
+        "Se proyecta una transición radical hacia sistemas totalmente autónomos capaces de diseñar, ejecutar y escalar modelos de negocio sin intervención humana."
+      ],
+      "porQueImporta": "Esta visión anticipa una reestructuración drástica del ecosistema empresarial: el software deja de ser una herramienta de soporte para convertirse en el propio ejecutivo. Para fundadores y desarrolladores, esto exige desplazar el foco desde la ejecución operativa hacia la arquitectura, supervisión y gobernanza de agentes financieros autónomos.",
+      "tags": [
+        "Meta",
+        "IA General",
+        "Negocios",
+        "Futuro del Trabajo"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4c9d6709-0b01-4c73-ae77-58cefb2131de",
+      "titulo": "Samsung Galaxy Z Fold8 y Galaxy AI: no sólo el mejor hardware, también el más inteligente",
+      "resumen": "De la Inteligencia Artificial se lleva hablando muchos años, pero no ha sido hasta que la hemos podido ver integrada en nuestro día a día, principalmente en nuestro teléfono, cuando hemos podido comprobar de primera mano todo lo que puede ofrecer.",
+      "url": "https://hipertextual.com/brands/samsung-galaxy-ai/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/galaxy-z-fold-8-4.jpg?fit=1024%2C656&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-30T10:50:08.000Z",
+      "fechaAgregada": "2027-01-02T12:28:05.475Z",
+      "puntosClave": [
+        "Samsung consolida su apuesta plegable al integrar herramientas avanzadas de Galaxy AI directamente en la experiencia nativa del usuario.",
+        "El enfoque de la compañía busca migrar el paradigma de la IA desde la nube hacia la utilidad cotidiana visible en el propio teléfono.",
+        "El formato de pantalla grande maximiza el rendimiento de la IA generativa y la multitarea en entornos profesionales de movilidad."
+      ],
+      "porQueImporta": "Esta integración demuestra que la diferenciación en el mercado móvil ya no depende únicamente de especificaciones físicas, sino de la capacidad del ecosistema para ofrecer asistencia inteligente en tiempo real directamente en el dispositivo.",
+      "tags": [
+        "Samsung",
+        "Galaxy AI",
+        "Hardware",
+        "Smartphones"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": true
+    },
+    {
+      "id": "4c8a9ce5-d3ea-4c7e-8ff6-e4fd4072fbe9",
+      "titulo": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
+      "resumen": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los usuarios, aunque Android Authority la encontró en el código de la aplicación de Google para Android.",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2025/08/Gemini-2-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "fuente": "Hipertextual",
+      "categoria": "tecnologia",
+      "fechaPublicacion": "2026-12-29T19:58:44.000Z",
+      "fechaAgregada": "2027-01-02T12:28:05.475Z",
+      "puntosClave": [
+        "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet.",
+        "Esta característica todavía no se encuentra disponible para el común de los usuarios, aunque Android Authority la encontró en el código…"
+      ],
+      "porQueImporta": "«Pronto podrás chatear con Gemini desde el móvil sin tener internet» según Hipertextual: análisis en profundidad pendiente de síntesis editorial.",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ],
+      "tiempoLecturaMin": 1,
+      "enriquecidoConIA": false
+    }
+  ]
+}
